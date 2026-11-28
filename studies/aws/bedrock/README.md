@@ -183,3 +183,44 @@ Guardrails가 모델 비용의 26%입니다. 응답이 1,001자가 되는 순간
 |---|---|
 | [Amazon Bedrock pricing — Guardrails, Knowledge Bases](https://aws.amazon.com/bedrock/pricing/) | 텍스트 단위 1,000자, 정책별 과금, 입출력 예시, KB 관리형 인덱스 저장(일부만 확인) |
 | [AWS Price List — AmazonBedrock ap-northeast-2](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/ap-northeast-2/index.json) | Guardrail 정책별 서울 요율 |
+
+## 추가(2026-11-28) — 모델 라우팅, 재시도·검증 루프, 최신 서울 요율
+
+> 경량 모델을 기본으로 쓰고 어려운 요청만 상위 모델로 보내면 평균 단가는 얼마가 되고, 언제 손해가 되는가?
+
+**서울 오퍼의 Claude 요율**(AmazonBedrockFoundationModels, 게시일 2026-11-23, USD/100만 토큰)과 캐시 최소 길이(Bedrock 문서):
+
+| 모델 | 입력 | 출력 | 캐시 쓰기(5분) | 캐시 읽기 | 오퍼에 있는 처리 위치 | 캐시 최소 토큰 |
+|---|---:|---:|---:|---:|---|---:|
+| Claude Haiku 4.5 | 1.00 | 5.00 | 1.25 | 0.10 | Global | 4,096 |
+| Claude Sonnet 4.5 · 4.6 | 3.00 | 15.00 | 3.75 | 0.30 | Global | 4.6은 1,024 |
+| Claude Sonnet 5 | 2.00 | 10.00 | 2.50 | 0.20 | Global, 리전 내(2.20 / 11.00) | 1,024 |
+| Claude Haiku 5.5 | 0.10 | 0.50 | 0.125 | 0.01 | Global | 512 |
+| Claude Sonnet 5.5 | 2.00 | 10.00 | 2.50 | 0.10 | Global | 512 |
+
+리전 내 행이 있는 모델(Sonnet 5)은 Global보다 10% 비쌉니다. 4.x 모델은 온디맨드에 Global 행만 있으므로, 데이터를 국내에서만 처리해야 한다는 요구가 있으면 이 요율로 계산한 금액은 **보류**입니다. 오퍼에 요율이 있어도 계정에서 그 모델을 부를 수 있는지는 별개입니다([실험 040](../../../experiments/040-ocr-vs-multimodal-plan/README.md)에서 Sonnet 4.5는 Legacy로 거부됐습니다).
+
+**교차 리전 추론 프로필.** Global 프로필은 요청을 전 세계 상용 리전 중 한 곳에서 처리하고, Geographic 프로필은 지정한 지역 안에서만 처리합니다. 가격은 호출한 리전 기준입니다. 캐시는 요청을 처리한 서버에 저장되므로, 다른 리전이 처리하면 읽지 못하고 새로 씁니다 — 수요가 높을 때 캐시 쓰기가 늘 수 있다고 문서가 밝힙니다.
+
+**라우팅의 평균 단가.** 대체 비율을 f라고 하면 두 가지 방식의 호출당 기대 비용은 다릅니다.
+
+- 사전 라우팅(어려운 요청을 미리 골라 상위로): `(1 − f) × 경량 + f × 상위`
+- 폴백(경량을 먼저 부르고 실패하면 상위로 다시): `경량 + f × 상위` — 실패한 경량 호출도 과금됩니다.
+
+폴백이 "전부 상위"와 같아지는 지점은 `f = 1 − 경량 ÷ 상위`입니다. Haiku 4.5와 Sonnet 4.6은 입력·출력 요율이 모두 1:3이라 f = 66.7%이고, Haiku 5.5와 Sonnet 5.5(1:20)는 95%입니다.
+
+**가상 예시.** 호출 1회가 입력 4,000 · 출력 500토큰이면 Haiku 4.5는 0.0065 USD, Sonnet 4.6은 0.0195 USD입니다. 폴백 20%면 0.0065 + 0.2 × 0.0195 = 0.0104 USD(전부 상위의 53%), 사전 라우팅 20%면 0.8 × 0.0065 + 0.2 × 0.0195 = 0.0091 USD(47%)입니다.
+
+**재시도·검증 루프.** 결과를 검증해 실패하면 다시 시도하는 구조의 기대 비용은 `기본 + Σ pʲ × (j번째 재시도 비용)`입니다(p = 시도당 실패율, 독립 가정). 재시도가 대화 뒤에 붙으면 문맥이 쌓여 재시도 한 번의 비용이 매번 커집니다. 재시도 상한을 1회에서 3회로 올려도 기대 비용은 p² 이하 항만 늘어나므로, 비용을 정하는 것은 상한이 아니라 **실패율과 재시도가 다시 도는 범위**(일부 단계 / 요청 전체)입니다. [실험 043](../../../experiments/043-agent-call-structure/README.md)에서 실패율 15%일 때 상한 1회와 3회의 차이는 0.9%였습니다.
+
+**낭비 판단 자료.** 모델별 호출 수와 토큰(모델 ID 차원), 폴백으로 다시 부른 호출 수, 검증 실패율, 재시도 횟수 분포, 그리고 품질 평가 결과. 품질 자료가 없으면 "더 싼 모델로 바꿔도 된다"는 **판단 보류**입니다([실험 042](../../../experiments/042-model-mix-rule-preprocessing/README.md)와 평가셋 형식).
+
+**확인 문제.** (1) 경량 0.004, 상위 0.012 USD인 호출에서 폴백률이 40%면 전부 상위보다 싼가요? (2) 실패율 20%, 기본 0.05 USD, 재시도 1회 0.02 USD(매번 같다고 가정), 상한 2회의 기대 비용은?
+
+**해설.** (1) 0.004 + 0.4 × 0.012 = 0.0088 USD로 0.012보다 쌉니다. 손익분기는 1 − 0.004 ÷ 0.012 = 66.7%입니다. (2) 0.05 + 0.2 × 0.02 + 0.04 × 0.02 = 0.0548 USD입니다.
+
+| 공식 자료 (확인일 2026-11-28) | 확인 범위 |
+|---|---|
+| [AWS Price List — AmazonBedrockFoundationModels ap-northeast-2](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/ap-northeast-2/index.json) | 게시일 2026-11-23의 Claude 요율, Global·리전 내 행 구분 |
+| [Prompt caching for faster model inference](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html) | 모델별 캐시 최소 토큰(512~4,096), 최소치는 체크포인트 앞 전체 누적 기준, 다른 서버가 처리하면 새로 씀, 교차 리전 추론에서 쓰기 증가 가능 |
+| [Cross-Region inference](https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html) | Global·Geographic 처리 위치(2026-11-13 확인 내용 재사용) |

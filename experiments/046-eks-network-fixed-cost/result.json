@@ -1,0 +1,1427 @@
+{
+ "assumptions": {
+  "tiers": {
+   "small": {
+    "requests_per_day": 50,
+    "ecr": 20,
+    "logs": 30,
+    "s3": 10
+   },
+   "medium": {
+    "requests_per_day": 200,
+    "ecr": 60,
+    "logs": 150,
+    "s3": 50
+   },
+   "large": {
+    "requests_per_day": 1000,
+    "ecr": 200,
+    "logs": 600,
+    "s3": 200
+   }
+  },
+  "ecr_layer_share_via_s3": "0.95",
+  "nodes": 3,
+  "spot_nodes": 2,
+  "spot_discount": [
+   "0.60",
+   "0.40",
+   "0.70"
+  ],
+  "hours_month": 730,
+  "configs": {
+   "A": [],
+   "B": [],
+   "C": [
+    "bedrock",
+    "sqs",
+    "ecr_api",
+    "ecr_dkr",
+    "secrets"
+   ],
+   "D": [
+    "bedrock",
+    "sqs",
+    "ecr_api",
+    "ecr_dkr",
+    "secrets",
+    "logs"
+   ]
+  }
+ },
+ "rates": {
+  "nat_h": "0.0590000000",
+  "nat_gb": "0.0590000000",
+  "ep_h": "0.0130000000",
+  "ep_gb": "0.0100000000",
+  "ipv4_h": "0.0050000000",
+  "eks_h": "0.1000000000",
+  "node_h": "0.1003000000",
+  "rds_h": "0.1020000000",
+  "rds_maz_h": "0.2030000000",
+  "redis_h": "0.0470000000",
+  "cwl_ingest": "0.7600000000"
+ },
+ "traffic_gb": {
+  "small": {
+   "bedrock": "0.73",
+   "ecr_layers": "19.00",
+   "ecr_api": "1.00",
+   "logs": "30.00",
+   "s3": "10.00",
+   "small_api": "1.00",
+   "internet": "10.00",
+   "bedrock_bytes_per_request": 709152
+  },
+  "medium": {
+   "bedrock": "2.91",
+   "ecr_layers": "57.00",
+   "ecr_api": "3.00",
+   "logs": "150.00",
+   "s3": "50.00",
+   "small_api": "1.00",
+   "internet": "10.00",
+   "bedrock_bytes_per_request": 709152
+  },
+  "large": {
+   "bedrock": "14.53",
+   "ecr_layers": "190.00",
+   "ecr_api": "10.00",
+   "logs": "600.00",
+   "s3": "200.00",
+   "small_api": "1.00",
+   "internet": "10.00",
+   "bedrock_bytes_per_request": 709152
+  }
+ },
+ "grid": [
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "A",
+   "spot_mix": false,
+   "network": {
+    "fixed": "46.72",
+    "variable": "4.23",
+    "total": "50.95",
+    "nat_gb": "71.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "448.15",
+   "variable_usd": "27.03",
+   "total_usd": "475.18"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "A",
+   "spot_mix": true,
+   "network": {
+    "fixed": "46.72",
+    "variable": "4.23",
+    "total": "50.95",
+    "nat_gb": "71.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "360.28",
+   "variable_usd": "27.03",
+   "total_usd": "387.32"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "B",
+   "spot_mix": false,
+   "network": {
+    "fixed": "46.72",
+    "variable": "2.52",
+    "total": "49.24",
+    "nat_gb": "42.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "29.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "448.15",
+   "variable_usd": "25.32",
+   "total_usd": "473.47"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "B",
+   "spot_mix": true,
+   "network": {
+    "fixed": "46.72",
+    "variable": "2.52",
+    "total": "49.24",
+    "nat_gb": "42.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "29.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "360.28",
+   "variable_usd": "25.32",
+   "total_usd": "385.61"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "C",
+   "spot_mix": false,
+   "network": {
+    "fixed": "94.17",
+    "variable": "2.39",
+    "total": "96.56",
+    "nat_gb": "40.00",
+    "endpoint_gb": "2.73",
+    "gateway_gb": "29.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "495.60",
+   "variable_usd": "25.19",
+   "total_usd": "520.78"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "C",
+   "spot_mix": true,
+   "network": {
+    "fixed": "94.17",
+    "variable": "2.39",
+    "total": "96.56",
+    "nat_gb": "40.00",
+    "endpoint_gb": "2.73",
+    "gateway_gb": "29.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "407.73",
+   "variable_usd": "25.19",
+   "total_usd": "432.92"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "D",
+   "spot_mix": false,
+   "network": {
+    "fixed": "103.66",
+    "variable": "0.92",
+    "total": "104.58",
+    "nat_gb": "10.00",
+    "endpoint_gb": "32.73",
+    "gateway_gb": "29.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "505.09",
+   "variable_usd": "23.72",
+   "total_usd": "528.80"
+  },
+  {
+   "tier": "small",
+   "az": 1,
+   "config": "D",
+   "spot_mix": true,
+   "network": {
+    "fixed": "103.66",
+    "variable": "0.92",
+    "total": "104.58",
+    "nat_gb": "10.00",
+    "endpoint_gb": "32.73",
+    "gateway_gb": "29.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "417.22",
+   "variable_usd": "23.72",
+   "total_usd": "440.94"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "A",
+   "spot_mix": false,
+   "network": {
+    "fixed": "93.44",
+    "variable": "4.23",
+    "total": "97.67",
+    "nat_gb": "71.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "602.91",
+   "variable_usd": "27.03",
+   "total_usd": "629.94"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "A",
+   "spot_mix": true,
+   "network": {
+    "fixed": "93.44",
+    "variable": "4.23",
+    "total": "97.67",
+    "nat_gb": "71.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "515.04",
+   "variable_usd": "27.03",
+   "total_usd": "542.08"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "B",
+   "spot_mix": false,
+   "network": {
+    "fixed": "93.44",
+    "variable": "2.52",
+    "total": "95.96",
+    "nat_gb": "42.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "29.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "602.91",
+   "variable_usd": "25.32",
+   "total_usd": "628.23"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "B",
+   "spot_mix": true,
+   "network": {
+    "fixed": "93.44",
+    "variable": "2.52",
+    "total": "95.96",
+    "nat_gb": "42.73",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "29.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "515.04",
+   "variable_usd": "25.32",
+   "total_usd": "540.37"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "C",
+   "spot_mix": false,
+   "network": {
+    "fixed": "188.34",
+    "variable": "2.39",
+    "total": "190.73",
+    "nat_gb": "40.00",
+    "endpoint_gb": "2.73",
+    "gateway_gb": "29.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "697.81",
+   "variable_usd": "25.19",
+   "total_usd": "722.99"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "C",
+   "spot_mix": true,
+   "network": {
+    "fixed": "188.34",
+    "variable": "2.39",
+    "total": "190.73",
+    "nat_gb": "40.00",
+    "endpoint_gb": "2.73",
+    "gateway_gb": "29.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "609.94",
+   "variable_usd": "25.19",
+   "total_usd": "635.13"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "D",
+   "spot_mix": false,
+   "network": {
+    "fixed": "207.32",
+    "variable": "0.92",
+    "total": "208.24",
+    "nat_gb": "10.00",
+    "endpoint_gb": "32.73",
+    "gateway_gb": "29.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "716.79",
+   "variable_usd": "23.72",
+   "total_usd": "740.50"
+  },
+  {
+   "tier": "small",
+   "az": 2,
+   "config": "D",
+   "spot_mix": true,
+   "network": {
+    "fixed": "207.32",
+    "variable": "0.92",
+    "total": "208.24",
+    "nat_gb": "10.00",
+    "endpoint_gb": "32.73",
+    "gateway_gb": "29.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "22.80",
+   "fixed_usd": "628.92",
+   "variable_usd": "23.72",
+   "total_usd": "652.64"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "A",
+   "spot_mix": false,
+   "network": {
+    "fixed": "46.72",
+    "variable": "16.16",
+    "total": "62.88",
+    "nat_gb": "273.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "448.15",
+   "variable_usd": "130.16",
+   "total_usd": "578.31"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "A",
+   "spot_mix": true,
+   "network": {
+    "fixed": "46.72",
+    "variable": "16.16",
+    "total": "62.88",
+    "nat_gb": "273.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "360.28",
+   "variable_usd": "130.16",
+   "total_usd": "490.44"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "B",
+   "spot_mix": false,
+   "network": {
+    "fixed": "46.72",
+    "variable": "9.85",
+    "total": "56.57",
+    "nat_gb": "166.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "107.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "448.15",
+   "variable_usd": "123.85",
+   "total_usd": "571.99"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "B",
+   "spot_mix": true,
+   "network": {
+    "fixed": "46.72",
+    "variable": "9.85",
+    "total": "56.57",
+    "nat_gb": "166.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "107.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "360.28",
+   "variable_usd": "123.85",
+   "total_usd": "484.13"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "C",
+   "spot_mix": false,
+   "network": {
+    "fixed": "94.17",
+    "variable": "9.51",
+    "total": "103.68",
+    "nat_gb": "160.00",
+    "endpoint_gb": "6.91",
+    "gateway_gb": "107.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "495.60",
+   "variable_usd": "123.51",
+   "total_usd": "619.11"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "C",
+   "spot_mix": true,
+   "network": {
+    "fixed": "94.17",
+    "variable": "9.51",
+    "total": "103.68",
+    "nat_gb": "160.00",
+    "endpoint_gb": "6.91",
+    "gateway_gb": "107.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "407.73",
+   "variable_usd": "123.51",
+   "total_usd": "531.24"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "D",
+   "spot_mix": false,
+   "network": {
+    "fixed": "103.66",
+    "variable": "2.16",
+    "total": "105.82",
+    "nat_gb": "10.00",
+    "endpoint_gb": "156.91",
+    "gateway_gb": "107.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "505.09",
+   "variable_usd": "116.16",
+   "total_usd": "621.25"
+  },
+  {
+   "tier": "medium",
+   "az": 1,
+   "config": "D",
+   "spot_mix": true,
+   "network": {
+    "fixed": "103.66",
+    "variable": "2.16",
+    "total": "105.82",
+    "nat_gb": "10.00",
+    "endpoint_gb": "156.91",
+    "gateway_gb": "107.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "417.22",
+   "variable_usd": "116.16",
+   "total_usd": "533.38"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "A",
+   "spot_mix": false,
+   "network": {
+    "fixed": "93.44",
+    "variable": "16.16",
+    "total": "109.60",
+    "nat_gb": "273.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "602.91",
+   "variable_usd": "130.16",
+   "total_usd": "733.07"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "A",
+   "spot_mix": true,
+   "network": {
+    "fixed": "93.44",
+    "variable": "16.16",
+    "total": "109.60",
+    "nat_gb": "273.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "515.04",
+   "variable_usd": "130.16",
+   "total_usd": "645.20"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "B",
+   "spot_mix": false,
+   "network": {
+    "fixed": "93.44",
+    "variable": "9.85",
+    "total": "103.29",
+    "nat_gb": "166.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "107.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "602.91",
+   "variable_usd": "123.85",
+   "total_usd": "726.75"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "B",
+   "spot_mix": true,
+   "network": {
+    "fixed": "93.44",
+    "variable": "9.85",
+    "total": "103.29",
+    "nat_gb": "166.91",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "107.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "515.04",
+   "variable_usd": "123.85",
+   "total_usd": "638.89"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "C",
+   "spot_mix": false,
+   "network": {
+    "fixed": "188.34",
+    "variable": "9.51",
+    "total": "197.85",
+    "nat_gb": "160.00",
+    "endpoint_gb": "6.91",
+    "gateway_gb": "107.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "697.81",
+   "variable_usd": "123.51",
+   "total_usd": "821.32"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "C",
+   "spot_mix": true,
+   "network": {
+    "fixed": "188.34",
+    "variable": "9.51",
+    "total": "197.85",
+    "nat_gb": "160.00",
+    "endpoint_gb": "6.91",
+    "gateway_gb": "107.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "609.94",
+   "variable_usd": "123.51",
+   "total_usd": "733.45"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "D",
+   "spot_mix": false,
+   "network": {
+    "fixed": "207.32",
+    "variable": "2.16",
+    "total": "209.48",
+    "nat_gb": "10.00",
+    "endpoint_gb": "156.91",
+    "gateway_gb": "107.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "716.79",
+   "variable_usd": "116.16",
+   "total_usd": "832.95"
+  },
+  {
+   "tier": "medium",
+   "az": 2,
+   "config": "D",
+   "spot_mix": true,
+   "network": {
+    "fixed": "207.32",
+    "variable": "2.16",
+    "total": "209.48",
+    "nat_gb": "10.00",
+    "endpoint_gb": "156.91",
+    "gateway_gb": "107.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "114.00",
+   "fixed_usd": "628.92",
+   "variable_usd": "116.16",
+   "total_usd": "745.08"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "A",
+   "spot_mix": false,
+   "network": {
+    "fixed": "46.72",
+    "variable": "60.51",
+    "total": "107.23",
+    "nat_gb": "1025.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "448.15",
+   "variable_usd": "516.51",
+   "total_usd": "964.65"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "A",
+   "spot_mix": true,
+   "network": {
+    "fixed": "46.72",
+    "variable": "60.51",
+    "total": "107.23",
+    "nat_gb": "1025.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "360.28",
+   "variable_usd": "516.51",
+   "total_usd": "876.79"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "B",
+   "spot_mix": false,
+   "network": {
+    "fixed": "46.72",
+    "variable": "37.50",
+    "total": "84.22",
+    "nat_gb": "635.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "390.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "448.15",
+   "variable_usd": "493.50",
+   "total_usd": "941.64"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "B",
+   "spot_mix": true,
+   "network": {
+    "fixed": "46.72",
+    "variable": "37.50",
+    "total": "84.22",
+    "nat_gb": "635.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "390.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "360.28",
+   "variable_usd": "493.50",
+   "total_usd": "853.78"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "C",
+   "spot_mix": false,
+   "network": {
+    "fixed": "94.17",
+    "variable": "36.25",
+    "total": "130.42",
+    "nat_gb": "610.00",
+    "endpoint_gb": "25.53",
+    "gateway_gb": "390.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "495.60",
+   "variable_usd": "492.25",
+   "total_usd": "987.84"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "C",
+   "spot_mix": true,
+   "network": {
+    "fixed": "94.17",
+    "variable": "36.25",
+    "total": "130.42",
+    "nat_gb": "610.00",
+    "endpoint_gb": "25.53",
+    "gateway_gb": "390.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "407.73",
+   "variable_usd": "492.25",
+   "total_usd": "899.98"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "D",
+   "spot_mix": false,
+   "network": {
+    "fixed": "103.66",
+    "variable": "6.85",
+    "total": "110.51",
+    "nat_gb": "10.00",
+    "endpoint_gb": "625.53",
+    "gateway_gb": "390.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "505.09",
+   "variable_usd": "462.85",
+   "total_usd": "967.93"
+  },
+  {
+   "tier": "large",
+   "az": 1,
+   "config": "D",
+   "spot_mix": true,
+   "network": {
+    "fixed": "103.66",
+    "variable": "6.85",
+    "total": "110.51",
+    "nat_gb": "10.00",
+    "endpoint_gb": "625.53",
+    "gateway_gb": "390.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "74.46",
+    "redis": "34.31"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "417.22",
+   "variable_usd": "462.85",
+   "total_usd": "880.07"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "A",
+   "spot_mix": false,
+   "network": {
+    "fixed": "93.44",
+    "variable": "60.51",
+    "total": "153.95",
+    "nat_gb": "1025.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "602.91",
+   "variable_usd": "516.51",
+   "total_usd": "1119.41"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "A",
+   "spot_mix": true,
+   "network": {
+    "fixed": "93.44",
+    "variable": "60.51",
+    "total": "153.95",
+    "nat_gb": "1025.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "0.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "515.04",
+   "variable_usd": "516.51",
+   "total_usd": "1031.55"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "B",
+   "spot_mix": false,
+   "network": {
+    "fixed": "93.44",
+    "variable": "37.50",
+    "total": "130.94",
+    "nat_gb": "635.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "390.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "602.91",
+   "variable_usd": "493.50",
+   "total_usd": "1096.40"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "B",
+   "spot_mix": true,
+   "network": {
+    "fixed": "93.44",
+    "variable": "37.50",
+    "total": "130.94",
+    "nat_gb": "635.53",
+    "endpoint_gb": "0.00",
+    "gateway_gb": "390.00",
+    "endpoints": 0
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "515.04",
+   "variable_usd": "493.50",
+   "total_usd": "1008.54"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "C",
+   "spot_mix": false,
+   "network": {
+    "fixed": "188.34",
+    "variable": "36.25",
+    "total": "224.59",
+    "nat_gb": "610.00",
+    "endpoint_gb": "25.53",
+    "gateway_gb": "390.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "697.81",
+   "variable_usd": "492.25",
+   "total_usd": "1190.05"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "C",
+   "spot_mix": true,
+   "network": {
+    "fixed": "188.34",
+    "variable": "36.25",
+    "total": "224.59",
+    "nat_gb": "610.00",
+    "endpoint_gb": "25.53",
+    "gateway_gb": "390.00",
+    "endpoints": 5
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "609.94",
+   "variable_usd": "492.25",
+   "total_usd": "1102.19"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "D",
+   "spot_mix": false,
+   "network": {
+    "fixed": "207.32",
+    "variable": "6.85",
+    "total": "214.17",
+    "nat_gb": "10.00",
+    "endpoint_gb": "625.53",
+    "gateway_gb": "390.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "219.66",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "716.79",
+   "variable_usd": "462.85",
+   "total_usd": "1179.63"
+  },
+  {
+   "tier": "large",
+   "az": 2,
+   "config": "D",
+   "spot_mix": true,
+   "network": {
+    "fixed": "207.32",
+    "variable": "6.85",
+    "total": "214.17",
+    "nat_gb": "10.00",
+    "endpoint_gb": "625.53",
+    "gateway_gb": "390.00",
+    "endpoints": 6
+   },
+   "platform": {
+    "eks_cluster": "73.00",
+    "nodes": "131.79",
+    "rds": "148.19",
+    "redis": "68.62"
+   },
+   "logs_ingest_usd": "456.00",
+   "fixed_usd": "628.92",
+   "variable_usd": "462.85",
+   "total_usd": "1091.77"
+  }
+ ],
+ "cheapest_network_config": {
+  "small|1": "B",
+  "small|2": "B",
+  "medium|1": "B",
+  "medium|2": "B",
+  "large|1": "B",
+  "large|2": "B"
+ },
+ "service_breakeven": {
+  "bedrock": {
+   "endpoints": 1,
+   "breakeven_gb": {
+    "1": "193.67",
+    "2": "387.35"
+   },
+   "gb": {
+    "small": "0.73",
+    "medium": "2.91",
+    "large": "14.53"
+   }
+  },
+  "logs": {
+   "endpoints": 1,
+   "breakeven_gb": {
+    "1": "193.67",
+    "2": "387.35"
+   },
+   "gb": {
+    "small": "30.00",
+    "medium": "150.00",
+    "large": "600.00"
+   }
+  },
+  "ecr_api_dkr": {
+   "endpoints": 2,
+   "breakeven_gb": {
+    "1": "387.35",
+    "2": "774.69"
+   },
+   "gb": {
+    "small": "1.00",
+    "medium": "3.00",
+    "large": "10.00"
+   }
+  },
+  "sqs_secrets": {
+   "endpoints": 2,
+   "breakeven_gb": {
+    "1": "387.35",
+    "2": "774.69"
+   },
+   "gb": {
+    "small": "1.00",
+    "medium": "1.00",
+    "large": "1.00"
+   }
+  }
+ },
+ "requests_per_day_for_bedrock_breakeven": {
+  "1": 13329,
+  "2": 26658
+ },
+ "posthoc_B_plus_logs_endpoint_when_above_breakeven": {
+  "small|1": {
+   "logs_endpoint_added": false,
+   "network_usd": "49.24",
+   "config_B_usd": "49.24"
+  },
+  "small|2": {
+   "logs_endpoint_added": false,
+   "network_usd": "95.96",
+   "config_B_usd": "95.96"
+  },
+  "medium|1": {
+   "logs_endpoint_added": false,
+   "network_usd": "56.57",
+   "config_B_usd": "56.57"
+  },
+  "medium|2": {
+   "logs_endpoint_added": false,
+   "network_usd": "103.29",
+   "config_B_usd": "103.29"
+  },
+  "large|1": {
+   "logs_endpoint_added": true,
+   "network_usd": "64.31",
+   "config_B_usd": "84.22"
+  },
+  "large|2": {
+   "logs_endpoint_added": true,
+   "network_usd": "120.52",
+   "config_B_usd": "130.94"
+  }
+ },
+ "spot_saving_usd": {
+  "0.60": "87.86",
+  "0.40": "58.58",
+  "0.70": "102.51"
+ },
+ "second_az_extra_network_fixed_usd": {
+  "A": "46.72",
+  "B": "46.72",
+  "C": "94.17",
+  "D": "103.66"
+ },
+ "hypotheses": {
+  "H1_bedrock_below_breakeven_at_1000_per_day": {
+   "result": true,
+   "bedrock_gb": "14.53",
+   "breakeven_gb_1az": "193.67"
+  },
+  "H2_config_B_cheapest_everywhere": {
+   "result": true,
+   "cheapest": {
+    "small|1": "B",
+    "small|2": "B",
+    "medium|1": "B",
+    "medium|2": "B",
+    "large|1": "B",
+    "large|2": "B"
+   }
+  },
+  "H3_spot_saving_exceeds_second_az_network_fixed_C": {
+   "result": false,
+   "spot_saving": "87.86",
+   "second_az_extra_C": "94.17"
+  }
+ }
+}

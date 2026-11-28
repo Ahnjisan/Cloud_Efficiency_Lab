@@ -1,0 +1,22 @@
+{
+ "note": "Values that are not in references/aws-price-list-apn2-2026-11-15.json, used by experiments 042-046 (generic repair-or-buy procurement agent). On-Demand, no free tier, no tax. Checked 2026-11-28.",
+ "bedrock_claude_sonnet_4_6": {
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/ap-northeast-2/index.json",
+  "publicationDate": "2026-11-23T09:58:41Z",
+  "unit": "USD per 1M tokens, Global cross-Region inference rows (the Seoul offer has no in-region row for this model)",
+  "in": "3.00", "out": "15.00", "cache_write": "3.75", "cache_read": "0.30"
+ },
+ "prompt_cache_minimum_tokens": {
+  "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html (table: Supported models, Regions, and explicit caching limits)",
+  "Claude Haiku 4.5": 4096, "Claude Sonnet 4.6": 1024, "Claude Haiku 5.5": 512, "Claude Sonnet 5.5": 512
+ },
+ "assumed": {
+  "spot_discount": {"value": "0.60", "range": ["0.40", "0.70"], "reason": "Spot prices change by AZ and time and are not in the Price List offer; assumed"},
+  "ops_labor_usd_per_hour": {"value": "30", "range": ["0", "60"], "reason": "assumed loaded hourly cost for patching, backup and snapshot work"}
+ },
+ "langchain_middleware": {
+  "source": "https://github.com/langchain-ai/langchain/tree/master/libs/langchain_v1/langchain/agents/middleware (summarization.py, context_editing.py), read 2026-11-28",
+  "summarization": "runs in before_model; when the trigger is met and more than `keep` messages exist, replaces everything older than the last `keep` messages with one summary message; the cutoff moves back so an AI tool call and its ToolMessage stay together; trim_tokens_to_summarize default 4000",
+  "context_editing": "ClearToolUsesEdit defaults: trigger 100000 tokens, keep 3 most recent tool results, placeholder [cleared]"
+ }
+}

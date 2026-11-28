@@ -131,6 +131,29 @@ AWS 자원 생성·실행은 필수가 아닙니다. AWS 등 유료 자원을 �
 | 040 | 10개 통과 | 채점은 저장소 밖 원본(응답 540개)에서 재실행·일치(원본이 있을 때만 테스트). 실제 AWS 호출: Textract 30회, Bedrock 540회(Haiku 4.5·Sonnet 4.6), CloudShell, 예상 비용 5.21 USD, 정리 확인 |
 | 041 | 7개 통과 | 테스트 안에서 재실행·일치 |
 
+### 수리·구매 판단 에이전트의 설계 단계 비용 (로컬·합성·계산)
+
+자연어 구매요청을 받아 수리·구매를 판단하고 업체를 추천한 뒤 ERP 견적요청을 만드는 에이전트(오케스트레이터 + 하위 에이전트, Bedrock, EKS, 서울 리전)를 설계 단계에서 계산한다. AWS를 호출하지 않고, 토큰·호출 흐름·트래픽은 가정값이며 **품질은 측정하지 않았다(비용 차이만)**. 요율은 [2026-11-15 사본](../references/aws-price-list-apn2-2026-11-15.json)과 [추가 요율 기록](scenarios/procurement-agent-rates.json), 호출 흐름은 [공용 모형](scenarios/procurement_agent.py)이다. InfraFit으로 넘길 내용은 [전달 요약](042-046-infrafit-handoff.md)에 있다.
+
+- [042 · 모델 구성과 규칙 전처리](042-model-mix-rule-preprocessing/README.md) — 경량 + 폴백 구성은 대체 비율 66.7%까지 전부 상위보다 쌈. 규칙 전처리 40%의 절감은 7.1%. [평가셋 형식](042-model-mix-rule-preprocessing/evalset-format.md) 정의
+- [043 · 에이전트 호출 구조와 하위 결과 전달](043-agent-call-structure/README.md) — 트리는 호출 2.5배지만 요약 전달이면 단일·전체보다 16% 쌈. 결과 ID 전달은 200건에서 72~77% 절감. Haiku 4.5에서는 트리의 작은 문맥이 캐시되지 않음
+- [044 · 멀티턴 컨텍스트 압축](044-multiturn-context-compression/README.md) — 10턴 누적은 1턴의 35배. 요약(4,000토큰 / 20메시지)은 매 호출 실행돼 7턴째에야 이득, 캐싱과 함께 쓰면 캐싱만의 3.2배
+- [045 · 업체 벡터 검색·로그 검색 저장소](045-search-log-store/README.md) — 작은 규모는 pgvector + CloudWatch Logs가 최저(23.78 USD/월). 운영 부담을 넣으면 EC2 직접 운영이 관리형보다 비쌈(16/18 조합)
+- [046 · EKS 네트워크 경로와 고정비](046-eks-network-fixed-cost/README.md) — 하루 1,000건에도 Bedrock 트래픽은 월 14.5 GB라 인터페이스 엔드포인트의 비용 근거 없음. S3 게이트웨이만 두는 구성이 최저. 1 AZ 고정비 448 USD/월
+
+기존 실험의 적용 해석: [020](020-bedrock-token-caching/README.md) · [038](038-retry-duplicate-cost/README.md) · [039](039-worker-scale-to-zero/README.md) · [041](041-chatbot-result-size/README.md)에 "수리·구매 에이전트 적용" 절을 추가했고, [002](002-ebs-rule-robustness/README.md) · [013](013-peak-rollback/README.md) · [031](031-container-runtime-cost/README.md)에는 노드·파드 크기 조정을 배포 후 실측으로 미룬다고 적었다.
+
+#### 042~046 테스트 기록 (2026-11-28, Windows 11, Python 3.14.7)
+
+| 실험 | 단위 테스트 | `result.json` 재현 |
+|---|---|---|
+| scenarios (공용 모형) | 11개 통과 | 해당 없음 |
+| 042 | 7개 통과 | 테스트 안에서 재실행·일치 |
+| 043 | 6개 통과 | 테스트 안에서 재실행·일치 |
+| 044 | 7개 통과 | 테스트 안에서 재실행·일치 |
+| 045 | 6개 통과 | 테스트 안에서 재실행·일치 |
+| 046 | 7개 통과 | 테스트 안에서 재실행·일치 |
+
 [최종 연구 보고서](../FINAL-REPORT.md)에서 001~015와 [InfraFit MVP](../infrafit/README.md)의 검증 범위를 함께 볼 수 있다. [InfraFit 개발 전 연구 기록](infrafit-predevelopment-review.md)은 개별 실행과 후속 검증의 맥락을 보존한다.
 
 미확인 과금 규칙을 작은 테스트 파이프라인으로 확인하는 [025](025-billing-rule-probe/README.md)는 실행을 마쳤다. 실행 후 24시간 시점까지 Cost Explorer를 4회 조회했으나 청구 사용량이 아직 반영되지 않아 **반영 대기**로 기록했다. 판정은 반영 후에 한다. 실험 자원은 계정 소유자의 승인을 받아 2026-11-15에 모두 삭제했다(025 README에 기록). 실제 계정 데이터로 InfraFit 기준값을 다시 정하는 [수집·재설정 계획](real-account-calibration-plan.md)은 승인됐다. 하지만 실제 프로젝트 사용량이 없어 아직 데이터를 수집하지 않았다. 계획의 8장에 수집·변환 명령을 구체적으로 적었다.

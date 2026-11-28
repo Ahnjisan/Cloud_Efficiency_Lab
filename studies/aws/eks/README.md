@@ -53,3 +53,34 @@ Pod 요청을 줄인 뒤 청구 감소를 판단하려면 노드 수 외에 어�
 | [Amazon EKS pricing](https://aws.amazon.com/eks/pricing/) | 표준 0.10, 연장 지원 합계 0.60 USD/시간 |
 | [Amazon EKS — maximum Pods per node](https://docs.aws.amazon.com/eks/latest/userguide/choosing-instance-type.html) | maxPods 식, 관리형 노드 그룹 상한 110/250, Auto Mode 식 |
 | [Amazon EC2 instance types — general purpose network specifications](https://docs.aws.amazon.com/ec2/latest/instancetypes/gp.html) | m5.large·m7g.large·m7i.large ENI 3개, IP 10개 |
+
+## 추가(2026-11-28) — 클러스터 고정비의 범위, Spot 중단, 0대까지 줄이기, 클러스터 분리
+
+> 작은 서비스 하나를 EKS에 올리면 요청이 한 건도 없을 때 한 달에 얼마가 나오는가?
+
+**요청과 무관하게 나가는 것**(서울, [2026-11-15 사본](../../../references/aws-price-list-apn2-2026-11-15.json), 730시간):
+
+| 항목 | 월 USD | 줄일 수 있는가 |
+|---|---:|---|
+| EKS 클러스터(표준 지원) | 73.00 | 삭제 외에는 없음. 클러스터를 나누면 개수만큼 늘어남 |
+| 관리형 노드 그룹 m7g.large 1대 | 73.22 | 노드 그룹 자체는 추가 요금 없음(EC2 요금만). 대수·유형·Spot으로 조정 |
+| NAT 게이트웨이 1개 + 공인 IPv4 | 46.72 | AZ 수만큼 늘어남([VPC 노트](../vpc/README.md)) |
+| 인터페이스 엔드포인트 1개 · 1 AZ | 9.49 | 엔드포인트 × AZ마다 |
+
+**관리형 노드 그룹과 Spot.** 관리형 노드 그룹은 EC2 인스턴스 요금만 냅니다. Spot 용량 유형을 쓰면 온디맨드보다 싸지만 가격이 AZ·시간에 따라 바뀌고, 회수될 때 **2분 전 알림** 뒤 인스턴스가 종료됩니다. 비용 계산에 넣을 것은 할인율만이 아닙니다: 회수 때 다시 뜨는 Pod의 이미지 풀(네트워크 처리 요금), 처리 중이던 작업의 재실행, 최소한 남겨 둘 온디맨드 대수.
+
+**0대까지 줄이기.** KEDA는 큐 길이 같은 지표로 Deployment를 0개까지 줄입니다(`minReplicaCount` 기본 0, `cooldownPeriod` 기본 300초). Pod가 0이 돼도 **노드가 남아 있으면 요금은 그대로**입니다. 절감은 그 워커 전용 노드(또는 Fargate)가 함께 사라질 때만 생깁니다([실험 039](../../../experiments/039-worker-scale-to-zero/README.md): 공유 노드면 절감 0, Fargate면 81~94%). 대가는 꺼진 상태에서 도착한 첫 작업의 대기 시간입니다.
+
+**단일 클러스터와 분리.** 환경(개발·운영)이나 팀별로 클러스터를 나누면 클러스터 요금 73 USD와 시스템 Pod(CoreDNS·CNI·프록시·관측 에이전트)를 위한 노드 여유가 클러스터마다 붙습니다. 하나로 합치면 고정비는 줄지만 장애·권한·업그레이드의 영향 범위가 커집니다. 이것은 비용만으로 정할 수 없는 선택이며, 격리 요구를 모르면 **판단 보류**입니다.
+
+**가상 예시.** 노드 3대(m7g.large), NAT 1개, 1 AZ: 73.00 + 219.66 + 46.72 = 339.38 USD/월. 노드 2대를 Spot(할인 60% 가정)으로 바꾸면 219.66 → 131.79 USD로 87.86 USD 줍니다. 개발 클러스터를 하나 더 만들면(노드 1대, NAT 공유 불가 가정) 73.00 + 73.22 + 46.72 = 192.94 USD가 더 붙습니다. [실험 046](../../../experiments/046-eks-network-fixed-cost/README.md)에서 AZ·엔드포인트 조합별로 계산했습니다.
+
+**낭비 판단 자료.** 클러스터 수와 용도, 노드 그룹별 용량 유형·대수·사용률, Spot 회수 횟수, KEDA 대상 워크로드가 전용 노드인지, 꺼진 시간 비율과 첫 작업 대기 요구.
+
+**확인 문제.** 워커 Pod를 KEDA로 하루 20시간 0개로 줄였는데 청구액이 그대로입니다. 무엇을 확인해야 하나요? **해설.** 그 Pod가 쓰던 노드가 다른 Pod와 함께 쓰는 공유 노드인지 확인합니다. 노드 수가 줄지 않았다면 요금은 줄지 않습니다. 전용 노드 그룹의 최소 크기가 0인지, Cluster Autoscaler·Karpenter가 빈 노드를 회수하는지도 봅니다.
+
+| 공식 자료 (확인일 2026-11-28) | 확인 범위 |
+|---|---|
+| [Amazon EKS pricing](https://aws.amazon.com/eks/pricing/) | 클러스터 시간 요금, 노드는 EC2 요금(2026-11-15 확인 내용 재사용) |
+| [Spot Instance interruptions](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/spot-interruptions.html) | 회수 2분 전 알림 |
+| [KEDA — ScaledObject specification](https://keda.sh/docs/latest/reference/scaledobject-spec/) | `minReplicaCount` 기본 0, `cooldownPeriod` 기본 300초, `pollingInterval` 기본 30초([실험 039](../../../experiments/039-worker-scale-to-zero/README.md)에서 2026-11-27 확인) |

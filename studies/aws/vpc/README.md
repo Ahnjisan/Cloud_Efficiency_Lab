@@ -119,3 +119,32 @@ Gateway Endpoint로 S3만 우회하면 줄어드는 비용은 **8.00 USD**의 NA
 | [Gateway endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html) | S3·DynamoDB 지원, 추가 요금 없음 |
 | [AWS PrivateLink pricing](https://aws.amazon.com/privatelink/pricing/) · [Amazon VPC pricing](https://aws.amazon.com/vpc/pricing/) | 인터페이스 엔드포인트 AZ별 시간·GB, NAT 시간·GB |
 | [Price List — AmazonVPC](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-2/index.json) · [AmazonEC2](https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/ap-northeast-2/index.json) | 엔드포인트(게시일 2026-11-05), NAT(AmazonEC2 오퍼, 게시일 2026-11-14) 서울 요율 |
+
+## 추가(2026-11-28) — 서비스별 엔드포인트 손익분기와 AZ 간 전송
+
+> S3, SQS, Bedrock, ECR, Secrets Manager에 각각 엔드포인트를 두면 NAT보다 싼가?
+
+**서비스별로 따로 판단합니다.** 인터페이스 엔드포인트의 손익분기는 `엔드포인트 수 × AZ 수 × 730 × 0.013 ÷ (0.059 − 0.01)`이고, 한 엔드포인트 · 1 AZ에 **월 약 194 GB**입니다(2 AZ면 387 GB). 서비스마다 트래픽 성격이 다릅니다.
+
+| 서비스 | 엔드포인트 | 트래픽 성격 | 비용만으로 본 판단 |
+|---|---|---|---|
+| S3 | 게이트웨이(무료) | 객체 크기에 비례, 큼 | 항상 둔다 |
+| ECR | 인터페이스 2개(api·dkr) + S3 게이트웨이 | 이미지 **레이어는 S3에서** 내려옴. api·dkr에는 인증·매니페스트만 지나감 | S3 게이트웨이만으로 대부분이 NAT를 벗어남. api·dkr 엔드포인트는 트래픽이 작아 손익분기(1 AZ 387 GB)에 못 미침 |
+| Bedrock 런타임 | 인터페이스 1개 | 텍스트 요청·응답, 작음 | 손익분기에 거의 닿지 않음(아래 예시) |
+| SQS · Secrets Manager | 인터페이스 각 1개 | 메시지·비밀 값, 매우 작음 | 비용 근거 없음 |
+| CloudWatch Logs | 인터페이스 1개 | 로그량에 비례 | 월 194 GB(1 AZ)를 넘으면 이득 |
+
+비용 근거가 없어도 엔드포인트를 둘 이유는 있습니다(트래픽이 인터넷 경로를 타지 않게 하는 보안 요구, 엔드포인트 정책). 그때는 "비용 절감"이 아니라 **요구를 위해 내는 고정비**(엔드포인트 × AZ마다 월 9.49 USD)로 적습니다.
+
+**가상 예시 — Bedrock.** LLM 요청 1건이 입력·출력 합쳐 15만 토큰(토큰당 4바이트)이고 모델 호출 60회의 헤더가 더해지면 약 0.7 MB입니다. 하루 1,000건 × 22일이면 15 GB로 손익분기의 8%입니다. 엔드포인트를 두면 9.49 + 15 × 0.01 = 9.64 USD, NAT로 보내면 15 × 0.059 = 0.89 USD입니다([실험 046](../../../experiments/046-eks-network-fixed-cost/README.md)).
+
+**AZ 간 전송.** 같은 리전의 다른 AZ로 가는 트래픽은 방향마다 0.01 USD/GB입니다(사본의 `DataTransfer-Regional-Bytes`). 2 AZ에 NAT를 하나만 두면 다른 AZ의 트래픽이 NAT까지 가면서 이 요금이 붙고, NAT를 AZ마다 두면 NAT 시간 요금이 하나 더 붙습니다. 손익분기는 [중앙 NAT와 AZ별 NAT](nat-gateway-break-even.md)에서 계산했습니다. 인터페이스 엔드포인트는 AZ마다 만들지 않으면 다른 AZ의 Pod가 교차 AZ로 접근하게 됩니다.
+
+**낭비 판단 자료.** 목적지 서비스별 NAT 바이트(VPC 흐름 로그), 엔드포인트 목록과 AZ, 엔드포인트별 처리 바이트, 엔드포인트를 둔 이유(비용 / 보안). 흐름 로그가 없으면 서비스별 분해를 못 하므로 **판단 보류**입니다.
+
+**확인 문제.** 2 AZ에서 Logs로 월 300 GB를 보냅니다. Logs 엔드포인트를 두는 것이 싼가요? **해설.** 엔드포인트: 2 × 9.49 + 300 × 0.01 = 21.98 USD. NAT: 300 × 0.059 = 17.70 USD. 2 AZ 손익분기 387 GB에 못 미쳐 NAT가 4.28 USD 쌉니다. 1 AZ라면 12.49 대 17.70으로 엔드포인트가 쌉니다.
+
+| 공식 자료 (확인일 2026-11-28) | 확인 범위 |
+|---|---|
+| [Amazon ECR interface VPC endpoints](https://docs.aws.amazon.com/AmazonECR/latest/userguide/vpc-endpoints.html) | ECR은 이미지 레이어를 S3에 두므로 S3 게이트웨이 엔드포인트가 필요, api·dkr 두 엔드포인트 |
+| [AWS PrivateLink pricing](https://aws.amazon.com/privatelink/pricing/) · [Gateway endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html) | 인터페이스 엔드포인트 AZ별 시간·GB, 게이트웨이 엔드포인트 무료(2026-11-15 확인 내용 재사용) |

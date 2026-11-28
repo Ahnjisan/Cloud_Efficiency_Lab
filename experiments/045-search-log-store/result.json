@@ -1,0 +1,4446 @@
+{
+ "assumptions": {
+  "chunks_per_vendor": 5,
+  "dim": 1024,
+  "hnsw_factor": "1.5",
+  "ebs_headroom": "1.25",
+  "ops_hours_month": {
+   "A": "0",
+   "B": "4",
+   "C": "6",
+   "D1": "1",
+   "D2": "1",
+   "E1": "0",
+   "E2": "0"
+  },
+  "hours_month": 730,
+  "log_ingest_days": 30,
+  "pgvector_memory_rule": "index <= 50% of instance RAM, else db.t4g.medium -> db.m7g.large",
+  "serverless": "minimum OCU only; vector and time-series collections do not share OCU",
+  "labels": {
+   "A": "pgvector + CloudWatch Logs",
+   "B": "Elasticsearch on EC2 x1",
+   "C": "Elasticsearch on EC2 x3",
+   "D1": "OpenSearch managed x1",
+   "D2": "OpenSearch managed x2",
+   "E1": "OpenSearch Serverless dev (2 OCU)",
+   "E2": "OpenSearch Serverless HA (4 OCU)"
+  }
+ },
+ "rates": {
+  "ec2": "0.1003000000",
+  "ebs": "0.0912000000",
+  "s3": "0.0250000000",
+  "os": "0.1660000000",
+  "os_gp3": "0.1391000000",
+  "ocu": "0.2930000000",
+  "os_managed_storage": "0.0260000000",
+  "rds_small": "0.1020000000",
+  "rds_large": "0.2344000000",
+  "rds_gp3": "0.1310000000",
+  "cwl_ingest": "0.7600000000",
+  "cwl_store": "0.0314000000"
+ },
+ "grid": [
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 7,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "B",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "0.26",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "23.06"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.01",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "74.23"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "1.84",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "221.50"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.27",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "122.45"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "2.53",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "244.89"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.19",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "427.97"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.19",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "855.75"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 7,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "0.26",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "23.06"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.01",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "194.23"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "1.84",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "401.50"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.27",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "152.45"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "2.53",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "274.89"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.19",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "427.97"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.19",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "855.75"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 7,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "D2",
+    "B",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "0.26",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "23.06"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.01",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "314.23"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "1.84",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "581.50"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.27",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "182.45"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "2.53",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "304.89"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.19",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "427.97"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.19",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "855.75"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 30,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "B",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "0.98",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "23.78"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.21",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "77.43"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "7.66",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "227.32"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "5.27",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "126.45"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "10.53",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "252.89"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.79",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.57"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.79",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.35"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 30,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "0.98",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "23.78"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.21",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "197.43"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "7.66",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "407.32"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "5.27",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "156.45"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "10.53",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "282.89"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.79",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.57"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.79",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.35"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 30,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "D2",
+    "B",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "0.98",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "23.78"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.21",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "317.43"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "7.66",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "587.32"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "5.27",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "186.45"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "10.53",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "312.89"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.79",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.57"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.79",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.35"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 90,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "B",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "2.86",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "25.66"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "12.55",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "85.77"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "22.84",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "242.50"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "15.70",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "136.88"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "31.40",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "273.76"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "2.35",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "430.13"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "2.35",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "857.91"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 90,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "2.86",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "25.66"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "12.55",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "205.77"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "22.84",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "422.50"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "15.70",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "166.88"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "31.40",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "303.76"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "2.35",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "430.13"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "2.35",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "857.91"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 1,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 90,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "2.86",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "25.66"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "12.55",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "325.77"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "22.84",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "602.50"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "15.70",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "196.88"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "31.40",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "333.76"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "2.35",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "430.13"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "2.35",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "857.91"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 35,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "A",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "1.14",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "115.14"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.90",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "78.12"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "8.93",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "228.58"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "6.14",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "127.32"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "12.27",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "254.63"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.70"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.48"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 35,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "1.14",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "115.14"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.90",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "198.12"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "8.93",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "408.58"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "6.14",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "157.32"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "12.27",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "284.63"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.70"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.48"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 35,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "D2",
+    "B",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "1.14",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "115.14"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.90",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "318.12"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "8.93",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "588.58"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "6.14",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "187.32"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "12.27",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "314.63"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.70"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.48"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 150,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "A",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "4.75",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "118.75"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "20.89",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "94.11"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "38.02",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "257.68"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "26.13",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "147.31"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "52.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "294.62"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.69"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.47"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 150,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "4.75",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "118.75"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "20.89",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "214.11"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "38.02",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "437.68"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "26.13",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "177.31"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "52.26",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "324.62"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.69"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.47"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 150,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "4.75",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "118.75"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "20.89",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "334.11"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "38.02",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "617.68"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "26.13",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "207.31"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "52.26",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "354.62"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.69"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.47"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 450,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "B",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "14.17",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "128.17"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "62.59",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "135.81"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "113.92",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "333.58"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "78.29",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "199.47"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "156.59",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "398.95"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "11.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "439.49"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "11.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "867.27"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 450,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "14.17",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "128.17"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "62.59",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "255.81"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "113.92",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "513.58"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "78.29",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "229.47"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "156.59",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "428.95"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "11.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "439.49"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "11.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "867.27"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 5,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 450,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "E1",
+    "D2",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "14.17",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "128.17"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "62.59",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "375.81"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "113.92",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "693.58"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "78.29",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "259.47"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "156.59",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "458.95"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "11.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "439.49"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "11.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "867.27"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 140,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "4.43",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "460.43"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "19.50",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "92.72"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "35.49",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "255.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "24.39",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "145.57"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "48.78",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "291.14"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.65",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.43"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.65",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.21"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 140,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "4.43",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "460.43"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "19.50",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "212.72"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "35.49",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "435.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "24.39",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "175.57"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "48.78",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "321.14"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.65",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.43"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.65",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.21"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 140,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "A",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "4.43",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "460.43"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "19.50",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "332.72"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "35.49",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "615.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "24.39",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "205.57"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "48.78",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "351.14"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.65",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.43"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.65",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.21"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 600,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "C",
+    "E1",
+    "D2",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "18.88",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "474.88"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "83.44",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "156.66"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "151.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "371.53"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "104.37",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "225.55"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "208.75",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "451.11"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "15.61",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "443.39"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "15.61",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "871.17"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 600,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "E1",
+    "A",
+    "D2",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "18.88",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "474.88"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "83.44",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "276.66"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "151.87",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "551.53"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "104.37",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "255.55"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "208.75",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "481.11"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "15.61",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "443.39"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "15.61",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "871.17"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 600,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "E1",
+    "A",
+    "D2",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "18.88",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "474.88"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "83.44",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "396.66"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "151.87",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "731.53"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "104.37",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "285.55"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "208.75",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "511.11"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "15.61",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "443.39"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "15.61",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "871.17"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "vector_gb": "0.29",
+   "log_gb_stored": 1800,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "E1",
+    "A",
+    "C",
+    "D2",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "56.56",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "512.56"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "250.24",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "323.46"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "455.47",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "675.13"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "313.02",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "434.20"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "626.05",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "868.41"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "46.81",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "474.59"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "46.81",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "902.37"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "vector_gb": "0.29",
+   "log_gb_stored": 1800,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "E1",
+    "A",
+    "C",
+    "D2",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "56.56",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "512.56"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "250.24",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "443.46"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "455.47",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "855.13"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "313.02",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "464.20"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "626.05",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "898.41"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "46.81",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "474.59"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "46.81",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "902.37"
+    }
+   }
+  },
+  {
+   "vendors": 10000,
+   "log_gb_day": 20,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "vector_gb": "0.29",
+   "log_gb_stored": 1800,
+   "cheapest": "E1",
+   "most_expensive": "C",
+   "rank": [
+    "E1",
+    "D1",
+    "A",
+    "B",
+    "E2",
+    "D2",
+    "C"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "0.00",
+     "storage": "56.56",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "512.56"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "250.24",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "563.46"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "455.47",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "1035.13"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "313.02",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "494.20"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "626.05",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "928.41"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "46.81",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "474.59"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "46.81",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "902.37"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 7,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "A",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "0.59",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "120.05"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.37",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "74.59"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "2.49",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "222.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "122.89"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "3.43",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "245.79"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.04"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "855.82"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 7,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "0.59",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "120.05"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.37",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "194.59"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "2.49",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "402.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.71",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "152.89"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "3.43",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "275.79"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.04"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "855.82"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 7,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "D2",
+    "B",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "0.59",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "120.05"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.37",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "314.59"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "2.49",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "582.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.71",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "182.89"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "3.43",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "305.79"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.04"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "855.82"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 30,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "A",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "1.32",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "120.77"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.57",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "77.79"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "8.31",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "227.97"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "5.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "126.89"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "11.43",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "253.79"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.85",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.63"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.85",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.41"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 30,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "1.32",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "120.77"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.57",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "197.79"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "8.31",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "407.97"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "5.71",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "156.89"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "11.43",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "283.79"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.85",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.63"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.85",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.41"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 30,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "D2",
+    "B",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "1.32",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "120.77"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "4.57",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "317.79"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "8.31",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "587.97"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "5.71",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "186.89"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "11.43",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "313.79"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.85",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.63"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.85",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.41"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 90,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "A",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "3.20",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "122.65"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "12.91",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "86.13"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "23.49",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "243.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "16.15",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "137.33"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "32.29",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "274.65"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "2.41",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "430.19"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "2.41",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "857.97"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 90,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "3.20",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "122.65"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "12.91",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "206.13"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "23.49",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "423.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "16.15",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "167.33"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "32.29",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "304.65"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "2.41",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "430.19"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "2.41",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "857.97"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 1,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 90,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "3.20",
+     "usage": "22.80",
+     "ops": "0.00",
+     "total": "122.65"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "12.91",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "326.13"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "23.49",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "603.15"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "16.15",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "197.33"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "32.29",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "334.65"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "2.41",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "430.19"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "2.41",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "857.97"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 35,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "A",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "1.47",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "212.13"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "5.26",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "78.48"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "9.58",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "229.24"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "6.58",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "127.76"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "13.17",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "255.53"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.98",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.76"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.98",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.54"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 35,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "A",
+    "D2",
+    "C",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "1.47",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "212.13"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "5.26",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "198.48"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "9.58",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "409.24"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "6.58",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "157.76"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "13.17",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "285.53"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.98",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.76"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.98",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.54"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 35,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "A",
+    "D2",
+    "B",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "1.47",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "212.13"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "5.26",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "318.48"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "9.58",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "589.24"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "6.58",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "187.76"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "13.17",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "315.53"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "0.98",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "428.76"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "0.98",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "856.54"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 150,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "A",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "5.08",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "215.74"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "21.25",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "94.47"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "38.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "258.33"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "26.58",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "147.76"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "53.16",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "295.52"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.97",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.75"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.97",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.53"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 150,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "A",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "5.08",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "215.74"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "21.25",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "214.47"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "38.67",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "438.33"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "26.58",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "177.76"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "53.16",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "325.52"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.97",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.75"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.97",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.53"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 150,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "A",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "5.08",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "215.74"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "21.25",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "334.47"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "38.67",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "618.33"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "26.58",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "207.76"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "53.16",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "355.52"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.97",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.75"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.97",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.53"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 450,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "A",
+    "C",
+    "D2",
+    "E1",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "14.50",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "225.16"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "62.95",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "136.17"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "114.57",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "334.23"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "78.74",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "199.92"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "157.48",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "399.84"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "11.77",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "439.55"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "11.77",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "867.33"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 450,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "14.50",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "225.16"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "62.95",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "256.17"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "114.57",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "514.23"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "78.74",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "229.92"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "157.48",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "429.84"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "11.77",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "439.55"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "11.77",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "867.33"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 5,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 450,
+   "cheapest": "A",
+   "most_expensive": "E2",
+   "rank": [
+    "A",
+    "D1",
+    "B",
+    "E1",
+    "D2",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "14.50",
+     "usage": "114.00",
+     "ops": "0.00",
+     "total": "225.16"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "62.95",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "376.17"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "114.57",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "694.23"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "78.74",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "259.92"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "157.48",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "459.84"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "11.77",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "439.55"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "11.77",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "867.33"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 140,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "C",
+    "D2",
+    "E1",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "4.77",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "557.42"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "19.86",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "93.08"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "36.14",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "255.80"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "24.84",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "146.02"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "49.68",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "292.04"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.49"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.27"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 140,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "C",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "4.77",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "557.42"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "19.86",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "213.08"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "36.14",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "435.80"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "24.84",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "176.02"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "49.68",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "322.04"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.49"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.27"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 140,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "D2",
+    "E1",
+    "A",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "4.77",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "557.42"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "19.86",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "333.08"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "36.14",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "615.80"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "24.84",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "206.02"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "49.68",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "352.04"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "3.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "431.49"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "3.71",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "859.27"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 600,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "C",
+    "E1",
+    "D2",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "19.21",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "571.87"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "83.80",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "157.02"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "152.52",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "372.18"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "104.82",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "226.00"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "209.64",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "452.00"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "15.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "443.45"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "15.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "871.23"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 600,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "E1",
+    "D2",
+    "C",
+    "A",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "19.21",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "571.87"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "83.80",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "277.02"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "152.52",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "552.18"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "104.82",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "256.00"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "209.64",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "482.00"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "15.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "443.45"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "15.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "871.23"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 600,
+   "cheapest": "D1",
+   "most_expensive": "E2",
+   "rank": [
+    "D1",
+    "B",
+    "E1",
+    "D2",
+    "A",
+    "C",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "19.21",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "571.87"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "83.80",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "397.02"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "152.52",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "732.18"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "104.82",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "286.00"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "209.64",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "512.00"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "15.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "443.45"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "15.67",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "871.23"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "vector_gb": "2.86",
+   "log_gb_stored": 1800,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "E1",
+    "A",
+    "C",
+    "D2",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "56.89",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "609.55"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "250.60",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "323.82"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "456.12",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "675.78"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "313.47",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "434.65"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "626.94",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "869.30"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "46.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "474.65"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "46.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "902.43"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "vector_gb": "2.86",
+   "log_gb_stored": 1800,
+   "cheapest": "B",
+   "most_expensive": "E2",
+   "rank": [
+    "B",
+    "D1",
+    "E1",
+    "A",
+    "C",
+    "D2",
+    "E2"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "56.89",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "609.55"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "250.60",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "443.82"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "456.12",
+     "usage": "0.00",
+     "ops": "180.00",
+     "total": "855.78"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "313.47",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "464.65"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "626.94",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "899.30"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "46.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "474.65"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "46.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "902.43"
+    }
+   }
+  },
+  {
+   "vendors": 100000,
+   "log_gb_day": 20,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "vector_gb": "2.86",
+   "log_gb_stored": 1800,
+   "cheapest": "E1",
+   "most_expensive": "C",
+   "rank": [
+    "E1",
+    "D1",
+    "B",
+    "A",
+    "E2",
+    "D2",
+    "C"
+   ],
+   "usd": {
+    "A": {
+     "fixed": "96.65",
+     "storage": "56.89",
+     "usage": "456.00",
+     "ops": "0.00",
+     "total": "609.55"
+    },
+    "B": {
+     "fixed": "73.22",
+     "storage": "250.60",
+     "usage": "0.00",
+     "ops": "240.00",
+     "total": "563.82"
+    },
+    "C": {
+     "fixed": "219.66",
+     "storage": "456.12",
+     "usage": "0.00",
+     "ops": "360.00",
+     "total": "1035.78"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "313.47",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "494.65"
+    },
+    "D2": {
+     "fixed": "242.36",
+     "storage": "626.94",
+     "usage": "0.00",
+     "ops": "60.00",
+     "total": "929.30"
+    },
+    "E1": {
+     "fixed": "427.78",
+     "storage": "46.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "474.65"
+    },
+    "E2": {
+     "fixed": "855.56",
+     "storage": "46.87",
+     "usage": "0.00",
+     "ops": "0.00",
+     "total": "902.43"
+    }
+   }
+  }
+ ],
+ "breakeven": [
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "3.32"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "5.56"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.73"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "448.20"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "8.76"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "6.93"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.73"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "296.50"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "14.21"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "8.31"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.73"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "144.79"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "3.74"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "6.54"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.63"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "104.58"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "9.87"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "8.16"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.63"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "69.18"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "16.00"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "9.78"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.63"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "33.78"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "5.58"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "12.15"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.37"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "34.86"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "14.73"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "15.15"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.37"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "23.06"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "23.88"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "18.16"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "18.37"
+  },
+  {
+   "vendors": 10000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "11.26"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "0.00"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "1.13"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.49"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "0",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "447.84"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "4.38"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "2.51"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.49"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "30",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "296.13"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "9.82"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "3.88"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.49"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 7,
+   "labor_usd_hour": "60",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "144.42"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "0.00"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "1.33"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.41"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "0",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "104.49"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "4.94"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "2.95"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.41"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "30",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "69.10"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "11.07"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "4.57"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.41"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 30,
+   "labor_usd_hour": "60",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "33.70"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "0.00"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "2.47"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.21"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "0",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "34.83"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "7.36"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "5.48"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.21"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "30",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "23.03"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "B",
+   "log_gb_day": "16.51"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "D1",
+   "log_gb_day": "8.48"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "A",
+   "to": "E1",
+   "log_gb_day": "14.21"
+  },
+  {
+   "vendors": 100000,
+   "retention_days": 90,
+   "labor_usd_hour": "60",
+   "from": "B",
+   "to": "E1",
+   "log_gb_day": "11.23"
+  }
+ ],
+ "hypotheses": {
+  "H1_pgvector_cheapest_at_small": {
+   "result": true,
+   "cheapest": "A",
+   "usd": {
+    "A": "23.78",
+    "B": "197.43",
+    "C": "407.32",
+    "D1": "156.45",
+    "D2": "282.89",
+    "E1": "428.57",
+    "E2": "856.35"
+   }
+  },
+  "H2_ec2_single_cheaper_than_managed_single": {
+   "result": false,
+   "violations": 16,
+   "combinations": 18,
+   "example": {
+    "B": {
+     "fixed": "73.22",
+     "storage": "1.01",
+     "usage": "0.00",
+     "ops": "120.00",
+     "total": "194.23"
+    },
+    "D1": {
+     "fixed": "121.18",
+     "storage": "1.27",
+     "usage": "0.00",
+     "ops": "30.00",
+     "total": "152.45"
+    }
+   }
+  },
+  "H3_serverless_ha_always_most_expensive": {
+   "result": true,
+   "violations": 0,
+   "combinations": 18,
+   "other_most_expensive": []
+  }
+ }
+}

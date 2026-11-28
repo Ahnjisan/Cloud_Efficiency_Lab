@@ -1,0 +1,2261 @@
+{
+ "assumptions": {
+  "tokens": {
+   "tool_schema": 250,
+   "subagent_def": 200,
+   "user": 150,
+   "delegate": 120,
+   "sub_delegate": 100,
+   "tool_call_out": 100,
+   "single_system": 1500,
+   "orch_system": 800,
+   "mid_system": 600,
+   "leaf_system": 400,
+   "r_terms": 150,
+   "r_repair": 150,
+   "r_filter": 300,
+   "r_tco": 300,
+   "r_rfq": 200,
+   "preview": 150,
+   "final_single": 500,
+   "final_orch": 500,
+   "final_analysis": 200,
+   "final_search": 400,
+   "final_quote": 200,
+   "final_rfq": 150,
+   "leaf_final": {
+    "full": 200,
+    "summary": 300,
+    "result_id": 80
+   },
+   "verify_fail_msg": 100,
+   "sum_trigger": 4000,
+   "sum_keep": 20,
+   "sum_trim": 4000,
+   "sum_prompt": 500,
+   "sum_out": 300,
+   "clear_trigger": 4000,
+   "clear_keep": 3,
+   "clear_placeholder": 5,
+   "bytes_per_token": 4,
+   "bytes_per_call_overhead": 2000
+  },
+  "prefix_tokens": {
+   "single": 3250,
+   "orchestrator": 1400,
+   "analysis": 1100,
+   "search": 1500,
+   "partner": 650,
+   "external": 650,
+   "quote": 1000,
+   "rfq": 650
+  },
+  "vendor_list_tokens": {
+   "10": 594,
+   "50": 2963,
+   "200": 11892
+  },
+  "models": {
+   "Claude Haiku 4.5": {
+    "in": "0.0000010000",
+    "out": "0.0000050000",
+    "cache_read": "1.000E-7",
+    "cache_write": "0.0000012500",
+    "min_cache": "4096"
+   },
+   "Claude Sonnet 4.6": {
+    "in": "0.000003",
+    "out": "0.000015",
+    "cache_read": "3E-7",
+    "cache_write": "0.00000375",
+    "min_cache": "1024"
+   }
+  }
+ },
+ "grid": [
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 38996,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 6388,
+   "bytes": 176784,
+   "usd_per_request": "0.044996",
+   "monthly_usd": {
+    "50": "49.50",
+    "200": "197.98",
+    "1000": "989.91"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 38996,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 6388,
+   "bytes": 176784,
+   "usd_per_request": "0.134988",
+   "monthly_usd": {
+    "50": "148.49",
+    "200": "593.95",
+    "1000": "2969.74"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 38996,
+   "output_tokens": 1200,
+   "cache_read": 21658,
+   "cache_write": 6388,
+   "max_call_input": 6388,
+   "bytes": 176784,
+   "usd_per_request": "0.027101",
+   "monthly_usd": {
+    "50": "29.81",
+    "200": "119.24",
+    "1000": "596.22"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 38996,
+   "output_tokens": 1200,
+   "cache_read": 32608,
+   "cache_write": 6388,
+   "max_call_input": 6388,
+   "bytes": 176784,
+   "usd_per_request": "0.051737",
+   "monthly_usd": {
+    "50": "56.91",
+    "200": "227.64",
+    "1000": "1138.22"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.041000",
+   "monthly_usd": {
+    "50": "45.10",
+    "200": "180.40",
+    "1000": "902.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.898,
+   "usd_vs_single_full": 0.911
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.123000",
+   "monthly_usd": {
+    "50": "135.30",
+    "200": "541.20",
+    "1000": "2706.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.898,
+   "usd_vs_single_full": 0.911
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 18550,
+   "cache_write": 5500,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.025680",
+   "monthly_usd": {
+    "50": "28.25",
+    "200": "112.99",
+    "1000": "564.96"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.898,
+   "usd_vs_single_full": 0.948
+  },
+  {
+   "structure": "single",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 29500,
+   "cache_write": 5500,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.047475",
+   "monthly_usd": {
+    "50": "52.22",
+    "200": "208.89",
+    "1000": "1044.45"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.898,
+   "usd_vs_single_full": 0.918
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 60317,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 11126,
+   "bytes": 262068,
+   "usd_per_request": "0.066317",
+   "monthly_usd": {
+    "50": "72.95",
+    "200": "291.79",
+    "1000": "1458.97"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 60317,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 11126,
+   "bytes": 262068,
+   "usd_per_request": "0.198951",
+   "monthly_usd": {
+    "50": "218.85",
+    "200": "875.38",
+    "1000": "4376.92"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 60317,
+   "output_tokens": 1200,
+   "cache_read": 38241,
+   "cache_write": 11126,
+   "max_call_input": 11126,
+   "bytes": 262068,
+   "usd_per_request": "0.034682",
+   "monthly_usd": {
+    "50": "38.15",
+    "200": "152.60",
+    "1000": "763.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 60317,
+   "output_tokens": 1200,
+   "cache_read": 49191,
+   "cache_write": 11126,
+   "max_call_input": 11126,
+   "bytes": 262068,
+   "usd_per_request": "0.074480",
+   "monthly_usd": {
+    "50": "81.93",
+    "200": "327.71",
+    "1000": "1638.56"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.041000",
+   "monthly_usd": {
+    "50": "45.10",
+    "200": "180.40",
+    "1000": "902.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.58,
+   "usd_vs_single_full": 0.618
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.123000",
+   "monthly_usd": {
+    "50": "135.30",
+    "200": "541.20",
+    "1000": "2706.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.58,
+   "usd_vs_single_full": 0.618
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 18550,
+   "cache_write": 5500,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.025680",
+   "monthly_usd": {
+    "50": "28.25",
+    "200": "112.99",
+    "1000": "564.96"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.58,
+   "usd_vs_single_full": 0.74
+  },
+  {
+   "structure": "single",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 29500,
+   "cache_write": 5500,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.047475",
+   "monthly_usd": {
+    "50": "52.22",
+    "200": "208.89",
+    "1000": "1044.45"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.58,
+   "usd_vs_single_full": 0.637
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 140678,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 28984,
+   "bytes": 583512,
+   "usd_per_request": "0.146678",
+   "monthly_usd": {
+    "50": "161.35",
+    "200": "645.38",
+    "1000": "3226.92"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 140678,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 28984,
+   "bytes": 583512,
+   "usd_per_request": "0.440034",
+   "monthly_usd": {
+    "50": "484.04",
+    "200": "1936.15",
+    "1000": "9680.75"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 140678,
+   "output_tokens": 1200,
+   "cache_read": 100744,
+   "cache_write": 28984,
+   "max_call_input": 28984,
+   "bytes": 583512,
+   "usd_per_request": "0.063254",
+   "monthly_usd": {
+    "50": "69.58",
+    "200": "278.32",
+    "1000": "1391.60"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 140678,
+   "output_tokens": 1200,
+   "cache_read": 111694,
+   "cache_write": 28984,
+   "max_call_input": 28984,
+   "bytes": 583512,
+   "usd_per_request": "0.160198",
+   "monthly_usd": {
+    "50": "176.22",
+    "200": "704.87",
+    "1000": "3524.36"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 1.0,
+   "usd_vs_single_full": 1.0
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.041000",
+   "monthly_usd": {
+    "50": "45.10",
+    "200": "180.40",
+    "1000": "902.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.249,
+   "usd_vs_single_full": 0.28
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.123000",
+   "monthly_usd": {
+    "50": "135.30",
+    "200": "541.20",
+    "1000": "2706.00"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.249,
+   "usd_vs_single_full": 0.28
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 18550,
+   "cache_write": 5500,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.025680",
+   "monthly_usd": {
+    "50": "28.25",
+    "200": "112.99",
+    "1000": "564.96"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.249,
+   "usd_vs_single_full": 0.406
+  },
+  {
+   "structure": "single",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 8,
+   "calls_by_agent": {
+    "single": 8
+   },
+   "input_tokens": 35000,
+   "output_tokens": 1200,
+   "cache_read": 29500,
+   "cache_write": 5500,
+   "max_call_input": 5500,
+   "bytes": 160800,
+   "usd_per_request": "0.047475",
+   "monthly_usd": {
+    "50": "52.22",
+    "200": "208.89",
+    "1000": "1044.45"
+   },
+   "calls_vs_single_full": 1.0,
+   "input_vs_single_full": 0.249,
+   "usd_vs_single_full": 0.296
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 39542,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 4208,
+   "bytes": 211008,
+   "usd_per_request": "0.055592",
+   "monthly_usd": {
+    "50": "61.15",
+    "200": "244.60",
+    "1000": "1223.02"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.014,
+   "usd_vs_single_full": 1.235
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 39542,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 4208,
+   "bytes": 211008,
+   "usd_per_request": "0.166776",
+   "monthly_usd": {
+    "50": "183.45",
+    "200": "733.81",
+    "1000": "3669.07"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.014,
+   "usd_vs_single_full": 1.235
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 39542,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 4208,
+   "max_call_input": 4208,
+   "bytes": 211008,
+   "usd_per_request": "0.056644",
+   "monthly_usd": {
+    "50": "62.31",
+    "200": "249.23",
+    "1000": "1246.17"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.014,
+   "usd_vs_single_full": 2.09
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 39542,
+   "output_tokens": 3210,
+   "cache_read": 22158,
+   "cache_write": 15134,
+   "max_call_input": 4208,
+   "bytes": 211008,
+   "usd_per_request": "0.118300",
+   "monthly_usd": {
+    "50": "130.13",
+    "200": "520.52",
+    "1000": "2602.60"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.014,
+   "usd_vs_single_full": 2.287
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "summary",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 33708,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 3220,
+   "bytes": 188472,
+   "usd_per_request": "0.050758",
+   "monthly_usd": {
+    "50": "55.83",
+    "200": "223.34",
+    "1000": "1116.68"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.864,
+   "usd_vs_single_full": 1.128
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "summary",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 33708,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 3220,
+   "bytes": 188472,
+   "usd_per_request": "0.152274",
+   "monthly_usd": {
+    "50": "167.50",
+    "200": "670.01",
+    "1000": "3350.03"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.864,
+   "usd_vs_single_full": 1.128
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "summary",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 33708,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 3220,
+   "bytes": 188472,
+   "usd_per_request": "0.050758",
+   "monthly_usd": {
+    "50": "55.83",
+    "200": "223.34",
+    "1000": "1116.68"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.864,
+   "usd_vs_single_full": 1.873
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "summary",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 33708,
+   "output_tokens": 3410,
+   "cache_read": 18500,
+   "cache_write": 12958,
+   "max_call_input": 3220,
+   "bytes": 188472,
+   "usd_per_request": "0.112042",
+   "monthly_usd": {
+    "50": "123.25",
+    "200": "492.99",
+    "1000": "2464.94"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.864,
+   "usd_vs_single_full": 2.166
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.046130",
+   "monthly_usd": {
+    "50": "50.74",
+    "200": "202.97",
+    "1000": "1014.86"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.802,
+   "usd_vs_single_full": 1.025
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.138390",
+   "monthly_usd": {
+    "50": "152.23",
+    "200": "608.92",
+    "1000": "3044.58"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.802,
+   "usd_vs_single_full": 1.025
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.046130",
+   "monthly_usd": {
+    "50": "50.74",
+    "200": "202.97",
+    "1000": "1014.86"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.802,
+   "usd_vs_single_full": 1.702
+  },
+  {
+   "structure": "tree",
+   "rows": 10,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 17400,
+   "cache_write": 9630,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.098632",
+   "monthly_usd": {
+    "50": "108.50",
+    "200": "433.98",
+    "1000": "2169.92"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.802,
+   "usd_vs_single_full": 1.906
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 70339,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 8946,
+   "bytes": 334196,
+   "usd_per_request": "0.086389",
+   "monthly_usd": {
+    "50": "95.03",
+    "200": "380.11",
+    "1000": "1900.56"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.166,
+   "usd_vs_single_full": 1.303
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 70339,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 8946,
+   "bytes": 334196,
+   "usd_per_request": "0.259167",
+   "monthly_usd": {
+    "50": "285.08",
+    "200": "1140.33",
+    "1000": "5701.67"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.166,
+   "usd_vs_single_full": 1.303
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 70339,
+   "output_tokens": 3210,
+   "cache_read": 29891,
+   "cache_write": 17582,
+   "max_call_input": 8946,
+   "bytes": 334196,
+   "usd_per_request": "0.063883",
+   "monthly_usd": {
+    "50": "70.27",
+    "200": "281.08",
+    "1000": "1405.42"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.166,
+   "usd_vs_single_full": 1.842
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 70339,
+   "output_tokens": 3210,
+   "cache_read": 38741,
+   "cache_write": 29348,
+   "max_call_input": 8946,
+   "bytes": 334196,
+   "usd_per_request": "0.176577",
+   "monthly_usd": {
+    "50": "194.24",
+    "200": "776.94",
+    "1000": "3884.70"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.166,
+   "usd_vs_single_full": 2.371
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "summary",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 38446,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 3813,
+   "bytes": 207424,
+   "usd_per_request": "0.055496",
+   "monthly_usd": {
+    "50": "61.05",
+    "200": "244.18",
+    "1000": "1220.91"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.637,
+   "usd_vs_single_full": 0.837
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "summary",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 38446,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 3813,
+   "bytes": 207424,
+   "usd_per_request": "0.166488",
+   "monthly_usd": {
+    "50": "183.14",
+    "200": "732.55",
+    "1000": "3662.74"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.637,
+   "usd_vs_single_full": 0.837
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "summary",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 38446,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 3813,
+   "bytes": 207424,
+   "usd_per_request": "0.055496",
+   "monthly_usd": {
+    "50": "61.05",
+    "200": "244.18",
+    "1000": "1220.91"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.637,
+   "usd_vs_single_full": 1.6
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "summary",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 38446,
+   "output_tokens": 3410,
+   "cache_read": 18500,
+   "cache_write": 17696,
+   "max_call_input": 3813,
+   "bytes": 207424,
+   "usd_per_request": "0.129810",
+   "monthly_usd": {
+    "50": "142.79",
+    "200": "571.16",
+    "1000": "2855.82"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.637,
+   "usd_vs_single_full": 1.743
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.046130",
+   "monthly_usd": {
+    "50": "50.74",
+    "200": "202.97",
+    "1000": "1014.86"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.519,
+   "usd_vs_single_full": 0.696
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.138390",
+   "monthly_usd": {
+    "50": "152.23",
+    "200": "608.92",
+    "1000": "3044.58"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.519,
+   "usd_vs_single_full": 0.696
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.046130",
+   "monthly_usd": {
+    "50": "50.74",
+    "200": "202.97",
+    "1000": "1014.86"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.519,
+   "usd_vs_single_full": 1.33
+  },
+  {
+   "structure": "tree",
+   "rows": 50,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 17400,
+   "cache_write": 9630,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.098632",
+   "monthly_usd": {
+    "50": "108.50",
+    "200": "433.98",
+    "1000": "2169.92"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.519,
+   "usd_vs_single_full": 1.324
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 186416,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 26804,
+   "bytes": 798504,
+   "usd_per_request": "0.202466",
+   "monthly_usd": {
+    "50": "222.71",
+    "200": "890.85",
+    "1000": "4454.25"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.325,
+   "usd_vs_single_full": 1.38
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "full",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 186416,
+   "output_tokens": 3210,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 26804,
+   "bytes": 798504,
+   "usd_per_request": "0.607398",
+   "monthly_usd": {
+    "50": "668.14",
+    "200": "2672.55",
+    "1000": "13362.76"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.325,
+   "usd_vs_single_full": 1.38
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 186416,
+   "output_tokens": 3210,
+   "cache_read": 92394,
+   "cache_write": 78782,
+   "max_call_input": 26804,
+   "bytes": 798504,
+   "usd_per_request": "0.139007",
+   "monthly_usd": {
+    "50": "152.91",
+    "200": "611.63",
+    "1000": "3058.15"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.325,
+   "usd_vs_single_full": 2.198
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "full",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 186416,
+   "output_tokens": 3210,
+   "cache_read": 101244,
+   "cache_write": 82922,
+   "max_call_input": 26804,
+   "bytes": 798504,
+   "usd_per_request": "0.396231",
+   "monthly_usd": {
+    "50": "435.85",
+    "200": "1743.42",
+    "1000": "8717.08"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 1.325,
+   "usd_vs_single_full": 2.473
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "summary",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 56304,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 12742,
+   "bytes": 278856,
+   "usd_per_request": "0.073354",
+   "monthly_usd": {
+    "50": "80.69",
+    "200": "322.76",
+    "1000": "1613.79"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.4,
+   "usd_vs_single_full": 0.5
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "summary",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 56304,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 12742,
+   "bytes": 278856,
+   "usd_per_request": "0.220062",
+   "monthly_usd": {
+    "50": "242.07",
+    "200": "968.27",
+    "1000": "4841.36"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.4,
+   "usd_vs_single_full": 0.5
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "summary",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 56304,
+   "output_tokens": 3410,
+   "cache_read": 0,
+   "cache_write": 25484,
+   "max_call_input": 12742,
+   "bytes": 278856,
+   "usd_per_request": "0.079725",
+   "monthly_usd": {
+    "50": "87.70",
+    "200": "350.79",
+    "1000": "1753.95"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.4,
+   "usd_vs_single_full": 1.26
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "summary",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 56304,
+   "output_tokens": 3410,
+   "cache_read": 18500,
+   "cache_write": 35554,
+   "max_call_input": 12742,
+   "bytes": 278856,
+   "usd_per_request": "0.196778",
+   "monthly_usd": {
+    "50": "216.46",
+    "200": "865.82",
+    "1000": "4329.10"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.4,
+   "usd_vs_single_full": 1.228
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.046130",
+   "monthly_usd": {
+    "50": "50.74",
+    "200": "202.97",
+    "1000": "1014.86"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.222,
+   "usd_vs_single_full": 0.314
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": false,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.138390",
+   "monthly_usd": {
+    "50": "152.23",
+    "200": "608.92",
+    "1000": "3044.58"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.222,
+   "usd_vs_single_full": 0.314
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Haiku 4.5",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 0,
+   "cache_write": 0,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.046130",
+   "monthly_usd": {
+    "50": "50.74",
+    "200": "202.97",
+    "1000": "1014.86"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.222,
+   "usd_vs_single_full": 0.729
+  },
+  {
+   "structure": "tree",
+   "rows": 200,
+   "mode": "result_id",
+   "cache": true,
+   "model": "Claude Sonnet 4.6",
+   "calls": 20,
+   "calls_by_agent": {
+    "orchestrator": 4,
+    "analysis": 3,
+    "search": 5,
+    "partner": 2,
+    "external": 2,
+    "quote": 2,
+    "rfq": 2
+   },
+   "input_tokens": 31280,
+   "output_tokens": 2970,
+   "cache_read": 17400,
+   "cache_write": 9630,
+   "max_call_input": 2780,
+   "bytes": 177000,
+   "usd_per_request": "0.098632",
+   "monthly_usd": {
+    "50": "108.50",
+    "200": "433.98",
+    "1000": "2169.92"
+   },
+   "calls_vs_single_full": 2.5,
+   "input_vs_single_full": 0.222,
+   "usd_vs_single_full": 0.616
+  }
+ ],
+ "retries": [
+  {
+   "structure": "tree",
+   "mode": "summary",
+   "rows": 50,
+   "fail_rate": "0.05",
+   "max_retry": 1,
+   "base_usd": "0.055496",
+   "retry_usd": [
+    "0.017080",
+    "0.018920",
+    "0.020760"
+   ],
+   "expected_usd": "0.056350",
+   "increase_over_base": 0.0154,
+   "escalation_rate": "0.002500",
+   "monthly_usd": {
+    "50": "61.98",
+    "200": "247.94",
+    "1000": "1239.70"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "summary",
+   "rows": 50,
+   "fail_rate": "0.05",
+   "max_retry": 3,
+   "base_usd": "0.055496",
+   "retry_usd": [
+    "0.017080",
+    "0.018920",
+    "0.020760"
+   ],
+   "expected_usd": "0.056400",
+   "increase_over_base": 0.0163,
+   "escalation_rate": "0.000006",
+   "monthly_usd": {
+    "50": "62.04",
+    "200": "248.16",
+    "1000": "1240.80"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "summary",
+   "rows": 50,
+   "fail_rate": "0.15",
+   "max_retry": 1,
+   "base_usd": "0.055496",
+   "retry_usd": [
+    "0.017080",
+    "0.018920",
+    "0.020760"
+   ],
+   "expected_usd": "0.058058",
+   "increase_over_base": 0.0462,
+   "escalation_rate": "0.022500",
+   "monthly_usd": {
+    "50": "63.86",
+    "200": "255.46",
+    "1000": "1277.28"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "summary",
+   "rows": 50,
+   "fail_rate": "0.15",
+   "max_retry": 3,
+   "base_usd": "0.055496",
+   "retry_usd": [
+    "0.017080",
+    "0.018920",
+    "0.020760"
+   ],
+   "expected_usd": "0.058554",
+   "increase_over_base": 0.0551,
+   "escalation_rate": "0.000506",
+   "monthly_usd": {
+    "50": "64.41",
+    "200": "257.64",
+    "1000": "1288.18"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "summary",
+   "rows": 50,
+   "fail_rate": "0.30",
+   "max_retry": 1,
+   "base_usd": "0.055496",
+   "retry_usd": [
+    "0.017080",
+    "0.018920",
+    "0.020760"
+   ],
+   "expected_usd": "0.060620",
+   "increase_over_base": 0.0923,
+   "escalation_rate": "0.090000",
+   "monthly_usd": {
+    "50": "66.68",
+    "200": "266.73",
+    "1000": "1333.64"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "summary",
+   "rows": 50,
+   "fail_rate": "0.30",
+   "max_retry": 3,
+   "base_usd": "0.055496",
+   "retry_usd": [
+    "0.017080",
+    "0.018920",
+    "0.020760"
+   ],
+   "expected_usd": "0.062883",
+   "increase_over_base": 0.1331,
+   "escalation_rate": "0.008100",
+   "monthly_usd": {
+    "50": "69.17",
+    "200": "276.69",
+    "1000": "1383.43"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.05",
+   "max_retry": 1,
+   "base_usd": "0.086389",
+   "retry_usd": [
+    "0.028932",
+    "0.030772",
+    "0.032612"
+   ],
+   "expected_usd": "0.087836",
+   "increase_over_base": 0.0167,
+   "escalation_rate": "0.002500",
+   "monthly_usd": {
+    "50": "96.62",
+    "200": "386.48",
+    "1000": "1932.38"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.05",
+   "max_retry": 3,
+   "base_usd": "0.086389",
+   "retry_usd": [
+    "0.028932",
+    "0.030772",
+    "0.032612"
+   ],
+   "expected_usd": "0.087917",
+   "increase_over_base": 0.0177,
+   "escalation_rate": "0.000006",
+   "monthly_usd": {
+    "50": "96.71",
+    "200": "386.83",
+    "1000": "1934.17"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.15",
+   "max_retry": 1,
+   "base_usd": "0.086389",
+   "retry_usd": [
+    "0.028932",
+    "0.030772",
+    "0.032612"
+   ],
+   "expected_usd": "0.090729",
+   "increase_over_base": 0.0502,
+   "escalation_rate": "0.022500",
+   "monthly_usd": {
+    "50": "99.80",
+    "200": "399.21",
+    "1000": "1996.03"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.15",
+   "max_retry": 3,
+   "base_usd": "0.086389",
+   "retry_usd": [
+    "0.028932",
+    "0.030772",
+    "0.032612"
+   ],
+   "expected_usd": "0.091531",
+   "increase_over_base": 0.0595,
+   "escalation_rate": "0.000506",
+   "monthly_usd": {
+    "50": "100.68",
+    "200": "402.74",
+    "1000": "2013.69"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.30",
+   "max_retry": 1,
+   "base_usd": "0.086389",
+   "retry_usd": [
+    "0.028932",
+    "0.030772",
+    "0.032612"
+   ],
+   "expected_usd": "0.095069",
+   "increase_over_base": 0.1005,
+   "escalation_rate": "0.090000",
+   "monthly_usd": {
+    "50": "104.58",
+    "200": "418.30",
+    "1000": "2091.51"
+   }
+  },
+  {
+   "structure": "tree",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.30",
+   "max_retry": 3,
+   "base_usd": "0.086389",
+   "retry_usd": [
+    "0.028932",
+    "0.030772",
+    "0.032612"
+   ],
+   "expected_usd": "0.098719",
+   "increase_over_base": 0.1427,
+   "escalation_rate": "0.008100",
+   "monthly_usd": {
+    "50": "108.59",
+    "200": "434.36",
+    "1000": "2171.81"
+   }
+  },
+  {
+   "structure": "single",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.05",
+   "max_retry": 1,
+   "base_usd": "0.066317",
+   "retry_usd": [
+    "0.026752",
+    "0.028552",
+    "0.030352"
+   ],
+   "expected_usd": "0.067655",
+   "increase_over_base": 0.0202,
+   "escalation_rate": "0.002500",
+   "monthly_usd": {
+    "50": "74.42",
+    "200": "297.68",
+    "1000": "1488.40"
+   }
+  },
+  {
+   "structure": "single",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.05",
+   "max_retry": 3,
+   "base_usd": "0.066317",
+   "retry_usd": [
+    "0.026752",
+    "0.028552",
+    "0.030352"
+   ],
+   "expected_usd": "0.067730",
+   "increase_over_base": 0.0213,
+   "escalation_rate": "0.000006",
+   "monthly_usd": {
+    "50": "74.50",
+    "200": "298.01",
+    "1000": "1490.06"
+   }
+  },
+  {
+   "structure": "single",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.15",
+   "max_retry": 1,
+   "base_usd": "0.066317",
+   "retry_usd": [
+    "0.026752",
+    "0.028552",
+    "0.030352"
+   ],
+   "expected_usd": "0.070330",
+   "increase_over_base": 0.0605,
+   "escalation_rate": "0.022500",
+   "monthly_usd": {
+    "50": "77.36",
+    "200": "309.45",
+    "1000": "1547.26"
+   }
+  },
+  {
+   "structure": "single",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.15",
+   "max_retry": 3,
+   "base_usd": "0.066317",
+   "retry_usd": [
+    "0.026752",
+    "0.028552",
+    "0.030352"
+   ],
+   "expected_usd": "0.071075",
+   "increase_over_base": 0.0717,
+   "escalation_rate": "0.000506",
+   "monthly_usd": {
+    "50": "78.18",
+    "200": "312.73",
+    "1000": "1563.64"
+   }
+  },
+  {
+   "structure": "single",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.30",
+   "max_retry": 1,
+   "base_usd": "0.066317",
+   "retry_usd": [
+    "0.026752",
+    "0.028552",
+    "0.030352"
+   ],
+   "expected_usd": "0.074343",
+   "increase_over_base": 0.121,
+   "escalation_rate": "0.090000",
+   "monthly_usd": {
+    "50": "81.78",
+    "200": "327.11",
+    "1000": "1635.54"
+   }
+  },
+  {
+   "structure": "single",
+   "mode": "full",
+   "rows": 50,
+   "fail_rate": "0.30",
+   "max_retry": 3,
+   "base_usd": "0.066317",
+   "retry_usd": [
+    "0.026752",
+    "0.028552",
+    "0.030352"
+   ],
+   "expected_usd": "0.077732",
+   "increase_over_base": 0.1721,
+   "escalation_rate": "0.008100",
+   "monthly_usd": {
+    "50": "85.50",
+    "200": "342.02",
+    "1000": "1710.10"
+   }
+  }
+ ],
+ "hypotheses": {
+  "H1_tree_calls_ge_2x_and_costlier": {
+   "result": true,
+   "single_calls": 8,
+   "tree_calls": 20,
+   "single_usd": "0.066317",
+   "tree_usd": "0.086389"
+  },
+  "H2_result_id_saves_ge_50pct_at_200": {
+   "result": true,
+   "single": {
+    "full_usd": "0.146678",
+    "result_id_usd": "0.041000",
+    "saving": 0.7205
+   },
+   "tree": {
+    "full_usd": "0.202466",
+    "result_id_usd": "0.046130",
+    "saving": 0.7722
+   }
+  },
+  "H3_max3_ge_5pct_over_max1_at_15pct": {
+   "result": false,
+   "max1_usd": "0.058058",
+   "max3_usd": "0.058554",
+   "ratio": 1.0085
+  }
+ }
+}

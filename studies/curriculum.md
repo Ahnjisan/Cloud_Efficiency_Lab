@@ -93,7 +93,7 @@ AWS 서비스별 자원 구조와 과금 방식을 이해하고 비용 발생 �
 | Lambda | Invocation·Duration·Memory·Concurrency, 비용·실행시간 관계, Memory Tuning, 이벤트·요청 패턴 |
 | 네트워크 | VPC, NAT Gateway, VPC Endpoint, Load Balancer, AZ·리전 간 전송, Internet Egress, 서비스 간 호출 비용 |
 | 필요에 따른 확장 | ECS·Fargate·ECR·CloudWatch·DynamoDB·EKS의 자원 구성과 비용; 핵심 서비스 이후 질문에 따라 선택 |
-| 데이터 파이프라인·AI | IoT Core 메시지 계량, Firehose 수집 올림·버퍼, Athena 스캔량·Glue DPU, Bedrock 토큰·캐싱, SageMaker 학습·추론의 유휴 비용 |
+| 데이터 파이프라인·AI | IoT Core 메시지 계량, Firehose 수집 올림·버퍼, Athena 스캔량·Glue DPU, Bedrock 토큰·캐싱·모델 라우팅, SageMaker 학습·추론의 유휴 비용, 검색 저장소 선택(직접 운영·관리형·Serverless·pgvector), 서비스별 VPC 엔드포인트 손익분기 |
 
 ### 핵심 질문
 
@@ -214,7 +214,7 @@ CloudWatch·Prometheus·Grafana, AWS 비용 보고 기능, FOCUS 사양, 태그�
 
 ## 과정 05. Optimization Methods
 
-학습 자료 — [Rightsizing](methods/rightsizing.md) · [예측](methods/forecasting.md) · [이상탐지](methods/anomaly-detection.md) · [구성 최적화](methods/configuration-optimization.md) · [비용 배분](methods/cost-allocation.md) · [서비스 간 분석](methods/cross-service-analysis.md) · [비용 누수 패턴 8가지](methods/cost-leak-patterns.md)
+학습 자료 — [Rightsizing](methods/rightsizing.md) · [예측](methods/forecasting.md) · [이상탐지](methods/anomaly-detection.md) · [구성 최적화](methods/configuration-optimization.md) · [비용 배분](methods/cost-allocation.md) · [서비스 간 분석](methods/cross-service-analysis.md) · [비용 누수 패턴 8가지](methods/cost-leak-patterns.md) · [멀티 에이전트 비용](methods/multi-agent-cost.md) · [대화 컨텍스트 관리](methods/conversation-context-management.md)
 
 ### 목적과 필요성
 
@@ -230,6 +230,7 @@ CloudWatch·Prometheus·Grafana, AWS 비용 보고 기능, FOCUS 사양, 태그�
 | Anomaly Detection | Z-score·EWMA·계절성 기반 탐지·Isolation Forest·예측 오차 기반 탐지, 임계값, 오탐·탐지 지연 |
 | Configuration Optimization | 설정 후보, 비용·성능 목적 함수, 제약 조건, 탐색 비용, 베이지안 최적화 등 기존 방법 |
 | Cost Allocation | 직접·공유 비용, 사용량 기반 배분, 유휴 비용, 배분 정책별 결과 차이 |
+| LLM 에이전트 비용 | 호출 구조(단일·오케스트레이터 트리), 하위 결과 전달(전체·요약·결과 ID), 턴 누적과 컨텍스트 압축, 캐싱과 압축의 상호작용, 검증 재시도의 기대 비용 |
 | Cross-service Analysis | 서비스 의존성, 전송·요청 증폭, 결합 비용, 개별 최적화와 전체 비용 최적화의 차이 |
 
 ### 핵심 질문
