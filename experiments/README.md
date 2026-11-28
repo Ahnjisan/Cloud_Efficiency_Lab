@@ -141,9 +141,11 @@ AWS 자원 생성·실행은 필수가 아닙니다. AWS 등 유료 자원을 �
 - [045 · 업체 벡터 검색·로그 검색 저장소](045-search-log-store/README.md) — 작은 규모는 pgvector + CloudWatch Logs가 최저(23.78 USD/월). 운영 부담을 넣으면 EC2 직접 운영이 관리형보다 비쌈(16/18 조합)
 - [046 · EKS 네트워크 경로와 고정비](046-eks-network-fixed-cost/README.md) — 하루 1,000건에도 Bedrock 트래픽은 월 14.5 GB라 인터페이스 엔드포인트의 비용 근거 없음. S3 게이트웨이만 두는 구성이 최저. 1 AZ 고정비 448 USD/월
 
+- [047 · pgvector와 Elasticsearch의 벡터 검색 지연·재현율](047-vector-search-latency/README.md) — 045의 지연 측정 계획을 로컬 Docker로 실행(합성 벡터 5만 / 20만 개). 지연은 두 엔진 모두 동시 1에서 p95 7 ms 아래라 선택 기준이 못 됨. pgvector 재현율은 0.81~0.87에 머물러 H1 기각(원인 미확인), 메모리 1 GiB 제한에도 p95는 그대로라 H3 기각
+
 기존 실험의 적용 해석: [020](020-bedrock-token-caching/README.md) · [038](038-retry-duplicate-cost/README.md) · [039](039-worker-scale-to-zero/README.md) · [041](041-chatbot-result-size/README.md)에 "수리·구매 에이전트 적용" 절을 추가했고, [002](002-ebs-rule-robustness/README.md) · [013](013-peak-rollback/README.md) · [031](031-container-runtime-cost/README.md)에는 노드·파드 크기 조정을 배포 후 실측으로 미룬다고 적었다.
 
-#### 042~046 테스트 기록 (2026-11-28, Windows 11, Python 3.14.7)
+#### 042~047 테스트 기록 (2026-11-28, Windows 11, Python 3.14.7)
 
 | 실험 | 단위 테스트 | `result.json` 재현 |
 |---|---|---|
@@ -153,6 +155,7 @@ AWS 자원 생성·실행은 필수가 아닙니다. AWS 등 유료 자원을 �
 | 044 | 7개 통과 | 테스트 안에서 재실행·일치 |
 | 045 | 6개 통과 | 테스트 안에서 재실행·일치 |
 | 046 | 7개 통과 | 테스트 안에서 재실행·일치 |
+| 047 (로컬 Docker 실측) | 8개 통과 | 저장된 측정값에서 재계산·일치 |
 
 [최종 연구 보고서](../FINAL-REPORT.md)에서 001~015와 [InfraFit MVP](../infrafit/README.md)의 검증 범위를 함께 볼 수 있다. [InfraFit 개발 전 연구 기록](infrafit-predevelopment-review.md)은 개별 실행과 후속 검증의 맥락을 보존한다.
 
