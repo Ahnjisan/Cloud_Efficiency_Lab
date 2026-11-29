@@ -133,7 +133,7 @@ AWS 자원 생성·실행은 필수가 아닙니다. AWS 등 유료 자원을 �
 
 ### 수리·구매 판단 에이전트의 설계 단계 비용 (로컬·합성·계산)
 
-자연어 구매요청을 받아 수리·구매를 판단하고 업체를 추천한 뒤 ERP 견적요청을 만드는 에이전트(오케스트레이터 + 하위 에이전트, Bedrock, EKS, 서울 리전)를 설계 단계에서 계산한다. AWS를 호출하지 않고, 토큰·호출 흐름·트래픽은 가정값이며 **품질은 측정하지 않았다(비용 차이만)**. 요율은 [2026-11-15 사본](../references/aws-price-list-apn2-2026-11-15.json)과 [추가 요율 기록](scenarios/procurement-agent-rates.json), 호출 흐름은 [공용 모형](scenarios/procurement_agent.py)이다. InfraFit으로 넘길 내용은 [전달 요약](042-046-infrafit-handoff.md)에 있다.
+자연어 구매요청을 받아 수리·구매를 판단하고 업체를 추천한 뒤 ERP 견적요청을 만드는 에이전트(오케스트레이터 + 하위 에이전트, Bedrock, EKS, 서울 리전)를 설계 단계에서 계산한다. AWS를 호출하지 않고, 토큰·호출 흐름·트래픽은 가정값이며 **품질은 측정하지 않았다(비용 차이만)**. 요율은 [2026-11-15 사본](../references/aws-price-list-apn2-2026-11-15.json)과 [추가 요율 기록](scenarios/procurement-agent-rates.json), 호출 흐름은 [공용 모형](scenarios/procurement_agent.py)이다. InfraFit으로 넘길 내용은 [전달 요약](042-050-infrafit-handoff.md)에 있다.
 
 - [042 · 모델 구성과 규칙 전처리](042-model-mix-rule-preprocessing/README.md) — 경량 + 폴백 구성은 대체 비율 66.7%까지 전부 상위보다 쌈. 규칙 전처리 40%의 절감은 7.1%. [평가셋 형식](042-model-mix-rule-preprocessing/evalset-format.md) 정의
 - [043 · 에이전트 호출 구조와 하위 결과 전달](043-agent-call-structure/README.md) — 트리는 호출 2.5배지만 요약 전달이면 단일·전체보다 16% 쌈. 결과 ID 전달은 200건에서 72~77% 절감. Haiku 4.5에서는 트리의 작은 문맥이 캐시되지 않음
@@ -145,9 +145,13 @@ AWS 자원 생성·실행은 필수가 아닙니다. AWS 등 유료 자원을 �
 
 - [048 · pgvector HNSW 재현율이 낮았던 원인](048-pgvector-recall-cause/README.md) — 047의 후속. 원인은 색인 생성 시 ef_construction 64가 작았던 것. 200이면 재현율 0.974, 400이면 0.997(색인 크기 같음, 생성 시간 2배 / 4배). m을 올리는 것은 효과 없음. 병렬 생성은 실행마다 재현율이 달라짐
 
+- [049 · 용어 통일: 단어 임베딩 묶음의 정확도와 단계별 비용](049-term-unification/README.md) — 사내 용어와 업체 표현을 임베딩 묶음으로 잇는 방식을 로컬 공개 모델 3개로 실측(합성 표현 963개 · 사내 용어 123개). 묶음은 순도 0.98이지만 개념 하나가 평균 14.7개로 쪼개져, 거래 이력 다리가 70%여도 작은 AI 판정으로 가는 비율이 52.8%(H1 기각). 공차 0.01 / 0.1 mm 같은 숫자 사양은 전부 섞임. 비용은 요청 LLM 비용의 2.7%로 문제가 아님. 단어 벡터 1,000행에서는 pgvector 플래너가 HNSW 색인을 쓰지 않음(정확 검색 5 ms)
+
+- [050 · 업체 명부·카드 수집 비용](050-vendor-directory-card-cost/README.md) — 카드 1개는 배치 0.0051 / 실시간 0.0101 USD이고 업체당 월 0.15회만 조회돼도 미리 만드는 쪽이 쌈. 범위 5,000곳의 유지비는 월 8 USD인데 범위 밖 요청 10%를 질문할 때 수집하면 147 USD가 더 듦(H1 기각). 범위 5,000곳 + 질문 시 수집(154.72)과 전체 10만 곳 사전 구축(153.22)은 차이 1% 미만. 범위 밖 요청의 대기는 중앙값 273초. 공장등록 전체 수집은 2,000 ~ 3,500건으로 개발계정 한도 안
+
 기존 실험의 적용 해석: [020](020-bedrock-token-caching/README.md) · [038](038-retry-duplicate-cost/README.md) · [039](039-worker-scale-to-zero/README.md) · [041](041-chatbot-result-size/README.md)에 "수리·구매 에이전트 적용" 절을 추가했고, [002](002-ebs-rule-robustness/README.md) · [013](013-peak-rollback/README.md) · [031](031-container-runtime-cost/README.md)에는 노드·파드 크기 조정을 배포 후 실측으로 미룬다고 적었다.
 
-#### 042~048 테스트 기록 (2026-11-28, Windows 11, Python 3.14.7)
+#### 042~050 테스트 기록 (2026-11-28, Windows 11, Python 3.14.7)
 
 | 실험 | 단위 테스트 | `result.json` 재현 |
 |---|---|---|
@@ -159,6 +163,8 @@ AWS 자원 생성·실행은 필수가 아닙니다. AWS 등 유료 자원을 �
 | 046 | 7개 통과 | 테스트 안에서 재실행·일치 |
 | 047 (로컬 Docker 실측) | 8개 통과 | 저장된 측정값에서 재계산·일치 |
 | 048 (로컬 Docker 실측, 2026-11-29) | 8개 통과 | 저장된 측정값에서 재계산·일치 |
+| 049 (로컬 임베딩·Docker 실측, 2026-11-29) | 13개 통과 | 저장된 측정값에서 재계산·일치. 측정 스크립트는 저장소 밖 가상환경·모델 필요 |
+| 050 (2026-11-29) | 11개 통과 | 테스트 안에서 재실행·일치 |
 
 [최종 연구 보고서](../FINAL-REPORT.md)에서 001~015와 [InfraFit MVP](../infrafit/README.md)의 검증 범위를 함께 볼 수 있다. [InfraFit 개발 전 연구 기록](infrafit-predevelopment-review.md)은 개별 실행과 후속 검증의 맥락을 보존한다.
 

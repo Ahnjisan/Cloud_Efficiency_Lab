@@ -1,0 +1,88 @@
+{
+ "vectors": "bge-m3_word",
+ "rows": 963,
+ "queries": 123,
+ "dim": 1024,
+ "image": "pgvector/pgvector:pg17",
+ "k": 10,
+ "ef_search": 40,
+ "bench": {
+  "warmup": 50,
+  "measured": 500,
+  "clients": 1
+ },
+ "docker": "29.8.2",
+ "versions": [
+  "PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+  "0.8.7"
+ ],
+ "table_bytes": 5496832,
+ "exact": {
+  "latency": {
+   "n": 500,
+   "p50_ms": 4.855,
+   "p95_ms": 6.279,
+   "mean_ms": 5.016
+  },
+  "uses_index": false
+ },
+ "hnsw": {
+  "m16_efc64": {
+   "m": 16,
+   "ef_construction": 64,
+   "build_s": 0.71,
+   "index_bytes": 7897088,
+   "uses_index": false,
+   "recall_at_10": 1.0,
+   "top1_agreement": 1.0,
+   "latency": {
+    "n": 500,
+    "p50_ms": 4.851,
+    "p95_ms": 6.426,
+    "mean_ms": 5.022
+   }
+  },
+  "m16_efc200": {
+   "m": 16,
+   "ef_construction": 200,
+   "build_s": 0.79,
+   "index_bytes": 7897088,
+   "uses_index": false,
+   "recall_at_10": 1.0,
+   "top1_agreement": 1.0,
+   "latency": {
+    "n": 500,
+    "p50_ms": 4.822,
+    "p95_ms": 6.236,
+    "mean_ms": 4.951
+   }
+  }
+ },
+ "exact_scaled": {
+  "100000": {
+   "rows": 100000,
+   "table_bytes": 558137344,
+   "generate_s": 19.8,
+   "latency": {
+    "n": 500,
+    "p50_ms": 530.844,
+    "p95_ms": 653.901,
+    "mean_ms": 531.641
+   }
+  },
+  "200000": {
+   "rows": 200000,
+   "table_bytes": 1116258304,
+   "generate_s": 30.2,
+   "latency": {
+    "n": 500,
+    "p50_ms": 676.23,
+    "p95_ms": 892.184,
+    "mean_ms": 702.954
+   }
+  }
+ },
+ "cleanup": {
+  "left": []
+ }
+}

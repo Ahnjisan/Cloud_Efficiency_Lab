@@ -1,0 +1,16 @@
+{
+ "note": "Embedding rates that are not in references/aws-price-list-apn2-2026-11-15.json. Seoul (ap-northeast-2), On-Demand, no free tier, no tax. Read from the public Price List offer files on 2026-11-29. Used for cost only; the embedding quality of these models was not measured.",
+ "titan_text_embeddings_v2": {
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/ap-northeast-2/index.json",
+  "publicationDate": "2026-11-29T01:48:22Z",
+  "usagetype": ["APN2-TitanEmbeddingV2-Text-input-tokens", "APN2-TitanEmbeddingV2-Text-input-tokens-batch"],
+  "on_demand_usd_per_1m_tokens": "0.024592",
+  "batch_usd_per_1m_tokens": "0.012296"
+ },
+ "cohere_embed_v4": {
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/ap-northeast-2/index.json",
+  "publicationDate": "2026-11-23T09:58:41Z",
+  "usagetype": ["APN2-MP:APN2_InputTokenCount-Units"],
+  "on_demand_usd_per_1m_tokens": "0.12"
+ }
+}
