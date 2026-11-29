@@ -30,7 +30,7 @@ Docker·Kubernetes 자체의 구조와 자원 관리는 [Platforms](../platforms
 
 - [EC2 비용 산정 01 — 인스턴스 실행 상태와 컴퓨팅 비용](ec2/README.md): 중지 후 남는 비용, 상태별 컴퓨팅 과금과 가상 계산 예제
 - [EBS 비용 산정 01 — 볼륨 유형·용량·IOPS·Throughput](ebs/README.md)에서 gp2·gp3의 과금 구조와 전환 조건을 비교합니다.
-- [A-03. EBS 스냅샷 비용 산정 — 증분 저장·삭제·보존](ebs/snapshots.md)
+- [EBS 비용 산정 02 — 스냅샷의 증분 저장·삭제·보존](ebs/snapshots.md)
 - [S3 비용 산정 01 — Storage Class와 요청·조회·전송 비용](s3/README.md)
 - [S3 비용 산정 02 — Lifecycle과 Intelligent-Tiering 비교](s3/lifecycle-intelligent-tiering.md)
 - [RDS 비용 산정 01 — DB 인스턴스·스토리지·Multi-AZ](rds/README.md)

@@ -1,0 +1,46 @@
+{
+ "note": "Inputs taken from the removed accuracy part of this experiment (synthetic terms, local bge-m3 embeddings, 2026-11-29). They are not recomputed here.",
+ "baseline": "bge-m3|word|mid",
+ "stage_share_by_bridge": {
+  "0.0": {
+   "exact": 0.187,
+   "normalize": 0.1545,
+   "bridge": 0.0,
+   "embedding": 0.0,
+   "small_ai": 0.6585
+  },
+  "0.3": {
+   "exact": 0.187,
+   "normalize": 0.1545,
+   "bridge": 0.0407,
+   "embedding": 0.0,
+   "small_ai": 0.6179
+  },
+  "0.7": {
+   "exact": 0.187,
+   "normalize": 0.1545,
+   "bridge": 0.1301,
+   "embedding": 0.0,
+   "small_ai": 0.5285
+  }
+ },
+ "stage_share_range_other_configs": {
+  "no_bridge_small_ai": [
+   0.585,
+   0.659
+  ],
+  "bridge_70_small_ai": [
+   0.358,
+   0.577
+  ]
+ },
+ "synthetic_data": {
+  "vendors": 5000,
+  "pieces_per_vendor": 2.5804,
+  "tokens_per_piece": 4.926,
+  "expressions": 963,
+  "tokens_per_expression": 5.998,
+  "internal_terms": 123,
+  "tokens_per_internal_term": 3.992
+ }
+}

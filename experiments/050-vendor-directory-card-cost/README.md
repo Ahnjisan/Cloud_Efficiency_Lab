@@ -1,6 +1,6 @@
 # 050 — 업체 명부·카드 수집 비용 (계산)
 
-[실험 목차](../README.md) · [039 워커 0까지 축소](../039-worker-scale-to-zero/README.md) · [043 호출 구조](../043-agent-call-structure/README.md) · [045 검색·로그 저장소 비용](../045-search-log-store/README.md) · [049 용어 통일](../049-term-unification/README.md) · [공용 모형](../scenarios/procurement_agent.py)
+[실험 목차](../README.md) · [039 워커 0까지 축소](../039-worker-scale-to-zero/README.md) · [043 호출 구조](../043-agent-call-structure/README.md) · [045 검색·로그 저장소 비용](../045-search-log-store/README.md) · [049 용어 처리 비용](../049-term-unification/README.md) · [공용 모형](../scenarios/procurement_agent.py)
 
 **재현 PASS. H1·H2 기각, H3 지지.** 실행 전 결정은 2026-11-29에 먼저 쓰고 그 뒤 계산했다. 실행 후 가설·판정 기준을 바꾸지 않았다.
 

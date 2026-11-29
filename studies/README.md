@@ -29,7 +29,7 @@ AWS 서비스별 작동 원리, 과금 항목과 비용 산정, 자원 구성과
 - [클라우드 비용과 자원 효율의 기초](foundations/README.md)
 - [EC2 비용 산정 01 — 인스턴스 실행 상태와 컴퓨팅 비용](aws/ec2/README.md)
 - [EBS 비용 산정 01 — 볼륨 유형·용량·IOPS·Throughput](aws/ebs/README.md)
-- [A-03. EBS 스냅샷 비용 산정 — 증분 저장·삭제·보존](aws/ebs/snapshots.md)
+- [EBS 비용 산정 02 — 스냅샷의 증분 저장·삭제·보존](aws/ebs/snapshots.md)
 - [S3 비용 산정 01 — Storage Class와 요청·조회·전송 비용](aws/s3/README.md)
 - [S3 비용 산정 02 — Lifecycle과 Intelligent-Tiering 비교](aws/s3/lifecycle-intelligent-tiering.md)
 - [RDS 비용 산정 01 — DB 인스턴스·스토리지·Multi-AZ](aws/rds/README.md)
