@@ -1,0 +1,11 @@
+{
+ "note": "Seoul (ap-northeast-2) EBS On-Demand rates used by experiment 053. Same values as InfraFit pricing snapshot ec2-ebs-ondemand-apn2-2026-11-11 (extracted from the AWS Price List EC2 offer). Checked 2026-12-07.",
+ "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/ap-northeast-2/index.csv",
+ "publicationDate": "2026-11-10T17:38:52Z",
+ "unit": "USD per GiB-month / per provisioned IOPS-month above 3,000 / per provisioned MiB/s-month above 125",
+ "gp2_gib_month": "0.114",
+ "gp3_gib_month": "0.0912",
+ "gp3_iops_month_over_3000": "0.0057",
+ "gp3_mibps_month_over_125": "0.0456",
+ "performance_source": "https://docs.aws.amazon.com/ebs/latest/userguide/general-purpose.html (gp2: 3 IOPS/GiB, min 100, max 16,000, burst to 3,000 below 1,000 GiB; throughput 128 MiB/s at <=170 GiB, burst 250 MiB/s at 171-333 GiB, 250 MiB/s at >=334 GiB. gp3: 3,000 IOPS and 125 MiB/s included, up to 500 IOPS/GiB and 0.25 MiB/s per IOPS). Read 2026-12-07"
+}

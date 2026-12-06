@@ -1,0 +1,117 @@
+{
+ "snapshot": "ec2-ebs-ondemand-apn2-2026-11-11",
+ "all_equal": true,
+ "decisions_match": true,
+ "cases": [
+  {
+   "id": "vol-syn-008",
+   "infrafit_gp2_usd": "0.9120000000",
+   "infrafit_gp3_usd": "0.8664000000",
+   "lab_gp2_usd": "0.912",
+   "lab_gp3_usd": "0.8664",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-020",
+   "infrafit_gp2_usd": "2.2800000000",
+   "infrafit_gp3_usd": "1.9608000000",
+   "lab_gp2_usd": "2.280",
+   "lab_gp3_usd": "1.9608",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-100",
+   "infrafit_gp2_usd": "11.4000000000",
+   "infrafit_gp3_usd": "9.2568000000",
+   "lab_gp2_usd": "11.400",
+   "lab_gp3_usd": "9.2568",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-500",
+   "infrafit_gp2_usd": "57.0000000000",
+   "infrafit_gp3_usd": "51.3000000000",
+   "lab_gp2_usd": "57.000",
+   "lab_gp3_usd": "51.3000",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-1000",
+   "infrafit_gp2_usd": "114.0000000000",
+   "infrafit_gp3_usd": "96.9000000000",
+   "lab_gp2_usd": "114.000",
+   "lab_gp3_usd": "96.9000",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-2000",
+   "infrafit_gp2_usd": "228.0000000000",
+   "infrafit_gp3_usd": "205.2000000000",
+   "lab_gp2_usd": "228.000",
+   "lab_gp3_usd": "205.2000",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "hold",
+   "expected_decision": "hold"
+  },
+  {
+   "id": "vol-syn-5000",
+   "infrafit_gp2_usd": "570.0000000000",
+   "infrafit_gp3_usd": "530.1000000000",
+   "lab_gp2_usd": "570.000",
+   "lab_gp3_usd": "530.1000",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "hold",
+   "expected_decision": "hold"
+  },
+  {
+   "id": "vol-syn-2000-used",
+   "infrafit_gp2_usd": "228.0000000000",
+   "infrafit_gp3_usd": "182.4000000000",
+   "lab_gp2_usd": "228.000",
+   "lab_gp3_usd": "182.4000",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-5000-used",
+   "infrafit_gp2_usd": "570.0000000000",
+   "infrafit_gp3_usd": "526.6800000000",
+   "lab_gp2_usd": "570.000",
+   "lab_gp3_usd": "526.6800",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  },
+  {
+   "id": "vol-syn-020-burst",
+   "infrafit_gp2_usd": "2.2800000000",
+   "infrafit_gp3_usd": "1.9608000000",
+   "lab_gp2_usd": "2.280",
+   "lab_gp3_usd": "1.9608",
+   "gp2_equal": true,
+   "gp3_equal": true,
+   "decision": "candidate",
+   "expected_decision": "candidate"
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "rates": {
+  "gp2_gib_month": "0.114",
+  "gp3_gib_month": "0.0912",
+  "gp3_iops_month_over_3000": "0.0057",
+  "gp3_mibps_month_over_125": "0.0456"
+ },
+ "rates_source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/ap-northeast-2/index.csv",
+ "rates_publication": "2026-11-10T17:38:52Z",
+ "assumptions": {
+  "headroom": "1.2",
+  "saving_target": "0.10",
+  "sizes_gib": [
+   8,
+   20,
+   100,
+   500,
+   1000,
+   2000,
+   5000
+  ],
+  "hours_month": 730
+ },
+ "grid": [
+  {
+   "size_gib": 8,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 100,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "0.9120",
+   "gp3_usd": "0.8664",
+   "saving_usd": "0.0456",
+   "saving_ratio": "0.0500",
+   "gp3_base_usd": "0.7296",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": true,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 3,
+   "iops_shortfall": 0
+  },
+  {
+   "size_gib": 20,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 100,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "2.2800",
+   "gp3_usd": "1.9608",
+   "saving_usd": "0.3192",
+   "saving_ratio": "0.1400",
+   "gp3_base_usd": "1.8240",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": true,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 3,
+   "iops_shortfall": 0
+  },
+  {
+   "size_gib": 100,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 300,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "11.4000",
+   "gp3_usd": "9.2568",
+   "saving_usd": "2.1432",
+   "saving_ratio": "0.1880",
+   "gp3_base_usd": "9.1200",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": true,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 3,
+   "iops_shortfall": 0
+  },
+  {
+   "size_gib": 500,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 1500,
+    "peak_iops": 3000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 250,
+   "gp3_iops": 3000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "57.0000",
+   "gp3_usd": "51.3000",
+   "saving_usd": "5.7000",
+   "saving_ratio": "0.1000",
+   "gp3_base_usd": "45.6000",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": true,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 125,
+   "iops_shortfall": 0
+  },
+  {
+   "size_gib": 1000,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 3000,
+    "peak_iops": 3000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 250,
+   "gp3_iops": 3000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "114.0000",
+   "gp3_usd": "96.9000",
+   "saving_usd": "17.1000",
+   "saving_ratio": "0.1500",
+   "gp3_base_usd": "91.2000",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": true,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 125,
+   "iops_shortfall": 0
+  },
+  {
+   "size_gib": 2000,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 6000,
+    "peak_iops": 6000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 6000,
+   "need_mibps": 250,
+   "gp3_iops": 6000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "hold",
+   "code": "ebs-gp3-usage-missing",
+   "gp2_usd": "228.0000",
+   "gp3_usd": "205.2000",
+   "saving_usd": "22.8000",
+   "saving_ratio": "0.1000",
+   "gp3_base_usd": "182.4000",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": false,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 125,
+   "iops_shortfall": 3000
+  },
+  {
+   "size_gib": 5000,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 15000,
+    "peak_iops": 15000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 15000,
+   "need_mibps": 250,
+   "gp3_iops": 15000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "hold",
+   "code": "ebs-gp3-usage-missing",
+   "gp2_usd": "570.0000",
+   "gp3_usd": "530.1000",
+   "saving_usd": "39.9000",
+   "saving_ratio": "0.0700",
+   "gp3_base_usd": "456.0000",
+   "gp3_base_saving_ratio": "0.2000",
+   "gp3_base_covers_iops": false,
+   "gp3_base_covers_mibps": false,
+   "throughput_shortfall_mibps": 125,
+   "iops_shortfall": 12000
+  }
+ ],
+ "dense_scan_1_to_16384": {
+  "min_saving_ratio": "-1.0000",
+  "at_size_gib": 1,
+  "keep_ranges_gib": [
+   [
+    1,
+    6
+   ],
+   [
+    171,
+    250
+   ]
+  ],
+  "accepting_3_mibps_shortfall_keep_ranges_gib": [
+   [
+    171,
+    250
+   ]
+  ]
+ },
+ "fixture_cases": [
+  {
+   "id": "vol-syn-008",
+   "size_gib": 8,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 100,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "0.9120",
+   "gp3_usd": "0.8664",
+   "saving_usd": "0.0456",
+   "saving_ratio": "0.0500"
+  },
+  {
+   "id": "vol-syn-020",
+   "size_gib": 20,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 100,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "2.2800",
+   "gp3_usd": "1.9608",
+   "saving_usd": "0.3192",
+   "saving_ratio": "0.1400"
+  },
+  {
+   "id": "vol-syn-100",
+   "size_gib": 100,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 300,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "11.4000",
+   "gp3_usd": "9.2568",
+   "saving_usd": "2.1432",
+   "saving_ratio": "0.1880"
+  },
+  {
+   "id": "vol-syn-500",
+   "size_gib": 500,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 1500,
+    "peak_iops": 3000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 250,
+   "gp3_iops": 3000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "57.0000",
+   "gp3_usd": "51.3000",
+   "saving_usd": "5.7000",
+   "saving_ratio": "0.1000"
+  },
+  {
+   "id": "vol-syn-1000",
+   "size_gib": 1000,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 3000,
+    "peak_iops": 3000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 250,
+   "gp3_iops": 3000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "114.0000",
+   "gp3_usd": "96.9000",
+   "saving_usd": "17.1000",
+   "saving_ratio": "0.1500"
+  },
+  {
+   "id": "vol-syn-2000",
+   "size_gib": 2000,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 6000,
+    "peak_iops": 6000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 6000,
+   "need_mibps": 250,
+   "gp3_iops": 6000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "hold",
+   "code": "ebs-gp3-usage-missing",
+   "gp2_usd": "228.0000",
+   "gp3_usd": "205.2000",
+   "saving_usd": "22.8000",
+   "saving_ratio": "0.1000"
+  },
+  {
+   "id": "vol-syn-5000",
+   "size_gib": 5000,
+   "basis": "gp2_max_performance",
+   "gp2": {
+    "baseline_iops": 15000,
+    "peak_iops": 15000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 15000,
+   "need_mibps": 250,
+   "gp3_iops": 15000,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "hold",
+   "code": "ebs-gp3-usage-missing",
+   "gp2_usd": "570.0000",
+   "gp3_usd": "530.1000",
+   "saving_usd": "39.9000",
+   "saving_ratio": "0.0700"
+  },
+  {
+   "id": "vol-syn-2000-used",
+   "size_gib": 2000,
+   "basis": "observed_peak_x1.2_capped_at_gp2",
+   "gp2": {
+    "baseline_iops": 6000,
+    "peak_iops": 6000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 1440,
+   "need_mibps": 72,
+   "gp3_iops": 3000,
+   "gp3_mibps": 125,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-base-covers",
+   "gp2_usd": "228.0000",
+   "gp3_usd": "182.4000",
+   "saving_usd": "45.6000",
+   "saving_ratio": "0.2000"
+  },
+  {
+   "id": "vol-syn-5000-used",
+   "size_gib": 5000,
+   "basis": "observed_peak_x1.2_capped_at_gp2",
+   "gp2": {
+    "baseline_iops": 15000,
+    "peak_iops": 15000,
+    "peak_mibps": 250,
+    "throughput_is_burst": false
+   },
+   "need_iops": 14400,
+   "need_mibps": 250,
+   "gp3_iops": 14400,
+   "gp3_mibps": 250,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "570.0000",
+   "gp3_usd": "526.6800",
+   "saving_usd": "43.3200",
+   "saving_ratio": "0.0760"
+  },
+  {
+   "id": "vol-syn-020-burst",
+   "size_gib": 20,
+   "basis": "observed_peak_x1.2_capped_at_gp2",
+   "gp2": {
+    "baseline_iops": 100,
+    "peak_iops": 3000,
+    "peak_mibps": 128,
+    "throughput_is_burst": false
+   },
+   "need_iops": 3000,
+   "need_mibps": 128,
+   "gp3_iops": 3000,
+   "gp3_mibps": 128,
+   "gp3_feasible": true,
+   "decision": "candidate",
+   "code": "ebs-gp3-with-provisioned",
+   "gp2_usd": "2.2800",
+   "gp3_usd": "1.9608",
+   "saving_usd": "0.3192",
+   "saving_ratio": "0.1400"
+  }
+ ],
+ "hypotheses": {
+  "H1_gp3_base_covers_gp2_up_to_1000": {
+   "result": false,
+   "iops_covered": [
+    8,
+    20,
+    100,
+    500,
+    1000
+   ],
+   "mibps_covered": []
+  },
+  "H2_matched_gp3_saves_10pct_all_sizes": {
+   "result": false,
+   "below_target": [
+    8,
+    5000
+   ]
+  }
+ }
+}

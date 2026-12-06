@@ -1,0 +1,15 @@
+{
+ "note": "Synthetic gp2 volumes for cross-checking experiment 053 against InfraFit cost/ec2_ebs.py ebs_monthly(). Not real resources. Fields follow InfraFit data-contract 5.4 volumes (type, size_gib) plus optional observed peaks.",
+ "cases": [
+  {"id": "vol-syn-008", "type": "gp2", "size_gib": 8, "expected_decision": "candidate"},
+  {"id": "vol-syn-020", "type": "gp2", "size_gib": 20, "expected_decision": "candidate"},
+  {"id": "vol-syn-100", "type": "gp2", "size_gib": 100, "expected_decision": "candidate"},
+  {"id": "vol-syn-500", "type": "gp2", "size_gib": 500, "expected_decision": "candidate"},
+  {"id": "vol-syn-1000", "type": "gp2", "size_gib": 1000, "expected_decision": "candidate"},
+  {"id": "vol-syn-2000", "type": "gp2", "size_gib": 2000, "expected_decision": "hold"},
+  {"id": "vol-syn-5000", "type": "gp2", "size_gib": 5000, "expected_decision": "hold"},
+  {"id": "vol-syn-2000-used", "type": "gp2", "size_gib": 2000, "observed_peak_iops": 1200, "observed_peak_mibps": 60, "expected_decision": "candidate"},
+  {"id": "vol-syn-5000-used", "type": "gp2", "size_gib": 5000, "observed_peak_iops": 12000, "observed_peak_mibps": 240, "expected_decision": "candidate"},
+  {"id": "vol-syn-020-burst", "type": "gp2", "size_gib": 20, "observed_peak_iops": 2900, "observed_peak_mibps": 120, "expected_decision": "candidate"}
+ ]
+}
