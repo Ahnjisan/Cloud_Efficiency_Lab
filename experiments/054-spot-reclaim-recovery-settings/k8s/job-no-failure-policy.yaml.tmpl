@@ -1,0 +1,36 @@
+# Post-hoc variant: no pod failure policy, so the default podReplacementPolicy is TerminatingOrFailed.
+# Long job that prefers the worker node (the one we reclaim). __NAME__ / __CKPT__ are filled by measure.py.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: __NAME__
+spec:
+  backoffLimit: 3
+  template:
+    metadata: {labels: {app: __NAME__}}
+    spec:
+      restartPolicy: Never
+      terminationGracePeriodSeconds: 5
+      tolerations:
+        - {key: node.kubernetes.io/unreachable, operator: Exists, effect: NoExecute, tolerationSeconds: __TOL__}
+        - {key: node.kubernetes.io/not-ready, operator: Exists, effect: NoExecute, tolerationSeconds: __TOL__}
+      affinity:
+        nodeAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              preference: {matchExpressions: [{key: kubernetes.io/hostname, operator: In, values: [spot054-m02]}]}
+      containers:
+        - name: job
+          image: busybox:1.37
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "/scripts/job.sh"]
+          env:
+            - {name: JOB, value: __NAME__}
+            - {name: CKPT, value: "__CKPT__"}
+            - {name: STEPS, value: "120"}
+            - {name: EVERY, value: "10"}
+            - name: NODE
+              valueFrom: {fieldRef: {fieldPath: spec.nodeName}}
+          resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {cpu: 100m, memory: 32Mi}}
+          volumeMounts: [{name: scripts, mountPath: /scripts}]
+      volumes: [{name: scripts, configMap: {name: scripts}}]

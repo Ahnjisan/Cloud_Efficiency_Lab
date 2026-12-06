@@ -1,0 +1,265 @@
+{
+ "env": {
+  "server_version": "v1.37.0",
+  "docker": "29.8.2"
+ },
+ "node_monitor_grace_period": "default",
+ "reps": 3,
+ "reclaim_node_kept": {
+  "300": {
+   "ok_reps": 3,
+   "errors": 0,
+   "node_notready_after_s": {
+    "n": 3,
+    "mean": 46.48,
+    "median": 46.81,
+    "min": 44.27,
+    "max": 48.35
+   },
+   "web_replacement_ready_after_s": {
+    "n": 3,
+    "mean": 348.44,
+    "median": 349.94,
+    "min": 345.4,
+    "max": 349.97
+   },
+   "web_replacement_values": [
+    345.4,
+    349.97,
+    349.94
+   ],
+   "last_failure_after_s": {
+    "n": 3,
+    "mean": 81.57,
+    "median": 56.1,
+    "min": 42.59,
+    "max": 146.02
+   },
+   "probe_failures": [
+    31,
+    36,
+    38
+   ],
+   "probes": [
+    1989,
+    1961,
+    1952
+   ],
+   "ckpt_restart_after_s": [
+    null,
+    null,
+    null
+   ],
+   "ckpt_start_step": [
+    null,
+    null,
+    null
+   ],
+   "ckpt_step_before": [
+    35,
+    30,
+    30
+   ],
+   "nockpt_restart_after_s": [
+    null,
+    null,
+    null
+   ],
+   "nockpt_start_step": [
+    null,
+    null,
+    null
+   ]
+  },
+  "30": {
+   "ok_reps": 3,
+   "errors": 0,
+   "node_notready_after_s": {
+    "n": 3,
+    "mean": 45.77,
+    "median": 45.41,
+    "min": 42.12,
+    "max": 49.78
+   },
+   "web_replacement_ready_after_s": {
+    "n": 3,
+    "mean": 78.2,
+    "median": 77.88,
+    "min": 74.31,
+    "max": 82.42
+   },
+   "web_replacement_values": [
+    82.42,
+    77.88,
+    74.31
+   ],
+   "last_failure_after_s": {
+    "n": 3,
+    "mean": 58.04,
+    "median": 44.21,
+    "min": 41.47,
+    "max": 88.44
+   },
+   "probe_failures": [
+    36,
+    32,
+    31
+   ],
+   "probes": [
+    685,
+    699,
+    707
+   ],
+   "ckpt_restart_after_s": [
+    null,
+    null,
+    null
+   ],
+   "ckpt_start_step": [
+    null,
+    null,
+    null
+   ],
+   "ckpt_step_before": [
+    36,
+    30,
+    30
+   ],
+   "nockpt_restart_after_s": [
+    null,
+    null,
+    null
+   ],
+   "nockpt_start_step": [
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ "pod_start": {
+  "busybox:1.37|uncached": {
+   "ready_after_s": {
+    "n": 3,
+    "mean": 4.66,
+    "median": 4.65,
+    "min": 4.47,
+    "max": 4.87
+   },
+   "values": [
+    4.65,
+    4.87,
+    4.47
+   ],
+   "pull_s": [
+    3.354,
+    3.819,
+    3.258
+   ]
+  },
+  "busybox:1.37|cached": {
+   "ready_after_s": {
+    "n": 3,
+    "mean": 1.18,
+    "median": 1.16,
+    "min": 1.15,
+    "max": 1.22
+   },
+   "values": [
+    1.22,
+    1.15,
+    1.16
+   ],
+   "pull_s": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "python:3.13-slim|uncached": {
+   "ready_after_s": {
+    "n": 3,
+    "mean": 8.65,
+    "median": 8.64,
+    "min": 8.38,
+    "max": 8.93
+   },
+   "values": [
+    8.38,
+    8.93,
+    8.64
+   ],
+   "pull_s": [
+    7.4,
+    7.552,
+    7.533
+   ]
+  },
+  "python:3.13-slim|cached": {
+   "ready_after_s": {
+    "n": 3,
+    "mean": 1.17,
+    "median": 1.18,
+    "min": 1.12,
+    "max": 1.2
+   },
+   "values": [
+    1.18,
+    1.12,
+    1.2
+   ],
+   "pull_s": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "uncached_minus_cached_s": {
+  "busybox:1.37": [
+   3.43,
+   3.72,
+   3.31
+  ],
+  "python:3.13-slim": [
+   7.2,
+   7.81,
+   7.44
+  ]
+ },
+ "hypotheses": {
+  "H1_300_ge_300s_and_30_le_120s": {
+   "result": true,
+   "t300": [
+    345.4,
+    349.97,
+    349.94
+   ],
+   "t30": [
+    82.42,
+    77.88,
+    74.31
+   ]
+  },
+  "H2_last_failure_differs_le_10s": {
+   "result": false,
+   "mean_300": 81.57,
+   "mean_30": 58.04
+  },
+  "H3_python_uncached_ge_10s_busybox_le_5s": {
+   "result": false,
+   "diff": {
+    "busybox:1.37": [
+     3.43,
+     3.72,
+     3.31
+    ],
+    "python:3.13-slim": [
+     7.2,
+     7.81,
+     7.44
+    ]
+   }
+  }
+ }
+}
