@@ -1,0 +1,287 @@
+{
+ "results": [
+  {
+   "mode": "X",
+   "toleration_s": 300,
+   "rep": 1,
+   "observed_s": 80.6,
+   "events_s": {
+    "node_notready": 3.7,
+    "web_two_ready_elsewhere": 4.9,
+    "instance_shutting_down": 8.8,
+    "instance_terminated": 31.0,
+    "node_deleted": 33.1,
+    "new_node_registered": 67.3,
+    "new_node_ready": 79.5,
+    "web_target_pod_deleting": 80.6
+   },
+   "probes": 383,
+   "probe_failures": 1,
+   "first_failure_s": 2.13,
+   "last_failure_s": 2.13,
+   "failure_offsets_s": [
+    2.13
+   ],
+   "jobs": {
+    "pfp": {
+     "step_before": 42,
+     "start_step": 50,
+     "same_node": false,
+     "restart_after_s": 22.1
+    },
+    "def": {
+     "step_before": 43,
+     "start_step": 40,
+     "same_node": false,
+     "restart_after_s": 15.3
+    }
+   },
+   "pull_on_new_node": {
+    "ready": true,
+    "ready_after_s": 8.68,
+    "pull_s": 3.857
+   },
+   "target_node_gone_before_next": true
+  },
+  {
+   "mode": "X",
+   "toleration_s": 300,
+   "rep": 2,
+   "observed_s": 151.1,
+   "events_s": {
+    "node_notready": 3.4,
+    "web_two_ready_elsewhere": 4.5,
+    "instance_shutting_down": 8.3,
+    "node_deleted": 28.5,
+    "instance_terminated": 30.9,
+    "web_target_pod_deleting": 68.3,
+    "new_node_registered": 137.8,
+    "new_node_ready": 150.0
+   },
+   "probes": 720,
+   "probe_failures": 1,
+   "first_failure_s": 1.81,
+   "last_failure_s": 1.81,
+   "failure_offsets_s": [
+    1.81
+   ],
+   "jobs": {
+    "pfp": {
+     "step_before": 42,
+     "start_step": 50,
+     "same_node": false,
+     "restart_after_s": 21.8
+    },
+    "def": {
+     "step_before": 44,
+     "start_step": 40,
+     "same_node": false,
+     "restart_after_s": 15.0
+    }
+   },
+   "pull_on_new_node": {
+    "ready": true,
+    "ready_after_s": 8.91,
+    "pull_s": 4.369
+   },
+   "target_node_gone_before_next": true
+  },
+  {
+   "mode": "X",
+   "toleration_s": 300,
+   "rep": 3,
+   "observed_s": 150.4,
+   "events_s": {
+    "node_notready": 3.4,
+    "web_two_ready_elsewhere": 4.7,
+    "instance_shutting_down": 8.6,
+    "instance_terminated": 30.7,
+    "node_deleted": 36.1,
+    "web_target_pod_deleting": 88.4,
+    "new_node_registered": 136.8,
+    "new_node_ready": 149.3
+   },
+   "probes": 720,
+   "probe_failures": 1,
+   "first_failure_s": 1.75,
+   "last_failure_s": 1.75,
+   "failure_offsets_s": [
+    1.75
+   ],
+   "jobs": {
+    "pfp": {
+     "step_before": 42,
+     "start_step": 50,
+     "same_node": false,
+     "restart_after_s": 21.8
+    },
+    "def": {
+     "step_before": 43,
+     "start_step": 40,
+     "same_node": false,
+     "restart_after_s": 15.1
+    }
+   },
+   "pull_on_new_node": {
+    "ready": true,
+    "ready_after_s": 9.04,
+    "pull_s": 4.022
+   },
+   "target_node_gone_before_next": true
+  },
+  {
+   "mode": "F",
+   "toleration_s": 300,
+   "rep": 1,
+   "observed_s": 169.6,
+   "events_s": {
+    "new_node_registered": 51.3,
+    "new_node_ready": 64.8,
+    "node_cordoned": 91.3,
+    "web_target_pod_deleting": 92.4,
+    "web_two_ready_elsewhere": 98.9,
+    "node_notready": 148.5,
+    "instance_shutting_down": 150.9,
+    "node_deleted": 168.5
+   },
+   "probes": 816,
+   "probe_failures": 0,
+   "first_failure_s": null,
+   "last_failure_s": null,
+   "failure_offsets_s": [],
+   "jobs": {
+    "pfp": {
+     "step_before": 44,
+     "start_step": 130,
+     "same_node": false,
+     "restart_after_s": 101.2
+    },
+    "def": {
+     "step_before": 45,
+     "start_step": 130,
+     "same_node": false,
+     "restart_after_s": 103.4
+    }
+   },
+   "fis_state": "completed",
+   "pull_on_new_node": {
+    "ready": true,
+    "ready_after_s": 9.09,
+    "pull_s": 4.411
+   },
+   "target_node_gone_before_next": true
+  },
+  {
+   "mode": "F",
+   "toleration_s": 300,
+   "rep": 2,
+   "observed_s": 163.1,
+   "events_s": {
+    "new_node_registered": 44.4,
+    "new_node_ready": 51.1,
+    "node_cordoned": 78.1,
+    "web_target_pod_deleting": 79.2,
+    "web_two_ready_elsewhere": 85.7,
+    "node_notready": 138.7,
+    "instance_shutting_down": 144.3,
+    "instance_terminated": 159.9,
+    "node_deleted": 162.0
+   },
+   "probes": 784,
+   "probe_failures": 0,
+   "first_failure_s": null,
+   "last_failure_s": null,
+   "failure_offsets_s": [],
+   "jobs": {
+    "pfp": {
+     "step_before": 44,
+     "start_step": 120,
+     "same_node": false,
+     "restart_after_s": 94.5
+    },
+    "def": {
+     "step_before": 45,
+     "start_step": 120,
+     "same_node": false,
+     "restart_after_s": 96.7
+    }
+   },
+   "fis_state": "completed",
+   "pull_on_new_node": {
+    "ready": true,
+    "ready_after_s": 8.88,
+    "pull_s": 3.86
+   },
+   "target_node_gone_before_next": true
+  },
+  {
+   "mode": "F",
+   "toleration_s": 300,
+   "rep": 3,
+   "observed_s": 163.3,
+   "events_s": {
+    "new_node_registered": 50.7,
+    "new_node_ready": 57.3,
+    "node_cordoned": 77.6,
+    "web_target_pod_deleting": 78.6,
+    "web_two_ready_elsewhere": 85.3,
+    "node_notready": 138.8,
+    "instance_shutting_down": 144.4,
+    "instance_terminated": 160.1,
+    "node_deleted": 162.2
+   },
+   "probes": 786,
+   "probe_failures": 1,
+   "first_failure_s": 77.23,
+   "last_failure_s": 77.23,
+   "failure_offsets_s": [
+    77.23
+   ],
+   "jobs": {
+    "pfp": {
+     "step_before": 43,
+     "start_step": 120,
+     "same_node": false,
+     "restart_after_s": 94.4
+    },
+    "def": {
+     "step_before": 44,
+     "start_step": 120,
+     "same_node": false,
+     "restart_after_s": 96.6
+    }
+   },
+   "fis_state": "completed",
+   "pull_on_new_node": {
+    "ready": true,
+    "ready_after_s": 8.65,
+    "pull_s": 3.869
+   },
+   "target_node_gone_before_next": true
+  }
+ ],
+ "window_s": 450,
+ "wait_progress_s": 35,
+ "pull_image": "public.ecr.aws/docker/library/python:3.13-slim",
+ "server_version": "v1.37.1-eks-91f89a9",
+ "log": [
+  "03:27:46 x-1: reclaim started (tol 300)",
+  "03:29:05 x-1: {\"events_s\": {\"node_notready\": 3.7, \"web_two_ready_elsewhere\": 4.9, \"instance_shutting_down\": 8.8, \"instance_terminated\": 31.0, \"node_deleted\": 33.1, \"new_node_registered\": 67.3, \"new_node_ready\": 79.5, \"web_target_pod_deleting\": 80.6}, \"probes\": 383, \"probe_failures\": 1, \"last_failure_s\": 2.13, \"jobs\": {\"pfp\": {\"step_before\": 42, \"start_step\": 50, \"same_node\": false, \"restart_after_s\": 22.1}, \"def\": {\"step_before\": 43, \"start_step\": 40, \"same_node\": false, \"restart_after_s\": 15.3}}}",
+  "03:29:18 x-1: pull {'ready': True, 'ready_after_s': 8.68, 'pull_s': 3.857}",
+  "03:30:38 x-2: reclaim started (tol 300)",
+  "03:33:08 x-2: {\"events_s\": {\"node_notready\": 3.4, \"web_two_ready_elsewhere\": 4.5, \"instance_shutting_down\": 8.3, \"node_deleted\": 28.5, \"instance_terminated\": 30.9, \"web_target_pod_deleting\": 68.3, \"new_node_registered\": 137.8, \"new_node_ready\": 150.0}, \"probes\": 720, \"probe_failures\": 1, \"last_failure_s\": 1.81, \"jobs\": {\"pfp\": {\"step_before\": 42, \"start_step\": 50, \"same_node\": false, \"restart_after_s\": 21.8}, \"def\": {\"step_before\": 44, \"start_step\": 40, \"same_node\": false, \"restart_after_s\": 15.0}}}",
+  "03:33:21 x-2: pull {'ready': True, 'ready_after_s': 8.91, 'pull_s': 4.369}",
+  "03:34:42 x-3: reclaim started (tol 300)",
+  "03:37:11 x-3: {\"events_s\": {\"node_notready\": 3.4, \"web_two_ready_elsewhere\": 4.7, \"instance_shutting_down\": 8.6, \"instance_terminated\": 30.7, \"node_deleted\": 36.1, \"web_target_pod_deleting\": 88.4, \"new_node_registered\": 136.8, \"new_node_ready\": 149.3}, \"probes\": 720, \"probe_failures\": 1, \"last_failure_s\": 1.75, \"jobs\": {\"pfp\": {\"step_before\": 42, \"start_step\": 50, \"same_node\": false, \"restart_after_s\": 21.8}, \"def\": {\"step_before\": 43, \"start_step\": 40, \"same_node\": false, \"restart_after_s\": 15.1}}}",
+  "03:37:23 x-3: pull {'ready': True, 'ready_after_s': 9.04, 'pull_s': 4.022}",
+  "03:38:46 f-1: reclaim started (tol 300)",
+  "03:41:36 f-1: {\"events_s\": {\"new_node_registered\": 51.3, \"new_node_ready\": 64.8, \"node_cordoned\": 91.3, \"web_target_pod_deleting\": 92.4, \"web_two_ready_elsewhere\": 98.9, \"node_notready\": 148.5, \"instance_shutting_down\": 150.9, \"node_deleted\": 168.5}, \"probes\": 816, \"probe_failures\": 0, \"last_failure_s\": null, \"jobs\": {\"pfp\": {\"step_before\": 44, \"start_step\": 130, \"same_node\": false, \"restart_after_s\": 101.2}, \"def\": {\"step_before\": 45, \"start_step\": 130, \"same_node\": false, \"restart_after_s\": 103.4}}}",
+  "03:41:49 f-1: pull {'ready': True, 'ready_after_s': 9.09, 'pull_s': 4.411}",
+  "03:43:09 f-2: reclaim started (tol 300)",
+  "03:45:53 f-2: {\"events_s\": {\"new_node_registered\": 44.4, \"new_node_ready\": 51.1, \"node_cordoned\": 78.1, \"web_target_pod_deleting\": 79.2, \"web_two_ready_elsewhere\": 85.7, \"node_notready\": 138.7, \"instance_shutting_down\": 144.3, \"instance_terminated\": 159.9, \"node_deleted\": 162.0}, \"probes\": 784, \"probe_failures\": 0, \"last_failure_s\": null, \"jobs\": {\"pfp\": {\"step_before\": 44, \"start_step\": 120, \"same_node\": false, \"restart_after_s\": 94.5}, \"def\": {\"step_before\": 45, \"start_step\": 120, \"same_node\": false, \"restart_after_s\": 96.7}}}",
+  "03:46:06 f-2: pull {'ready': True, 'ready_after_s': 8.88, 'pull_s': 3.86}",
+  "03:47:24 f-3: reclaim started (tol 300)",
+  "03:50:09 f-3: {\"events_s\": {\"new_node_registered\": 50.7, \"new_node_ready\": 57.3, \"node_cordoned\": 77.6, \"web_target_pod_deleting\": 78.6, \"web_two_ready_elsewhere\": 85.3, \"node_notready\": 138.8, \"instance_shutting_down\": 144.4, \"instance_terminated\": 160.1, \"node_deleted\": 162.2}, \"probes\": 786, \"probe_failures\": 1, \"last_failure_s\": 77.23, \"jobs\": {\"pfp\": {\"step_before\": 43, \"start_step\": 120, \"same_node\": false, \"restart_after_s\": 94.4}, \"def\": {\"step_before\": 44, \"start_step\": 120, \"same_node\": false, \"restart_after_s\": 96.6}}}",
+  "03:50:21 f-3: pull {'ready': True, 'ready_after_s': 8.65, 'pull_s': 3.869}"
+ ]
+}

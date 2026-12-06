@@ -1,0 +1,39 @@
+# Long checkpointing job pinned to the Spot node that will be reclaimed (__TARGET__).
+# __POLICY__ is replaced by measure.py: a podFailurePolicy that ignores DisruptionTarget (as in 051/054), or nothing.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: __NAME__
+spec:
+  backoffLimit: 3
+__POLICY__
+  template:
+    metadata: {labels: {app: __NAME__}}
+    spec:
+      restartPolicy: Never
+      terminationGracePeriodSeconds: 5
+      tolerations:
+        - {key: node.kubernetes.io/unreachable, operator: Exists, effect: NoExecute, tolerationSeconds: __TOL__}
+        - {key: node.kubernetes.io/not-ready, operator: Exists, effect: NoExecute, tolerationSeconds: __TOL__}
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms: [{matchExpressions: [{key: role, operator: In, values: [spot]}]}]
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              preference: {matchExpressions: [{key: kubernetes.io/hostname, operator: In, values: [__TARGET__]}]}
+      containers:
+        - name: job
+          image: public.ecr.aws/docker/library/busybox:1.37
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "/scripts/job.sh"]
+          env:
+            - {name: JOB, value: __NAME__}
+            - {name: CKPT, value: "1"}
+            - {name: STEPS, value: "900"}
+            - {name: EVERY, value: "10"}
+            - name: NODE
+              valueFrom: {fieldRef: {fieldPath: spec.nodeName}}
+          resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {cpu: 100m, memory: 32Mi}}
+          volumeMounts: [{name: scripts, mountPath: /scripts}]
+      volumes: [{name: scripts, configMap: {name: scripts}}]

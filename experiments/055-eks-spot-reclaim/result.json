@@ -1,0 +1,447 @@
+{
+ "server_version": "v1.37.1-eks-91f89a9",
+ "window_s": 450,
+ "summary": {
+  "F": {
+   "ok_reps": 3,
+   "errors": 0,
+   "events_s": {
+    "instance_shutting_down": [
+     150.9,
+     144.3,
+     144.4
+    ],
+    "instance_terminated": [
+     null,
+     159.9,
+     160.1
+    ],
+    "node_cordoned": [
+     91.3,
+     78.1,
+     77.6
+    ],
+    "node_notready": [
+     148.5,
+     138.7,
+     138.8
+    ],
+    "node_deleted": [
+     168.5,
+     162.0,
+     162.2
+    ],
+    "web_target_pod_deleting": [
+     92.4,
+     79.2,
+     78.6
+    ],
+    "web_two_ready_elsewhere": [
+     98.9,
+     85.7,
+     85.3
+    ],
+    "new_node_registered": [
+     51.3,
+     44.4,
+     50.7
+    ],
+    "new_node_ready": [
+     64.8,
+     51.1,
+     57.3
+    ]
+   },
+   "events_agg": {
+    "instance_shutting_down": {
+     "n": 3,
+     "mean": 146.5,
+     "min": 144.3,
+     "max": 150.9
+    },
+    "instance_terminated": {
+     "n": 2,
+     "mean": 160.0,
+     "min": 159.9,
+     "max": 160.1
+    },
+    "node_cordoned": {
+     "n": 3,
+     "mean": 82.3,
+     "min": 77.6,
+     "max": 91.3
+    },
+    "node_notready": {
+     "n": 3,
+     "mean": 142.0,
+     "min": 138.7,
+     "max": 148.5
+    },
+    "node_deleted": {
+     "n": 3,
+     "mean": 164.2,
+     "min": 162.0,
+     "max": 168.5
+    },
+    "web_target_pod_deleting": {
+     "n": 3,
+     "mean": 83.4,
+     "min": 78.6,
+     "max": 92.4
+    },
+    "web_two_ready_elsewhere": {
+     "n": 3,
+     "mean": 90.0,
+     "min": 85.3,
+     "max": 98.9
+    },
+    "new_node_registered": {
+     "n": 3,
+     "mean": 48.8,
+     "min": 44.4,
+     "max": 51.3
+    },
+    "new_node_ready": {
+     "n": 3,
+     "mean": 57.7,
+     "min": 51.1,
+     "max": 64.8
+    }
+   },
+   "probes": [
+    816,
+    784,
+    786
+   ],
+   "probe_failures": [
+    0,
+    0,
+    1
+   ],
+   "failure_pct": [
+    0.0,
+    0.0,
+    0.13
+   ],
+   "first_failure_s": [
+    null,
+    null,
+    77.23
+   ],
+   "last_failure_s": [
+    null,
+    null,
+    77.23
+   ],
+   "main_block_end_s": [
+    null,
+    null,
+    77.23
+   ],
+   "job_restart_s": {
+    "pfp": [
+     101.2,
+     94.5,
+     94.4
+    ],
+    "def": [
+     103.4,
+     96.7,
+     96.6
+    ]
+   },
+   "job_start_step": {
+    "pfp": [
+     130,
+     120,
+     120
+    ],
+    "def": [
+     130,
+     120,
+     120
+    ]
+   },
+   "job_step_before": {
+    "pfp": [
+     44,
+     44,
+     43
+    ],
+    "def": [
+     45,
+     45,
+     44
+    ]
+   },
+   "pull": [
+    {
+     "ready": true,
+     "ready_after_s": 9.09,
+     "pull_s": 4.411
+    },
+    {
+     "ready": true,
+     "ready_after_s": 8.88,
+     "pull_s": 3.86
+    },
+    {
+     "ready": true,
+     "ready_after_s": 8.65,
+     "pull_s": 3.869
+    }
+   ],
+   "fis_state": [
+    "completed",
+    "completed",
+    "completed"
+   ],
+   "notice_offset_s": [
+    20.7,
+    12.1,
+    11.7
+   ],
+   "events_after_notice_s": {
+    "instance_shutting_down": [
+     130.2,
+     132.2,
+     132.7
+    ],
+    "instance_terminated": [
+     null,
+     147.8,
+     148.4
+    ],
+    "node_cordoned": [
+     70.6,
+     66.0,
+     65.9
+    ],
+    "node_notready": [
+     127.8,
+     126.6,
+     127.1
+    ],
+    "node_deleted": [
+     147.8,
+     149.9,
+     150.5
+    ],
+    "web_target_pod_deleting": [
+     71.7,
+     67.1,
+     66.9
+    ],
+    "web_two_ready_elsewhere": [
+     78.2,
+     73.6,
+     73.6
+    ],
+    "new_node_registered": [
+     30.6,
+     32.3,
+     39.0
+    ],
+    "new_node_ready": [
+     44.1,
+     39.0,
+     45.6
+    ]
+   }
+  },
+  "X": {
+   "ok_reps": 3,
+   "errors": 0,
+   "events_s": {
+    "instance_shutting_down": [
+     8.8,
+     8.3,
+     8.6
+    ],
+    "instance_terminated": [
+     31.0,
+     30.9,
+     30.7
+    ],
+    "node_cordoned": [
+     null,
+     null,
+     null
+    ],
+    "node_notready": [
+     3.7,
+     3.4,
+     3.4
+    ],
+    "node_deleted": [
+     33.1,
+     28.5,
+     36.1
+    ],
+    "web_target_pod_deleting": [
+     80.6,
+     68.3,
+     88.4
+    ],
+    "web_two_ready_elsewhere": [
+     4.9,
+     4.5,
+     4.7
+    ],
+    "new_node_registered": [
+     67.3,
+     137.8,
+     136.8
+    ],
+    "new_node_ready": [
+     79.5,
+     150.0,
+     149.3
+    ]
+   },
+   "events_agg": {
+    "instance_shutting_down": {
+     "n": 3,
+     "mean": 8.6,
+     "min": 8.3,
+     "max": 8.8
+    },
+    "instance_terminated": {
+     "n": 3,
+     "mean": 30.9,
+     "min": 30.7,
+     "max": 31.0
+    },
+    "node_cordoned": {
+     "n": 0
+    },
+    "node_notready": {
+     "n": 3,
+     "mean": 3.5,
+     "min": 3.4,
+     "max": 3.7
+    },
+    "node_deleted": {
+     "n": 3,
+     "mean": 32.6,
+     "min": 28.5,
+     "max": 36.1
+    },
+    "web_target_pod_deleting": {
+     "n": 3,
+     "mean": 79.1,
+     "min": 68.3,
+     "max": 88.4
+    },
+    "web_two_ready_elsewhere": {
+     "n": 3,
+     "mean": 4.7,
+     "min": 4.5,
+     "max": 4.9
+    },
+    "new_node_registered": {
+     "n": 3,
+     "mean": 114.0,
+     "min": 67.3,
+     "max": 137.8
+    },
+    "new_node_ready": {
+     "n": 3,
+     "mean": 126.3,
+     "min": 79.5,
+     "max": 150.0
+    }
+   },
+   "probes": [
+    383,
+    720,
+    720
+   ],
+   "probe_failures": [
+    1,
+    1,
+    1
+   ],
+   "failure_pct": [
+    0.26,
+    0.14,
+    0.14
+   ],
+   "first_failure_s": [
+    2.13,
+    1.81,
+    1.75
+   ],
+   "last_failure_s": [
+    2.13,
+    1.81,
+    1.75
+   ],
+   "main_block_end_s": [
+    2.13,
+    1.81,
+    1.75
+   ],
+   "job_restart_s": {
+    "pfp": [
+     22.1,
+     21.8,
+     21.8
+    ],
+    "def": [
+     15.3,
+     15.0,
+     15.1
+    ]
+   },
+   "job_start_step": {
+    "pfp": [
+     50,
+     50,
+     50
+    ],
+    "def": [
+     40,
+     40,
+     40
+    ]
+   },
+   "job_step_before": {
+    "pfp": [
+     42,
+     42,
+     42
+    ],
+    "def": [
+     43,
+     44,
+     43
+    ]
+   },
+   "pull": [
+    {
+     "ready": true,
+     "ready_after_s": 8.68,
+     "pull_s": 3.857
+    },
+    {
+     "ready": true,
+     "ready_after_s": 8.91,
+     "pull_s": 4.369
+    },
+    {
+     "ready": true,
+     "ready_after_s": 9.04,
+     "pull_s": 4.022
+    }
+   ],
+   "fis_state": []
+  }
+ },
+ "condition_X30_needed": false,
+ "hypotheses": {
+  "H1_X_node_deleted_le_120s": true,
+  "H2_F_failures_le_1pct": true,
+  "H3_X_web_two_ready_le_120s": true
+ }
+}

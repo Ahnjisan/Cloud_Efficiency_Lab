@@ -1,0 +1,33 @@
+# Experiment 055: short-lived EKS cluster for measuring Spot reclaim (created and deleted in the same session).
+# No NAT gateway: nodes run in public subnets. 1 on-demand node (prober, checkpoint store), 2 Spot nodes (web, jobs).
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+metadata:
+  name: cel055
+  region: ap-northeast-2
+  version: "1.37"
+  tags: {project: cloud-efficiency-lab, experiment: "055"}
+availabilityZones: [ap-northeast-2a, ap-northeast-2b]
+vpc:
+  nat: {gateway: Disable}
+  clusterEndpoints: {publicAccess: true, privateAccess: false}
+managedNodeGroups:
+  - name: stable
+    instanceType: t4g.medium
+    desiredCapacity: 1
+    minSize: 1
+    maxSize: 1
+    volumeSize: 20
+    volumeType: gp3
+    privateNetworking: false
+    labels: {role: stable}
+  - name: spot
+    instanceTypes: [t4g.medium]
+    spot: true
+    desiredCapacity: 2
+    minSize: 2
+    maxSize: 3
+    volumeSize: 20
+    volumeType: gp3
+    privateNetworking: false
+    labels: {role: spot}
