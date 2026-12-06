@@ -1,0 +1,366 @@
+{
+ "inputs": {
+  "fixed_month_usd": "448.15",
+  "llm_per_request": "0.1882080000",
+  "variable_infra_per_request": "0.028148",
+  "variable_infra_per_request_by_046_tier": {
+   "small": "0.023018",
+   "medium": "0.028148",
+   "large": "0.022432"
+  },
+  "days": 31,
+  "weekdays": 23,
+  "months": 200,
+  "seed": 52,
+  "fail_rate": 0.02
+ },
+ "levels": [
+  {
+   "level": 0,
+   "A_weekday": {
+    "n": 0
+   },
+   "A_weekday_undefined_days": 4600,
+   "A_weekend_days_undefined": 1600,
+   "B_monthly": {
+    "n": 0
+   },
+   "B_undefined_months": 200,
+   "C_variable_monthly": {
+    "n": 0
+   },
+   "C_fixed_per_success_monthly": {
+    "n": 0
+   },
+   "error_rate": null
+  },
+  {
+   "level": 5,
+   "A_weekday": {
+    "n": 4568,
+    "mean": 4.1125,
+    "min": 1.2688,
+    "max": 15.3828,
+    "p95": 7.5832,
+    "p99": 14.9501,
+    "cv": 0.6402
+   },
+   "A_weekday_undefined_days": 32,
+   "A_weekend_days_undefined": 1600,
+   "B_monthly": {
+    "n": 200,
+    "mean": 4.331,
+    "min": 3.2455,
+    "max": 6.1509,
+    "p95": 4.9831,
+    "p99": 5.5273,
+    "cv": 0.0993
+   },
+   "B_undefined_months": 0,
+   "C_variable_monthly": {
+    "n": 200,
+    "mean": 0.2208,
+    "min": 0.2164,
+    "max": 0.2287,
+    "p95": 0.2262,
+    "p99": 0.2281,
+    "cv": 0.013
+   },
+   "C_fixed_per_success_monthly": {
+    "n": 200,
+    "mean": 4.1102,
+    "min": 3.0248,
+    "max": 5.9317,
+    "p95": 4.7578,
+    "p99": 5.311,
+    "cv": 0.1046
+   },
+   "error_rate": 0.0202
+  },
+  {
+   "level": 20,
+   "A_weekday": {
+    "n": 4600,
+    "mean": 1.02,
+    "min": 0.6146,
+    "max": 2.672,
+    "p95": 1.4442,
+    "p99": 1.6897,
+    "cv": 0.2041
+   },
+   "A_weekday_undefined_days": 0,
+   "A_weekend_days_undefined": 1600,
+   "B_monthly": {
+    "n": 200,
+    "mean": 1.2411,
+    "min": 1.1166,
+    "max": 1.433,
+    "p95": 1.3329,
+    "p99": 1.3608,
+    "cv": 0.0437
+   },
+   "B_undefined_months": 0,
+   "C_variable_monthly": {
+    "n": 200,
+    "mean": 0.2209,
+    "min": 0.2174,
+    "max": 0.2263,
+    "p95": 0.2235,
+    "p99": 0.2242,
+    "cv": 0.0065
+   },
+   "C_fixed_per_success_monthly": {
+    "n": 200,
+    "mean": 1.0202,
+    "min": 0.8956,
+    "max": 1.2115,
+    "p95": 1.1113,
+    "p99": 1.139,
+    "cv": 0.0531
+   },
+   "error_rate": 0.0203
+  },
+  {
+   "level": 100,
+   "A_weekday": {
+    "n": 4600,
+    "mean": 0.373,
+    "min": 0.3232,
+    "max": 0.4464,
+    "p95": 0.4029,
+    "p99": 0.4186,
+    "cv": 0.0445
+   },
+   "A_weekday_undefined_days": 0,
+   "A_weekend_days_undefined": 1600,
+   "B_monthly": {
+    "n": 200,
+    "mean": 0.4238,
+    "min": 0.4127,
+    "max": 0.4353,
+    "p95": 0.431,
+    "p99": 0.4337,
+    "cv": 0.0102
+   },
+   "B_undefined_months": 0,
+   "C_variable_monthly": {
+    "n": 200,
+    "mean": 0.2208,
+    "min": 0.2191,
+    "max": 0.2224,
+    "p95": 0.2219,
+    "p99": 0.2221,
+    "cv": 0.0028
+   },
+   "C_fixed_per_success_monthly": {
+    "n": 200,
+    "mean": 0.203,
+    "min": 0.1919,
+    "max": 0.2144,
+    "p95": 0.2101,
+    "p99": 0.2122,
+    "cv": 0.0205
+   },
+   "error_rate": 0.0199
+  },
+  {
+   "level": 1000,
+   "A_weekday": {
+    "n": 4600,
+    "mean": 0.2358,
+    "min": 0.2318,
+    "max": 0.2412,
+    "p95": 0.2378,
+    "p99": 0.2388,
+    "cv": 0.005
+   },
+   "A_weekday_undefined_days": 0,
+   "A_weekend_days_undefined": 1600,
+   "B_monthly": {
+    "n": 200,
+    "mean": 0.241,
+    "min": 0.2401,
+    "max": 0.2417,
+    "p95": 0.2415,
+    "p99": 0.2417,
+    "cv": 0.0011
+   },
+   "B_undefined_months": 0,
+   "C_variable_monthly": {
+    "n": 200,
+    "mean": 0.2208,
+    "min": 0.22,
+    "max": 0.2213,
+    "p95": 0.2211,
+    "p99": 0.2212,
+    "cv": 0.0009
+   },
+   "C_fixed_per_success_monthly": {
+    "n": 200,
+    "mean": 0.0203,
+    "min": 0.0199,
+    "max": 0.0206,
+    "p95": 0.0205,
+    "p99": 0.0206,
+    "cv": 0.0069
+   },
+   "error_rate": 0.0201
+  }
+ ],
+ "expected_B": [
+  {
+   "level": 0,
+   "fixed_period_usd": "456.74",
+   "B_usd": null,
+   "fixed_share": null
+  },
+  {
+   "level": 5,
+   "B_usd": "4.2735",
+   "fixed_per_success": "4.0527",
+   "variable_per_success": "0.2208",
+   "fixed_share": "0.9483"
+  },
+  {
+   "level": 20,
+   "B_usd": "1.2340",
+   "fixed_per_success": "1.0132",
+   "variable_per_success": "0.2208",
+   "fixed_share": "0.8211"
+  },
+  {
+   "level": 100,
+   "B_usd": "0.4234",
+   "fixed_per_success": "0.2026",
+   "variable_per_success": "0.2208",
+   "fixed_share": "0.4786"
+  },
+  {
+   "level": 1000,
+   "B_usd": "0.2410",
+   "fixed_per_success": "0.0203",
+   "variable_per_success": "0.2208",
+   "fixed_share": "0.0841"
+  }
+ ],
+ "break_even_weekday_requests_fixed_equals_llm": "105.5",
+ "sensitivity_20pct": {
+  "5": {
+   "minus_20pct": "0.2371",
+   "plus_20pct": "-0.1580"
+  },
+  "20": {
+   "minus_20pct": "0.2053",
+   "plus_20pct": "-0.1369"
+  },
+  "100": {
+   "minus_20pct": "0.1197",
+   "plus_20pct": "-0.0798"
+  },
+  "1000": {
+   "minus_20pct": "0.0212",
+   "plus_20pct": "-0.0137"
+  }
+ },
+ "real_reference": {
+  "fixed_month_usd_730h": "231.56",
+  "by_llm_cost": {
+   "0.34": {
+    "curve": [
+     {
+      "level": 5,
+      "B_usd": "2.4697",
+      "fixed_per_success": "2.0941",
+      "variable_per_success": "0.3757",
+      "fixed_share": "0.8479"
+     },
+     {
+      "level": 20,
+      "B_usd": "0.8992",
+      "fixed_per_success": "0.5235",
+      "variable_per_success": "0.3757",
+      "fixed_share": "0.5822"
+     },
+     {
+      "level": 100,
+      "B_usd": "0.4804",
+      "fixed_per_success": "0.1047",
+      "variable_per_success": "0.3757",
+      "fixed_share": "0.2180"
+     },
+     {
+      "level": 1000,
+      "B_usd": "0.3861",
+      "fixed_per_success": "0.0105",
+      "variable_per_success": "0.3757",
+      "fixed_share": "0.0271"
+     }
+    ],
+    "break_even_weekday_requests": "30.2",
+    "sensitivity_20pct_at_20": {
+     "minus_20pct": "0.1456",
+     "plus_20pct": "-0.0971"
+    }
+   },
+   "0.71": {
+    "curve": [
+     {
+      "level": 5,
+      "B_usd": "2.8473",
+      "fixed_per_success": "2.0941",
+      "variable_per_success": "0.7532",
+      "fixed_share": "0.7355"
+     },
+     {
+      "level": 20,
+      "B_usd": "1.2767",
+      "fixed_per_success": "0.5235",
+      "variable_per_success": "0.7532",
+      "fixed_share": "0.4100"
+     },
+     {
+      "level": 100,
+      "B_usd": "0.8579",
+      "fixed_per_success": "0.1047",
+      "variable_per_success": "0.7532",
+      "fixed_share": "0.1220"
+     },
+     {
+      "level": 1000,
+      "B_usd": "0.7637",
+      "fixed_per_success": "0.0105",
+      "variable_per_success": "0.7532",
+      "fixed_share": "0.0137"
+     }
+    ],
+    "break_even_weekday_requests": "14.5",
+    "sensitivity_20pct_at_20": {
+     "minus_20pct": "0.1025",
+     "plus_20pct": "-0.0683"
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_A_cv_at_least_25pct_up_to_20": {
+   "result": false,
+   "cv": {
+    "5": 0.6402,
+    "20": 0.2041
+   }
+  },
+  "H2_B_fixed_below_llm_by_100": {
+   "result": false,
+   "break_even_weekday_requests": "105.5"
+  },
+  "H3_C_variable_cv_at_most_2pct_from_5": {
+   "result": true,
+   "cv": {
+    "5": 0.013,
+    "20": 0.0065,
+    "100": 0.0028,
+    "1000": 0.0009
+   }
+  }
+ }
+}
