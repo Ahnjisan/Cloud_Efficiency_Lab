@@ -1,0 +1,61 @@
+{
+ "note": "Public Spot data extracted 2026-12-07 (KST) for ap-northeast-2 Linux. NOT measured with describe-spot-price-history (the read-only profile lacks ec2:DescribeSpotPriceHistory). Region-level values; no per-AZ or 90-day history.",
+ "spot_price_source": "https://website.spot.ec2.aws.a2z.com/spot.js (data behind https://aws.amazon.com/ec2/spot/pricing/), current price per hour, one snapshot",
+ "advisor_source": "https://spot-bid-advisor.s3.amazonaws.com/spot-advisor-data.json (data behind https://aws.amazon.com/ec2/spot/instance-advisor/): s = savings over On-Demand in percent, r = interruption frequency range index",
+ "retrieved_at": "2026-12-07",
+ "interruption_ranges": [
+  {
+   "index": 0,
+   "label": "<5%",
+   "dots": 0,
+   "max": 5
+  },
+  {
+   "index": 1,
+   "label": "5-10%",
+   "dots": 1,
+   "max": 11
+  },
+  {
+   "index": 2,
+   "label": "10-15%",
+   "dots": 2,
+   "max": 16
+  },
+  {
+   "index": 3,
+   "label": "15-20%",
+   "dots": 3,
+   "max": 22
+  },
+  {
+   "index": 4,
+   "label": ">20%",
+   "dots": 4,
+   "max": 100
+  }
+ ],
+ "types": {
+  "t3.medium": {
+   "spot_usd_hour": "0.0169",
+   "advisor_savings_pct": 59,
+   "advisor_interruption_range": 0,
+   "vcpu": 2,
+   "ram_gb": 4.0
+  },
+  "t3a.medium": {
+   "spot_usd_hour": "0.0179",
+   "advisor_savings_pct": 52,
+   "advisor_interruption_range": 1,
+   "vcpu": 2,
+   "ram_gb": 4.0
+  },
+  "t4g.medium": {
+   "spot_usd_hour": "0.0188",
+   "advisor_savings_pct": 67,
+   "advisor_interruption_range": 3,
+   "vcpu": 2,
+   "ram_gb": 4.0
+  }
+ }
+}

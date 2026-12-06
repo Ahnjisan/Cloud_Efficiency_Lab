@@ -1,0 +1,363 @@
+{
+ "source": {
+  "spot": "https://website.spot.ec2.aws.a2z.com/spot.js (data behind https://aws.amazon.com/ec2/spot/pricing/), current price per hour, one snapshot",
+  "advisor": "https://spot-bid-advisor.s3.amazonaws.com/spot-advisor-data.json (data behind https://aws.amazon.com/ec2/spot/instance-advisor/): s = savings over On-Demand in percent, r = interruption frequency range index",
+  "retrieved_at": "2026-12-07",
+  "on_demand": "AWS Price List EC2 offer ap-northeast-2, published 2026-11-10 (InfraFit snapshot ec2-ebs-ondemand-apn2-2026-11-11)",
+  "measured_history": "not run: ec2:DescribeSpotPriceHistory denied for the read-only profile"
+ },
+ "prices": {
+  "t3.medium": {
+   "on_demand": "0.0520",
+   "spot_now": "0.0169",
+   "arch": "x86_64",
+   "discount_now_vs_own_od": "0.6750",
+   "discount_now_vs_t3_od": "0.6750",
+   "advisor_savings": "0.5900",
+   "advisor_interruption_range": 0,
+   "interruption_upper_per_month": "0.0500"
+  },
+  "t3a.medium": {
+   "on_demand": "0.0468",
+   "spot_now": "0.0179",
+   "arch": "x86_64",
+   "discount_now_vs_own_od": "0.6175",
+   "discount_now_vs_t3_od": "0.6558",
+   "advisor_savings": "0.5200",
+   "advisor_interruption_range": 1,
+   "interruption_upper_per_month": "0.1100"
+  },
+  "t4g.medium": {
+   "on_demand": "0.0416",
+   "spot_now": "0.0188",
+   "arch": "arm64",
+   "discount_now_vs_own_od": "0.5481",
+   "discount_now_vs_t3_od": "0.6385",
+   "advisor_savings": "0.6700",
+   "advisor_interruption_range": 3,
+   "interruption_upper_per_month": "0.2200"
+  }
+ },
+ "cheapest_combinations": [
+  {
+   "types": [
+    "t3.medium"
+   ],
+   "multi_arch": false,
+   "cheapest_now": "t3.medium",
+   "spot_now": "0.0169",
+   "discount_vs_t3_od": "0.6750",
+   "worst_interruption_range": 0
+  },
+  {
+   "types": [
+    "t3a.medium"
+   ],
+   "multi_arch": false,
+   "cheapest_now": "t3a.medium",
+   "spot_now": "0.0179",
+   "discount_vs_t3_od": "0.6558",
+   "worst_interruption_range": 1
+  },
+  {
+   "types": [
+    "t4g.medium"
+   ],
+   "multi_arch": false,
+   "cheapest_now": "t4g.medium",
+   "spot_now": "0.0188",
+   "discount_vs_t3_od": "0.6385",
+   "worst_interruption_range": 3
+  },
+  {
+   "types": [
+    "t3.medium",
+    "t3a.medium"
+   ],
+   "multi_arch": false,
+   "cheapest_now": "t3.medium",
+   "spot_now": "0.0169",
+   "discount_vs_t3_od": "0.6750",
+   "worst_interruption_range": 1
+  },
+  {
+   "types": [
+    "t3.medium",
+    "t4g.medium"
+   ],
+   "multi_arch": true,
+   "cheapest_now": "t3.medium",
+   "spot_now": "0.0169",
+   "discount_vs_t3_od": "0.6750",
+   "worst_interruption_range": 3
+  },
+  {
+   "types": [
+    "t3a.medium",
+    "t4g.medium"
+   ],
+   "multi_arch": true,
+   "cheapest_now": "t3a.medium",
+   "spot_now": "0.0179",
+   "discount_vs_t3_od": "0.6558",
+   "worst_interruption_range": 3
+  },
+  {
+   "types": [
+    "t3.medium",
+    "t3a.medium",
+    "t4g.medium"
+   ],
+   "multi_arch": true,
+   "cheapest_now": "t3.medium",
+   "spot_now": "0.0169",
+   "discount_vs_t3_od": "0.6750",
+   "worst_interruption_range": 3
+  }
+ ],
+ "project": {
+  "nodes": 2,
+  "test_node_hours": 320,
+  "demo_node_hours": 384,
+  "on_demand_usd_hour": "0.052",
+  "rerun_hours_per_interruption": "1",
+  "costs": {
+   "assumed_0.60": {
+    "all_on_demand": "36.61",
+    "with_spot": "26.62",
+    "saving": "9.98",
+    "test_on_demand": "16.64",
+    "test_spot": "6.66",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0000",
+    "rerun_usd": "0.00"
+   },
+   "assumed_0.40": {
+    "all_on_demand": "36.61",
+    "with_spot": "29.95",
+    "saving": "6.66",
+    "test_on_demand": "16.64",
+    "test_spot": "9.98",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0000",
+    "rerun_usd": "0.00"
+   },
+   "assumed_0.70": {
+    "all_on_demand": "36.61",
+    "with_spot": "24.96",
+    "saving": "11.65",
+    "test_on_demand": "16.64",
+    "test_spot": "4.99",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0000",
+    "rerun_usd": "0.00"
+   },
+   "advisor_t3": {
+    "all_on_demand": "36.61",
+    "with_spot": "26.79",
+    "saving": "9.82",
+    "test_on_demand": "16.64",
+    "test_spot": "6.82",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0219",
+    "rerun_usd": "0.00"
+   },
+   "spot_now_t3.medium": {
+    "all_on_demand": "36.61",
+    "with_spot": "25.38",
+    "saving": "11.23",
+    "test_on_demand": "16.64",
+    "test_spot": "5.41",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0219",
+    "rerun_usd": "0.00"
+   },
+   "spot_now_t3a.medium": {
+    "all_on_demand": "36.61",
+    "with_spot": "25.70",
+    "saving": "10.91",
+    "test_on_demand": "16.64",
+    "test_spot": "5.73",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0482",
+    "rerun_usd": "0.01"
+   },
+   "spot_now_t4g.medium": {
+    "all_on_demand": "36.61",
+    "with_spot": "25.99",
+    "saving": "10.61",
+    "test_on_demand": "16.64",
+    "test_spot": "6.02",
+    "demo_on_demand": "19.97",
+    "expected_interruptions": "0.0964",
+    "rerun_usd": "0.01"
+   }
+  }
+ },
+ "simulation": {
+  "status": "run",
+  "env": {
+   "server_version": "v1.37.0",
+   "docker": "29.8.2",
+   "kubectl_client": "v1.36.1"
+  },
+  "reps": 2,
+  "modes": {
+   "drain": {
+    "ok_reps": 2,
+    "errors": 0,
+    "web_two_ready_after_s": [
+     4.41,
+     2.96
+    ],
+    "web_two_ready_median_s": 3.685,
+    "web_never_back": 0,
+    "probe_failures": [
+     0,
+     1
+    ],
+    "probes": [
+     61,
+     62
+    ],
+    "failure_window_s": [
+     0.0,
+     0.2
+    ],
+    "last_failure_after_s": [
+     null,
+     0.4
+    ],
+    "failure_share": [
+     0.0,
+     0.0161
+    ],
+    "ckpt_start_steps": [
+     30,
+     30
+    ],
+    "ckpt_lost_steps": [
+     5,
+     6
+    ],
+    "ckpt_restart_after_s": [
+     12.61,
+     12.59
+    ],
+    "nockpt_start_steps": [
+     0,
+     0
+    ],
+    "nockpt_lost_steps": [
+     36,
+     36
+    ],
+    "nockpt_restart_after_s": [
+     12.31,
+     12.0
+    ],
+    "jobs_started_on_worker": true
+   },
+   "abrupt": {
+    "ok_reps": 2,
+    "errors": 0,
+    "web_two_ready_after_s": [
+     3.17,
+     2.45
+    ],
+    "web_two_ready_median_s": 2.81,
+    "web_never_back": 0,
+    "probe_failures": [
+     33,
+     42
+    ],
+    "probes": [
+     133,
+     153
+    ],
+    "failure_window_s": [
+     47.16,
+     54.54
+    ],
+    "last_failure_after_s": [
+     47.86,
+     54.8
+    ],
+    "failure_share": [
+     0.2481,
+     0.2745
+    ],
+    "ckpt_start_steps": [
+     30,
+     10
+    ],
+    "ckpt_lost_steps": [
+     6,
+     5
+    ],
+    "ckpt_restart_after_s": [
+     60.7,
+     69.19
+    ],
+    "nockpt_start_steps": [
+     0,
+     0
+    ],
+    "nockpt_lost_steps": [
+     36,
+     36
+    ],
+    "nockpt_restart_after_s": [
+     61.37,
+     69.13
+    ],
+    "jobs_started_on_worker": true
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_advisor_t3_discount_at_least_60pct": {
+   "result": false,
+   "advisor_savings": "0.59",
+   "spot_now_discount": "0.6750"
+  },
+  "H2_drain_zero_failures_abrupt_window_le_30s": {
+   "result": false,
+   "drain_failures": [
+    0,
+    1
+   ],
+   "abrupt_window_s": [
+    47.16,
+    54.54
+   ]
+  },
+  "H3_checkpoint_resumes": {
+   "result": true,
+   "ckpt_start_lost": [
+    [
+     30,
+     5
+    ],
+    [
+     30,
+     6
+    ],
+    [
+     30,
+     6
+    ],
+    [
+     10,
+     5
+    ]
+   ],
+   "nockpt_starts": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

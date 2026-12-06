@@ -1,0 +1,207 @@
+{
+ "started": "2026-12-07T00:41:23+0900",
+ "finished": "2026-12-07T00:58:52+0900",
+ "reps": 2,
+ "modes": [
+  "drain",
+  "abrupt"
+ ],
+ "wait_progress_s": 35,
+ "window_s": 240,
+ "env": {
+  "server_version": "v1.37.0",
+  "docker": "29.8.2",
+  "kubectl_client": "v1.36.1"
+ },
+ "results": [
+  {
+   "mode": "drain",
+   "rep": 1,
+   "web_spread_before": true,
+   "t0_uptime": 881.05,
+   "interrupt_command_s": 3.89,
+   "web_two_ready_after_s": 4.41,
+   "web_nodes_after": [
+    "spot051",
+    "spot051"
+   ],
+   "probes": 61,
+   "probe_failures": 0,
+   "failure_window_s": 0.0,
+   "first_failure_after_s": null,
+   "jobs": {
+    "ckpt-drain-1": {
+     "step_before": 35,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "ckpt-drain-1-6htf5"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 12.61,
+     "start_step": 30,
+     "lost_steps": 5
+    },
+    "nockpt-drain-1": {
+     "step_before": 36,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "nockpt-drain-1-cdgp2"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 12.31,
+     "start_step": 0,
+     "lost_steps": 36
+    }
+   },
+   "worker_restored": true
+  },
+  {
+   "mode": "drain",
+   "rep": 2,
+   "web_spread_before": true,
+   "t0_uptime": 946.1,
+   "interrupt_command_s": 2.5,
+   "web_two_ready_after_s": 2.96,
+   "web_nodes_after": [
+    "spot051",
+    "spot051"
+   ],
+   "probes": 62,
+   "probe_failures": 1,
+   "failure_window_s": 0.2,
+   "first_failure_after_s": 0.4,
+   "jobs": {
+    "ckpt-drain-2": {
+     "step_before": 36,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "ckpt-drain-2-znfkc"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 12.59,
+     "start_step": 30,
+     "lost_steps": 6
+    },
+    "nockpt-drain-2": {
+     "step_before": 36,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "nockpt-drain-2-bh2nm"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 12.0,
+     "start_step": 0,
+     "lost_steps": 36
+    }
+   },
+   "worker_restored": true
+  },
+  {
+   "mode": "abrupt",
+   "rep": 1,
+   "web_spread_before": true,
+   "t0_uptime": 1011.49,
+   "interrupt_command_s": 2.51,
+   "web_two_ready_after_s": 3.17,
+   "web_nodes_after": [
+    "spot051",
+    "spot051"
+   ],
+   "probes": 133,
+   "probe_failures": 33,
+   "failure_window_s": 47.16,
+   "first_failure_after_s": 0.9,
+   "jobs": {
+    "ckpt-abrupt-1": {
+     "step_before": 36,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "ckpt-abrupt-1-hvmlh"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 60.7,
+     "start_step": 30,
+     "lost_steps": 6
+    },
+    "nockpt-abrupt-1": {
+     "step_before": 36,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "nockpt-abrupt-1-6459b"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 61.37,
+     "start_step": 0,
+     "lost_steps": 36
+    }
+   },
+   "worker_restored": false,
+   "restore_note": "worker did not rejoin: docker restart dropped the control-plane.minikube.internal entry in /etc/hosts (simulation artefact); measurement before restore is valid"
+  },
+  {
+   "mode": "abrupt",
+   "rep": 2,
+   "web_spread_before": true,
+   "t0_uptime": 1805.09,
+   "interrupt_command_s": 1.96,
+   "web_two_ready_after_s": 2.45,
+   "web_nodes_after": [
+    "spot051",
+    "spot051"
+   ],
+   "probes": 153,
+   "probe_failures": 42,
+   "failure_window_s": 54.54,
+   "first_failure_after_s": 0.46,
+   "jobs": {
+    "ckpt-abrupt-2": {
+     "step_before": 15,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "ckpt-abrupt-2-knclf"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 69.19,
+     "start_step": 10,
+     "lost_steps": 5
+    },
+    "nockpt-abrupt-2": {
+     "step_before": 36,
+     "node_before": "spot051-m02",
+     "pods_before": [
+      "nockpt-abrupt-2-2ssmz"
+     ],
+     "resumed_on": "spot051",
+     "restart_after_s": 69.13,
+     "start_step": 0,
+     "lost_steps": 36
+    }
+   },
+   "worker_restored": true
+  }
+ ],
+ "failed_attempts": [
+  {
+   "mode": "abrupt",
+   "rep": 2,
+   "error": "web not spread over both nodes: [{'name': 'web-598ccff78-7nbcs', 'node': 'spot051', 'phase': 'Running', 'ready': True, 'deleting': False}, {'name': 'web-598ccff78-pfq9g', 'node': 'spot051', 'phase': 'Running', 'ready': True, 'deleting': False}]",
+   "superseded_by": "measurement-run2.json"
+  }
+ ],
+ "log": [
+  "00:42:11 drain-1: interrupt at uptime 881.05, jobs {'ckpt-drain-1': {'step_before': 35, 'node_before': 'spot051-m02', 'pods_before': ['ckpt-drain-1-6htf5']}, 'nockpt-drain-1': {'step_before': 36, 'node_before': 'spot051-m02', 'pods_before': ['nockpt-drain-1-cdgp2']}}",
+  "00:42:27 drain-1: {\"mode\": \"drain\", \"rep\": 1, \"web_spread_before\": true, \"t0_uptime\": 881.05, \"interrupt_command_s\": 3.89, \"web_two_ready_after_s\": 4.41, \"web_nodes_after\": [\"spot051\", \"spot051\"], \"probes\": 61, \"probe_failures\": 0, \"failure_window_s\": 0.0, \"first_failure_after_s\": null}",
+  "00:42:27 drain-1: jobs {\"ckpt-drain-1\": {\"step_before\": 35, \"node_before\": \"spot051-m02\", \"pods_before\": [\"ckpt-drain-1-6htf5\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 12.61, \"start_step\": 30, \"lost_steps\": 5}, \"nockpt-drain-1\": {\"step_before\": 36, \"node_before\": \"spot051-m02\", \"pods_before\": [\"nockpt-drain-1-cdgp2\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 12.31, \"start_step\": 0, \"lost_steps\": 36}}",
+  "00:43:16 drain-2: interrupt at uptime 946.10, jobs {'ckpt-drain-2': {'step_before': 36, 'node_before': 'spot051-m02', 'pods_before': ['ckpt-drain-2-znfkc']}, 'nockpt-drain-2': {'step_before': 36, 'node_before': 'spot051-m02', 'pods_before': ['nockpt-drain-2-bh2nm']}}",
+  "00:43:32 drain-2: {\"mode\": \"drain\", \"rep\": 2, \"web_spread_before\": true, \"t0_uptime\": 946.1, \"interrupt_command_s\": 2.5, \"web_two_ready_after_s\": 2.96, \"web_nodes_after\": [\"spot051\", \"spot051\"], \"probes\": 62, \"probe_failures\": 1, \"failure_window_s\": 0.2, \"first_failure_after_s\": 0.4}",
+  "00:43:32 drain-2: jobs {\"ckpt-drain-2\": {\"step_before\": 36, \"node_before\": \"spot051-m02\", \"pods_before\": [\"ckpt-drain-2-znfkc\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 12.59, \"start_step\": 30, \"lost_steps\": 6}, \"nockpt-drain-2\": {\"step_before\": 36, \"node_before\": \"spot051-m02\", \"pods_before\": [\"nockpt-drain-2-bh2nm\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 12.0, \"start_step\": 0, \"lost_steps\": 36}}",
+  "00:44:21 abrupt-1: interrupt at uptime 1011.49, jobs {'ckpt-abrupt-1': {'step_before': 36, 'node_before': 'spot051-m02', 'pods_before': ['ckpt-abrupt-1-hvmlh']}, 'nockpt-abrupt-1': {'step_before': 36, 'node_before': 'spot051-m02', 'pods_before': ['nockpt-abrupt-1-6459b']}}",
+  "00:45:26 abrupt-1: {\"mode\": \"abrupt\", \"rep\": 1, \"web_spread_before\": true, \"t0_uptime\": 1011.49, \"interrupt_command_s\": 2.51, \"web_two_ready_after_s\": 3.17, \"web_nodes_after\": [\"spot051\", \"spot051\"], \"probes\": 133, \"probe_failures\": 33, \"failure_window_s\": 47.16, \"first_failure_after_s\": 0.9}",
+  "00:45:26 abrupt-1: jobs {\"ckpt-abrupt-1\": {\"step_before\": 36, \"node_before\": \"spot051-m02\", \"pods_before\": [\"ckpt-abrupt-1-hvmlh\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 60.7, \"start_step\": 30, \"lost_steps\": 6}, \"nockpt-abrupt-1\": {\"step_before\": 36, \"node_before\": \"spot051-m02\", \"pods_before\": [\"nockpt-abrupt-1-6459b\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 61.37, \"start_step\": 0, \"lost_steps\": 36}}",
+  "00:51:35 abrupt-2 failed: web not spread over both nodes: [{'name': 'web-598ccff78-7nbcs', 'node': 'spot051', 'phase': 'Running', 'ready': True, 'deleting': False}, {'name': 'web-598ccff78-pfq9g', 'node': 'spot051', 'phase': 'Running', 'ready': True, 'deleting': False}]",
+  "00:57:35 abrupt-2: interrupt at uptime 1805.09, jobs {'ckpt-abrupt-2': {'step_before': 15, 'node_before': 'spot051-m02', 'pods_before': ['ckpt-abrupt-2-knclf']}, 'nockpt-abrupt-2': {'step_before': 36, 'node_before': 'spot051-m02', 'pods_before': ['nockpt-abrupt-2-2ssmz']}}",
+  "00:58:47 abrupt-2: {\"mode\": \"abrupt\", \"rep\": 2, \"web_spread_before\": true, \"t0_uptime\": 1805.09, \"interrupt_command_s\": 1.96, \"web_two_ready_after_s\": 2.45, \"web_nodes_after\": [\"spot051\", \"spot051\"], \"probes\": 153, \"probe_failures\": 42, \"failure_window_s\": 54.54, \"first_failure_after_s\": 0.46}",
+  "00:58:47 abrupt-2: jobs {\"ckpt-abrupt-2\": {\"step_before\": 15, \"node_before\": \"spot051-m02\", \"pods_before\": [\"ckpt-abrupt-2-knclf\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 69.19, \"start_step\": 10, \"lost_steps\": 5}, \"nockpt-abrupt-2\": {\"step_before\": 36, \"node_before\": \"spot051-m02\", \"pods_before\": [\"nockpt-abrupt-2-2ssmz\"], \"resumed_on\": \"spot051\", \"restart_after_s\": 69.13, \"start_step\": 0, \"lost_steps\": 36}}"
+ ],
+ "note": "Merged from two runs on 2026-12-07: run 1 (drain 1-2, abrupt 1; abrupt 2 failed because the worker had not rejoined) and run 2 (abrupt 2 after fixing restore()). Memory below 2 GiB free: repetitions reduced 3 -> 2."
+}

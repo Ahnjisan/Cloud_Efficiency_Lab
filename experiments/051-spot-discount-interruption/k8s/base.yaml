@@ -1,0 +1,142 @@
+# Experiment 051 local Spot-reclaim simulation (minikube, 2 nodes). Only image: busybox.
+# web: stateless, 2 replicas spread over nodes, PDB, readiness probe.
+# ckpt-store: stands in for durable external storage (S3/RDS); pinned to the control-plane node that is never reclaimed.
+# prober: client pinned to the control-plane node; one request every 0.2 s to the web Service.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: scripts
+data:
+  web.sh: |
+    trap 'exit 0' TERM
+    mkdir -p /www && echo "ok $(hostname)" > /www/index.html
+    httpd -f -p 8080 -h /www &
+    wait
+  ckpt.cgi: |
+    #!/bin/sh
+    # GET /cgi-bin/ckpt?job=NAME&v=N stores N; without v returns the stored value (0 if none).
+    job=$(echo "$QUERY_STRING" | sed -n 's/.*job=\([a-z0-9-]*\).*/\1/p')
+    v=$(echo "$QUERY_STRING" | sed -n 's/.*v=\([0-9]*\).*/\1/p')
+    f=/data/$job
+    [ -n "$v" ] && echo "$v" > "$f"
+    echo "Content-Type: text/plain"
+    echo ""
+    cat "$f" 2>/dev/null || echo 0
+  store.sh: |
+    trap 'exit 0' TERM
+    mkdir -p /srv/cgi-bin /data
+    cp /scripts/ckpt.cgi /srv/cgi-bin/ckpt && chmod +x /srv/cgi-bin/ckpt
+    httpd -f -p 8080 -h /srv &
+    wait
+  prober.sh: |
+    trap 'exit 0' TERM
+    while true; do
+      t=$(cut -d' ' -f1 /proc/uptime)
+      if wget -q -T 1 -O /tmp/r http://web:8080/ 2>/dev/null; then echo "$t ok $(cat /tmp/r)"; else echo "$t fail"; fi
+      sleep 0.2
+    done
+  job.sh: |
+    # STEPS steps of 1 s. With CKPT=1 the progress is saved every EVERY steps and read back at start.
+    trap 'exit 143' TERM
+    start=0
+    if [ "$CKPT" = "1" ]; then start=$(wget -q -T 2 -O - "http://ckpt-store:8080/cgi-bin/ckpt?job=$JOB" || echo 0); fi
+    echo "$(cut -d' ' -f1 /proc/uptime) start=$start node=$NODE"
+    i=$start
+    while [ "$i" -lt "$STEPS" ]; do
+      sleep 1
+      i=$((i+1))
+      if [ "$CKPT" = "1" ] && [ $((i % EVERY)) -eq 0 ]; then wget -q -T 2 -O /dev/null "http://ckpt-store:8080/cgi-bin/ckpt?job=$JOB&v=$i"; fi
+      echo "$(cut -d' ' -f1 /proc/uptime) step=$i"
+    done
+    echo "$(cut -d' ' -f1 /proc/uptime) done"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: web}}
+  template:
+    metadata: {labels: {app: web}}
+    spec:
+      terminationGracePeriodSeconds: 10
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          nodeTaintsPolicy: Honor
+          labelSelector: {matchLabels: {app: web}}
+          matchLabelKeys: [pod-template-hash]
+      containers:
+        - name: web
+          image: busybox:1.37
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "/scripts/web.sh"]
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /, port: 8080}
+            periodSeconds: 2
+            failureThreshold: 1
+          resources:
+            requests: {cpu: 20m, memory: 16Mi}
+            limits: {cpu: 100m, memory: 32Mi}
+          volumeMounts: [{name: scripts, mountPath: /scripts}]
+      volumes: [{name: scripts, configMap: {name: scripts}}]
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: web
+spec:
+  minAvailable: 1
+  selector: {matchLabels: {app: web}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: web
+spec:
+  selector: {app: web}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ckpt-store
+  labels: {app: ckpt-store}
+spec:
+  nodeSelector: {kubernetes.io/hostname: spot051}
+  terminationGracePeriodSeconds: 2
+  containers:
+    - name: store
+      image: busybox:1.37
+      imagePullPolicy: IfNotPresent
+      command: ["sh", "/scripts/store.sh"]
+      resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {cpu: 100m, memory: 32Mi}}
+      volumeMounts: [{name: scripts, mountPath: /scripts}]
+  volumes: [{name: scripts, configMap: {name: scripts}}]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ckpt-store
+spec:
+  selector: {app: ckpt-store}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: prober
+spec:
+  nodeSelector: {kubernetes.io/hostname: spot051}
+  terminationGracePeriodSeconds: 2
+  containers:
+    - name: prober
+      image: busybox:1.37
+      imagePullPolicy: IfNotPresent
+      command: ["sh", "/scripts/prober.sh"]
+      resources: {requests: {cpu: 20m, memory: 16Mi}, limits: {cpu: 200m, memory: 32Mi}}
+      volumeMounts: [{name: scripts, mountPath: /scripts}]
+  volumes: [{name: scripts, configMap: {name: scripts}}]
