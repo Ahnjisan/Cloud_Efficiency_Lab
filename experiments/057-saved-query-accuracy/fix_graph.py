@@ -51,3 +51,20 @@ def problems(tx, spec_ids):
             if sid == spec_id and one(DETAILS + f"WITH r WHERE type(r) = '{kind}' AND r.{name} IS NULL RETURN count(*)"):
                 found.append((spec_id, f"{kind} without {name}"))
     return found
+
+
+if __name__ == "__main__":
+    # python -B fix_graph.py <bolt url>   (run it on a copy of the loaded graph)
+    import json
+    import sys
+    from pathlib import Path
+
+    import neo4j
+    sample = json.loads((Path(__file__).resolve().parent / "sample.json").read_text(encoding="utf-8"))
+    ok = json.loads((Path(__file__).resolve().parent / "load_check.json").read_text(encoding="utf-8"))["specs"]
+    ids = [s["spec_id"] for s in sample["specs"] if ok[s["spec_id"]]["ok"]] + [s["spec_id"] for s in sample["pilot"]]
+    with neo4j.GraphDatabase.driver(sys.argv[1]) as driver, driver.session() as session:
+        def work(tx):
+            apply(tx, ids)
+            return problems(tx, ids)
+        print(len(ids), "specs, problems:", session.execute_write(work))
