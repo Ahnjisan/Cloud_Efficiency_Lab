@@ -1,0 +1,568 @@
+{
+ "specs": {
+  "DigiKey_800": {
+   "items": 29,
+   "stored": 29,
+   "normalized_unit_in_base_units": 1000000.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_2911": {
+   "items": 19,
+   "stored": 19,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "#": 19
+   },
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_39": {
+   "items": 33,
+   "stored": 32,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {
+    "link": 1
+   },
+   "examples": {
+    "link": [
+     [
+      "TME_LDL1117S33R",
+      "2...3%",
+      "not stored"
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "TME_404": {
+   "items": 15,
+   "stored": 15,
+   "normalized_unit_in_base_units": 0.001,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_477": {
+   "items": 35,
+   "stored": 35,
+   "normalized_unit_in_base_units": 1e-06,
+   "items_without_full_normalized_numbers": {
+    "#mA": 12
+   },
+   "problems": {
+    "uneven": 12
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#mA",
+      12
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "TME_2411": {
+   "items": 31,
+   "stored": 31,
+   "normalized_unit_in_base_units": 1000.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_403": {
+   "items": 30,
+   "stored": 30,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "#": 30
+   },
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_2388": {
+   "items": 23,
+   "stored": 23,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_366": {
+   "items": 32,
+   "stored": 32,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_409": {
+   "items": 60,
+   "stored": 60,
+   "normalized_unit_in_base_units": 1000000.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_31": {
+   "items": 30,
+   "stored": 30,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_129": {
+   "items": 55,
+   "stored": 55,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_1471": {
+   "items": 19,
+   "stored": 19,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_2364": {
+   "items": 11,
+   "stored": 11,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "#": 11
+   },
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_142": {
+   "items": 29,
+   "stored": 29,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "#Kbit": 28,
+    "#Mbit": 1
+   },
+   "problems": {
+    "uneven": 29
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#Kbit",
+      28
+     ],
+     [
+      "#Mbit",
+      1
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "DigiKey_1429": {
+   "items": 20,
+   "stored": 20,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_2196": {
+   "items": 14,
+   "stored": 14,
+   "normalized_unit_in_base_units": 0.001,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_975": {
+   "items": 16,
+   "stored": 16,
+   "normalized_unit_in_base_units": 0.001,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_658": {
+   "items": 16,
+   "stored": 16,
+   "normalized_unit_in_base_units": 1000000.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_793": {
+   "items": 15,
+   "stored": 15,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "#": 15
+   },
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_519": {
+   "items": 36,
+   "stored": 36,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_364": {
+   "items": 48,
+   "stored": 48,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_252": {
+   "items": 200,
+   "stored": 180,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {
+    "link": 20
+   },
+   "examples": {
+    "link": [
+     [
+      "DigiKey_61",
+      "-40°C ~ 85°C",
+      "not stored"
+     ],
+     [
+      "DigiKey_62",
+      "-40°C ~ 85°C(TA)",
+      "not stored"
+     ],
+     [
+      "DigiKey_63",
+      "-40°C ~ 125°C",
+      "not stored"
+     ],
+     [
+      "DigiKey_64",
+      "-40°C ~ 125°C(TJ)",
+      "not stored"
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "DigiKey_156": {
+   "items": 42,
+   "stored": 42,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "#": 31,
+    "# #K": 11
+   },
+   "problems": {
+    "uneven": 42
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#",
+      31
+     ],
+     [
+      "# #K",
+      11
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "TME_144": {
+   "items": 39,
+   "stored": 39,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_1112": {
+   "items": 42,
+   "stored": 42,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_2610": {
+   "items": 16,
+   "stored": 16,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_582": {
+   "items": 19,
+   "stored": 19,
+   "normalized_unit_in_base_units": 0.001,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_624": {
+   "items": 58,
+   "stored": 58,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_2064": {
+   "items": 36,
+   "stored": 36,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_32": {
+   "items": 151,
+   "stored": 151,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_98": {
+   "items": 85,
+   "stored": 85,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {
+    "#V": 1
+   },
+   "problems": {
+    "uneven": 1
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#V",
+      1
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "DigiKey_276": {
+   "items": 60,
+   "stored": 60,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_449": {
+   "items": 16,
+   "stored": 16,
+   "normalized_unit_in_base_units": 1e-06,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_120": {
+   "items": 18,
+   "stored": 18,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_789": {
+   "items": 61,
+   "stored": 61,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "DigiKey_155": {
+   "items": 39,
+   "stored": 39,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {
+    "# #K #KB": 28,
+    "# #B": 7,
+    "# #KB": 4
+   },
+   "problems": {
+    "uneven": 39
+   },
+   "examples": {
+    "uneven": [
+     [
+      "# #K #KB",
+      28
+     ],
+     [
+      "# #B",
+      7
+     ],
+     [
+      "# #KB",
+      4
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "TME_407": {
+   "items": 16,
+   "stored": 16,
+   "normalized_unit_in_base_units": null,
+   "items_without_full_normalized_numbers": {
+    "# #k": 11,
+    "#": 5
+   },
+   "problems": {
+    "as_is": 1,
+    "uneven": 16
+   },
+   "examples": {
+    "as_is": [
+     [
+      "TME_M93C46-WMN6TP",
+      "128x8/64x16bit",
+      []
+     ]
+    ],
+    "uneven": [
+     [
+      "# #k",
+      11
+     ],
+     [
+      "#",
+      5
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "DigiKey_384": {
+   "items": 19,
+   "stored": 19,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {
+    "#kHz": 1
+   },
+   "problems": {
+    "uneven": 1
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#kHz",
+      1
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "TME_1481": {
+   "items": 30,
+   "stored": 30,
+   "normalized_unit_in_base_units": 1000000.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  }
+ },
+ "pilot": {
+  "TME_3025": {
+   "items": 8,
+   "stored": 8,
+   "normalized_unit_in_base_units": 1e-09,
+   "items_without_full_normalized_numbers": {
+    "#pA": 2
+   },
+   "problems": {
+    "uneven": 2
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#pA",
+      2
+     ]
+    ]
+   },
+   "ok": false
+  },
+  "DigiKey_1779": {
+   "items": 55,
+   "stored": 55,
+   "normalized_unit_in_base_units": 1.0,
+   "items_without_full_normalized_numbers": {},
+   "problems": {},
+   "examples": {},
+   "ok": true
+  },
+  "TME_402": {
+   "items": 12,
+   "stored": 12,
+   "normalized_unit_in_base_units": 1e-06,
+   "items_without_full_normalized_numbers": {
+    "#mA": 3
+   },
+   "problems": {
+    "uneven": 3
+   },
+   "examples": {
+    "uneven": [
+     [
+      "#mA",
+      3
+     ]
+    ]
+   },
+   "ok": false
+  }
+ }
+}
