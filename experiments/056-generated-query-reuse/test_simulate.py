@@ -7,6 +7,7 @@ import re
 import unittest
 
 import measure as M
+import posthoc_scale as P
 import simulate as S
 
 HERE = Path(__file__).resolve().parent
@@ -78,6 +79,38 @@ class CostTest(unittest.TestCase):
         self.assertEqual(m["D"]["all_llm_calls_cut_vs_A"], 0.4995)       # normalization is never saved: at most half
 
 
+class ScaleTest(unittest.TestCase):
+    """Post-hoc: assumed catalogue sizes and skew."""
+
+    def test_saved_and_never_reused_by_hand(self):
+        a, b, c = (0, 0), (1, 0), (2, 0)
+        # day 1: ab, ab / day 2: ab, ac. Prepared key: c
+        days = [[[a, b], [a, b]], [[a, b], [a, c]]]
+        # B: day 1 ab (all reused), day 2 abc (b and c once). C2: day 1 abc (c unused), day 2 abc (b once). D: abc (c once)
+        self.assertEqual(P.stored(days, [c]), {"B": (5, 2, 3), "C2": (6, 2, 3), "D": (3, 1, 3)})
+
+    def test_questions_have_five_different_specs(self):
+        cum = list(P.accumulate((i + 1) ** -1.0 for i in range(100)))
+        for q in P.draw(random.Random(1), 200, cum, 2):
+            self.assertEqual((len({s for s, _ in q}), len({k for _, k in q})), (5, 1))
+
+    def test_formula_and_boundary(self):
+        self.assertAlmostEqual(P.expected_reuse(2, 0, 10, 1), 1 - 2 * (1 - 0.5 ** 10) / 10)    # two equal keys, 10 lookups
+        saved = json.loads((HERE / "result_posthoc_scale.json").read_text(encoding="utf-8"))
+        for c in saved["conditions"].values():
+            self.assertLess(abs(c["methods"]["D"]["reuse_rate"] - c["formula_reuse_D"]), 0.02)
+        n = saved["boundary"]["uniform"]["most_specs_D_9_days"]
+        self.assertGreaterEqual(P.expected_reuse(n, 0, 900, 2), P.MIN_REUSE)
+        self.assertLess(P.expected_reuse(n + 1, 0, 900, 2), P.MIN_REUSE)
+
+    def test_result_is_reproducible(self):
+        saved = json.loads((HERE / "result_posthoc_scale.json").read_text(encoding="utf-8"))
+        self.assertEqual(json.loads(json.dumps(P.evaluate())), saved)
+
+    def test_verdicts_are_unchanged(self):
+        self.assertEqual([RESULT["hypotheses"][k]["result"] for k in sorted(RESULT["hypotheses"])], [True, False, False, True])
+
+
 class SavedFilesTest(unittest.TestCase):
     def test_result_json_is_reproducible(self):
         self.assertEqual(json.loads(json.dumps(S.evaluate(), ensure_ascii=False)), RESULT)
@@ -112,7 +145,7 @@ class SavedFilesTest(unittest.TestCase):
                 self.assertIsNone(re.search(r"[A-Za-z]:[\\/]+Users|/c/[U]sers|/home/\w|App[D]ata", text), f.name)
                 self.assertNotIn("spec_" + "name", text, f.name)
                 self.assertIsNone(re.search(r"github\.com", text), f.name)
-        for name in ("inputs.json", "measurement.json", "result.json"):      # numbers and English field names only
+        for name in ("inputs.json", "measurement.json", "measurement_posthoc.json", "result.json", "result_posthoc_scale.json"):      # numbers and English field names only
             self.assertTrue((HERE / name).read_text(encoding="utf-8").isascii(), name)
 
 
