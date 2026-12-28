@@ -1,3 +1,4 @@
+import time
 import unittest
 
 import stores
@@ -54,6 +55,14 @@ class Methods(unittest.TestCase):
             for _ in range(2):
                 m.handle(request(2), lambda q, p: asked.append(1) or neo(q, p))
             self.assertEqual(len(asked), 1 if name[0] == "R" else 2, name)
+
+    def test_search_time_is_recorded_for_every_method_that_searches(self):
+        def slow(q, p):
+            time.sleep(0.002)
+            return neo(q, p)
+        for name, m in build().items():
+            m.handle(request(2), slow)
+            self.assertEqual(m.handle(request(2), slow)["neo"] > 0, name[0] != "R", name)
 
     def test_other_wording_is_another_condition(self):
         for name, m in build().items():

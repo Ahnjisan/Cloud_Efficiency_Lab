@@ -33,7 +33,7 @@ class Valkey(m056.Valkey):
         self.command("SET", k, v)
 
     def clear(self):
-        self.command("FLUSHALL")
+        self.command("FLUSHALL", "SYNC")                             # Valkey 8 frees memory later by default
 
 
 class Postgres(m056.Postgres):
@@ -152,7 +152,8 @@ class Method:
         if self.by_text:
             hit = self._get(self.by_text, f"text|{text}", out)
             if hit:
-                return {**out, "from": "text", "items": search(hit["query"], hit["params"])}
+                out["items"] = search(hit["query"], hit["params"])
+                return {**out, "from": "text"}
 
         self._llm(req["calls"]["key" if self.by_key else "normalize"], out, "key" if self.by_key else "normalize")
         slot = numbers = None

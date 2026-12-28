@@ -123,12 +123,12 @@ def trace(pool, share, same):
     return days
 
 
-def part_replay(pool, neo):
+def part_replay(pool, neo, shares=SHARES, only=""):
     out = {}
-    for share in SHARES:
+    for share in shares:
         days, rows = trace(pool, share, SAME), {}
         for round_ in range(ROUNDS):
-            order = list(methods(None, None, None))
+            order = [n for n in methods(None, None, None) if n.startswith(only)]
             random.Random(f"{SEED}/{share}/{round_}").shuffle(order)
             for name in order:
                 m = fresh_methods()[name]
@@ -143,6 +143,11 @@ def part_replay(pool, neo):
         out[str(share)] = {name: replay_summary(runs, answers) for name, runs in rows.items()}
         say("replay", share, {n: round(r["total_s"]["median"][0], 2) for n, r in out[str(share)].items()})
     return out
+
+
+def part_replay_q(pool, neo):
+    """Q again, where it finds something: the first run did not record its Neo4j time."""
+    return part_replay(pool, neo, (0.10, 0.30), "Q/")
 
 
 def replay_summary(runs, answers):
