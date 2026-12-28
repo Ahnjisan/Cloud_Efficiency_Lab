@@ -1,4 +1,4 @@
-"""Experiment 057, stage 3: the seven ways of saving, S0 to S6, behind one request handler.
+"""Experiment 057, stage 2: what is saved (T, Q, R) times where it is saved, plus saving nothing, behind one request handler.
 
 LLM answers, their seconds and tokens come from the saved stage 1 calls. Store and Neo4j are called for real.
 The two small socket clients come from experiment 056, which is only read.
@@ -86,31 +86,12 @@ class Store:
         self.kind(self.port).clear()
 
 
-class Tiered:
-    """S4: Valkey first, then PostgreSQL; what PostgreSQL finds is copied to Valkey."""
-
-    def __init__(self, front, back):
-        self.front, self.back = front, back
-
-    def get(self, k):
-        v = self.front.get(k)
-        if v is None:
-            v = self.back.get(k)
-            if v is not None:
-                self.front.set(k, v)
-        return v
-
-    def set(self, k, v):
-        self.back.set(k, v)
-        self.front.set(k, v)
-
-
 def exact_text(req):
-    return json.dumps([req["spec"]["spec_id"], req["c"]["context"], req["c"]["request_value"]], ensure_ascii=False)
+    return json.dumps([req["spec"]["spec_id"], req["c"]["context"], req["c"]["request_value"], req.get("wording", 0)], ensure_ascii=False)
 
 
 class Method:
-    """by_key: saved query for the same K2. by_text: saved query for the same wording (S6). results: saved item list for the same wording (S5)."""
+    """by_key (T): query for the same key, new values put in. by_text (Q): query for the same wording. results (R): item list for the same wording."""
 
     def __init__(self, name, by_key=None, by_text=None, results=None, daily=(), sleep=0.0, versioned=True):
         self.name, self.by_key, self.by_text, self.results, self.daily, self.sleep, self.versioned = name, by_key, by_text, results, daily, sleep, versioned
@@ -153,7 +134,7 @@ class Method:
             time.sleep(self.sleep)
 
     def handle(self, req, neo):
-        out = {"llm": 0.0, "store": 0.0, "neo": 0.0, "usd": 0.0, "usd_cached": 0.0, "calls": {"normalize": 0, "key": 0, "query": 0}, "from": "new", "items": None}
+        out = {"llm": 0.0, "store": 0.0, "neo": 0.0, "usd": 0.0, "usd_cached": 0.0, "calls": {"analysis": 0, "normalize": 0, "key": 0, "query": 0}, "from": "new", "items": None}
         version = self.schema if self.versioned else "-"
         text = f"{version}|{exact_text(req)}"
 
@@ -163,6 +144,7 @@ class Method:
             out["neo"] += time.perf_counter() - start
             return found
 
+        self._llm(req["calls"]["analysis"], out, "analysis")
         if self.results:
             hit = self._get(self.results, f"result|{self.data if self.versioned else '-'}|{text}", out)
             if hit:
@@ -202,11 +184,16 @@ class Method:
         return out
 
 
-def methods(cache, durable, table, **options):
-    """cache: Valkey without persistence, durable: Valkey with it, table: PostgreSQL."""
-    return {"S0": Method("S0", **options), "S1": Method("S1", by_key=cache, daily=(cache,), **options), "S2": Method("S2", by_key=durable, **options),
-            "S3": Method("S3", by_key=table, **options), "S4": Method("S4", by_key=Tiered(cache, table), daily=(cache,), **options),
-            "S5": Method("S5", by_key=cache, results=cache, daily=(cache,), **options), "S6": Method("S6", by_text=table, **options)}
+WHERE = ("valkey_daily", "valkey_kept", "postgres")
+
+
+def methods(valkey_daily, valkey_kept, postgres, **options):
+    """none, and T/Q/R in each of the three stores."""
+    out = {"none": Method("none", **options)}
+    for what, slot in (("T", "by_key"), ("Q", "by_text"), ("R", "results")):
+        for where, store in zip(WHERE, (valkey_daily, valkey_kept, postgres)):
+            out[f"{what}/{where}"] = Method(f"{what}/{where}", **{slot: store}, daily=(store,) if where == "valkey_daily" else (), **options)
+    return out
 
 
 def docker(*args):

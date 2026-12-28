@@ -1,6 +1,6 @@
-"""Experiment 057: total cost, where a gain starts, and the smallest repeat share for S5 and S6. No LLM call.
+"""Experiment 057: total cost, where a gain starts, and the smallest repeat share for Q and R. No LLM call.
 
-  python -B cost.py > cost.json          # reads raw/main-*.jsonl, score_fixed.json, repeat.json, stores.json
+  python -B cost.py > cost.json          # reads raw/main-*.jsonl, questions.json, repeat.json, stores.json
 """
 from pathlib import Path
 from statistics import mean, median
@@ -12,8 +12,7 @@ import generate as G
 HERE = Path(__file__).resolve().parent
 # USD, ap-northeast-2, on demand, public AWS price files dated 2026-12-24 (ElastiCache) and 2026-12-18 (RDS), read 2026-12-29
 HOURS, VALKEY, POSTGRES, DISK_GB = 730, 0.0192, 0.025, 0.131         # cache.t4g.micro, db.t4g.micro single AZ, gp3 per GB-month
-NEW = {"S0": 0, "S1": HOURS * VALKEY, "S2": HOURS * VALKEY, "S3": HOURS * POSTGRES + 20 * DISK_GB, "S4": HOURS * (VALKEY + POSTGRES) + 20 * DISK_GB,
-       "S5": HOURS * VALKEY, "S6": HOURS * POSTGRES + 20 * DISK_GB}
+NEW = {"none": 0, "valkey_daily": HOURS * VALKEY, "valkey_kept": HOURS * VALKEY, "postgres": HOURS * POSTGRES + 20 * DISK_GB}
 MONTH = 30
 
 
@@ -40,7 +39,7 @@ def mixed_quantile(miss, hit, share, q):
 
 
 def smallest_share(base, miss, hit):
-    """Smallest repeat share, in steps of 0.1%p, at which the median or the p95 is at least 5% below S0."""
+    """Smallest repeat share, in steps of 0.1%p, at which the median or the p95 is at least 5% below saving nothing."""
     want = {q: 0.95 * mixed_quantile(base, base, 0, q) for q in (0.5, 0.95)}
     first = {q: next((s / 1000 for s in range(1001) if mixed_quantile(miss, hit, s / 1000, q) <= want[q]), None) for q in want}
     return {"median": first[0.5], "p95": first[0.95]}
@@ -59,35 +58,48 @@ def main():
         tokens = {k: mean(x["usage"][k] for x in r) for k in r[0]["usage"]}
         calls[name] = {"calls": len(r), "tokens": tokens, "usd": mean(plain(x["usage"]) for x in r), "usd_cached": mean(x["usd"] for x in r),
                        "median_s": median(x["seconds"] for x in r), "p95_s": quantile([x["seconds"] for x in r], .95)}
-    norm, key, query = (calls[k]["usd"] for k in ("normalize", "key", "query"))
-    repeat, stores = (json.loads((HERE / f).read_text(encoding="utf-8")) for f in ("repeat.json", "stores.json"))
-    s0 = norm + query
-    by_key = []
-    for r in repeat["by_key"]:
+    repeat, stores, questions = (json.loads((HERE / f).read_text(encoding="utf-8")) for f in ("repeat.json", "stores.json", "questions.json"))
+    asking = questions["analysis_per_condition"]
+    calls["analysis"] = {"usd": asking["usd_mean"], "median_s": median(r[0] for r in asking["records"]), "p95_s": quantile([r[0] for r in asking["records"]], .95)}
+    analysis, norm, key, query = (calls[k]["usd"] for k in ("analysis", "normalize", "key", "query"))
+    none = analysis + norm + query
+    price = {"T": lambda hit: analysis + key + (1 - hit) * query, "QR": lambda hit: analysis + (1 - hit) * (norm + query)}      # USD per condition
+    table = []
+    for r in repeat["rows"]:
         n = r["per_day"] * MONTH
-        month = {"S0": n * s0, **{s: n * (key + (1 - r[kept]["mean"]) * query) for s, kept in (("S1", "daily"), ("S2", "kept"), ("S3", "kept"), ("S4", "kept"))}}
-        by_key.append({"per_day": r["per_day"], "keys": r["keys"], "llm_month": month, "with_new_store": {s: v + NEW[s] for s, v in month.items()}})
-    n = repeat["fixed"]["per_day"] * MONTH
-    exact = [{**{k: r[k] for k in ("share", "gap", "reworded")}, "llm_month": {"S0": n * s0, "S1": n * (key + (1 - r["S1"]["mean"]) * query),
-              "S5": n * ((1 - r["S5"]["mean"]) * key + (1 - max(r["S1"]["mean"], r["S5"]["mean"])) * query),
-              "S5_results_only": n * (1 - r["S5"]["mean"]) * s0, "S6": n * (1 - r["S6"]["mean"]) * s0}} for r in repeat["exact"]]
+        row = {k: r[k] for k in ("per_day", "keys", "share", "gap")}
+        row["none"] = n * none
+        for what, hit in (("T", "T"), ("QR", "exact")):
+            for where in ("valkey_daily", "valkey_kept", "postgres"):
+                llm = n * price[what](r[f"{hit}_{'daily' if where == 'valkey_daily' else 'kept'}"]["mean"])
+                row[f"{what}/{where}"] = {"store_exists": llm, "new_store": llm + NEW[where]}
+        table.append(row)
 
-    best = 1 - repeat["refused_share"]                                    # every key already saved
-    saving = {"S1-S4, every key already saved": s0 - key - (1 - best) * query, "S6, per repeated request": s0}
-    starts = {s: (NEW[s] / MONTH / saving["S1-S4, every key already saved"] if saving["S1-S4, every key already saved"] > 0 else None) for s in ("S1", "S2", "S3", "S4")}
-    starts_s6 = {str(h): NEW["S6"] / MONTH / (h * s0) for h in (0.05, 0.10, 0.30, 0.50)}
-    starts_s5 = {str(h): NEW["S5"] / MONTH / (h * s0) for h in (0.05, 0.10, 0.30, 0.50)}
+    best_t = 1 - repeat["refused_share"]                                       # every key already saved
+    save_t, save_qr = none - price["T"](best_t), lambda share: share * repeat["same_key"] * (norm + query)
+    start = lambda where, saving: NEW[where] / MONTH / saving if saving > 0 else None
+    starts = {"T, every key already saved": {w: start(w, save_t) for w in NEW if w != "none"},
+              **{f"Q or R, {int(100 * h)}% repeated": {w: start(w, save_qr(h)) for w in NEW if w != "none"} for h in (0.10, 0.30)}}
 
-    llm = [rows[f"{c}/normalize"]["seconds"] + rows[f"{c}/query{i}"]["seconds"] for c in sorted({t.split("/")[0] for t in rows}) for i in (1, 2, 3)
-           if f"{c}/query{i}" in rows and f"{c}/normalize" in rows]
-    replay = stores["replay"]["0.1"]
-    neo, store = (replay["S6"]["found"][k]["median_ms"] / 1000 for k in ("neo", "store"))
-    miss_store = replay["S6"]["not_found"]["store"]["median_ms"] / 1000
-    base = [t + neo for t in llm]
-    shares = {"S6": smallest_share(base, [t + miss_store for t in base], [store + neo]), "S5_results_only": smallest_share(base, [t + miss_store for t in base], [store])}
-    final = {s: {"time": v, "cost_existing_store": 0.0, "needed": min(x for x in v.values() if x is not None), "label": label(min(x for x in v.values() if x is not None))} for s, v in shares.items()}
-    return {"calls": calls, "usd_per_request": {"S0": s0, "normalize": norm, "normalize_with_key": key, "query": query}, "new_store_month": NEW, "saving": saving,
-            "needed_per_day_new_store": {**starts, "S6_by_repeat_share": starts_s6, "S5_by_repeat_share": starts_s5}, "smallest_share": final, "by_key": by_key, "exact": exact}
+    llm = []
+    seconds = [r[0] for r in asking["records"]]
+    conditions = sorted({t.split("/")[0] for t in rows})
+    for i, c in enumerate(conditions):                                       # one recorded question analysis per condition, in turn
+        for j in (1, 2, 3):
+            if f"{c}/query{j}" in rows and f"{c}/normalize" in rows:
+                a = seconds[(3 * i + j) % len(seconds)]
+                llm.append((a, a + rows[f"{c}/normalize"]["seconds"] + rows[f"{c}/query{j}"]["seconds"]))
+    shares = {}
+    for name in ("Q/valkey_daily", "Q/valkey_kept", "Q/postgres", "R/valkey_daily", "R/valkey_kept", "R/postgres"):
+        found, missed = (stores["replay"]["0.3"][name][k] for k in ("found", "not_found"))
+        neo = missed["neo"]["median_ms"] / 1000
+        base = [t + neo for _, t in llm]
+        hit = [a + (found["store"]["median_ms"] + (found["neo"]["median_ms"] if name[0] == "Q" else 0)) / 1000 for a, _ in llm]
+        t = smallest_share(base, [x + missed["store"]["median_ms"] / 1000 for x in base], hit)
+        hits = min(x for x in t.values() if x is not None)
+        shares[name] = {"time": t, "needed_hits": hits, "needed_repeats": hits / repeat["same_key"], "label": label(hits / repeat["same_key"])}
+    return {"calls": calls, "usd_per_condition": {"none": none, "analysis": analysis, "normalize": norm, "normalize_with_key": key, "query": query, "T_all_saved": price["T"](best_t)},
+            "new_store_month": NEW, "needed_per_day_new_store": starts, "smallest_share": shares, "table": table}
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
-"""Experiment 057, stage 3: measure S0-S6 on local Docker. No LLM call. About 10 minutes; prints progress to stderr.
+"""Experiment 057, stages 2 and 3: measure the ten ways of saving on local Docker. No LLM call. Prints progress to stderr.
 
   python -B measure_stores.py <folder that holds Rec> <bolt url of the corrected graph> [part ...] > stores.json
 
-Starts lab057-valkey (S1, S4, S5), lab057-valkey-aof (S2) and lab057-postgres (S3, S4, S6), 1 CPU and 512 MiB each, on 127.0.0.1 only,
+Starts lab057-valkey (emptied every day), lab057-valkey-aof (kept) and lab057-postgres, 1 CPU and 512 MiB each, on 127.0.0.1 only,
 and removes these containers and their volumes at the end.
 """
 from collections import Counter
@@ -17,15 +17,16 @@ import time
 
 import score
 import stores
-from stores import Postgres, Store, Tiered, Valkey, docker, methods, wait_ready
+from stores import Postgres, Store, Valkey, docker, methods, wait_ready
 
 SEED, ROUNDS, PER_DAY, DAYS = 57, 5, 50, 7
-SHARES = (0.10, 0.0, 0.30, 0.50)
+SAME = json.loads((Path(__file__).resolve().parent / "questions.json").read_text(encoding="utf-8"))["same_key"]["exact"] if (Path(__file__).resolve().parent / "questions.json").exists() else 1.0
+SHARES = (0.10, 0.0, 0.30)
 BOX = {"lab057-valkey": (57679, 6379, "valkey/valkey:8", [], ["valkey-server", "--save", "", "--appendonly", "no"], Valkey),
        "lab057-valkey-aof": (57680, 6379, "valkey/valkey:8", [], ["valkey-server", "--save", "", "--appendonly", "yes", "--appendfsync", "everysec"], Valkey),
        "lab057-postgres": (57632, 5432, "postgres:16", ["-e", "POSTGRES_HOST_AUTH_METHOD=trust"], [], Postgres)}
-USES = {"S1": ["lab057-valkey"], "S2": ["lab057-valkey-aof"], "S3": ["lab057-postgres"], "S4": ["lab057-valkey", "lab057-postgres"],
-        "S5": ["lab057-valkey"], "S6": ["lab057-postgres"]}
+USES = {f"{what}/{where}": box for what in "TQR" for where, box in zip(stores.WHERE, BOX)}
+BY = {"T": "by_key", "Q": "by_text", "R": "results"}
 
 
 def say(*a):
@@ -92,10 +93,12 @@ class Neo:
 def requests(folder):
     """The stage 1 conditions, each with one of its three generated queries (fixed seed) and the recorded calls."""
     rows, rng, out = score.G.saved_rows("main"), random.Random(SEED), []
+    analysis = json.loads((Path(__file__).resolve().parent / "questions.json").read_text(encoding="utf-8"))["analysis_per_condition"]["records"]
     price = {**score.G.llm.PRICE, "cache_creation_input_tokens": 0.10, "cache_read_input_tokens": 0.10}       # the PoC does not mark a cache
     for x in score.collect(folder):
         i = rng.randrange(len(x["queries"]))
-        calls = {}
+        seconds, usd = rng.choice(analysis)
+        calls = {"analysis": {"seconds": seconds, "usd": usd, "usd_plain": usd}}
         for name, tag in (("normalize", "normalize"), ("key", "key"), ("query", f"query{i + 1}")):
             r = rows.get(f"{x['c']['id']}/{tag}")
             if r:
@@ -104,14 +107,16 @@ def requests(folder):
     return out
 
 
-def trace(pool, share):
-    """Days of requests. New ones are drawn without replacement; a repeat is any earlier request of the trace."""
+def trace(pool, share, same):
+    """Days of requests. New ones are drawn without replacement; a repeat is any earlier request, worded the same with chance `same`."""
     rng = random.Random(f"{SEED}/{share}")
     fresh, seen, days = rng.sample(pool, len(pool)), [], []
     for _ in range(DAYS):
         day = []
         for _ in range(PER_DAY):
             r = rng.choice(seen) if seen and rng.random() < share else fresh.pop()
+            if r in seen and rng.random() >= same:
+                r = {**r, "wording": len(seen)}
             day.append(r)
             seen.append(r)
         days.append(day)
@@ -121,7 +126,7 @@ def trace(pool, share):
 def part_replay(pool, neo):
     out = {}
     for share in SHARES:
-        days, rows = trace(pool, share), {}
+        days, rows = trace(pool, share, SAME), {}
         for round_ in range(ROUNDS):
             order = list(methods(None, None, None))
             random.Random(f"{SEED}/{share}/{round_}").shuffle(order)
@@ -170,7 +175,7 @@ def part_lookup(pool, neo):
             with ThreadPoolExecutor(8) as ex:
                 list(ex.map(lambda i: s.set(f"key|v1|{i}", entries[i % 500]), range(size)))
         docker("exec", "lab057-postgres", "psql", "-U", "postgres", "-c", "VACUUM ANALYZE saved_query")
-        ways = {"valkey": cache, "valkey_disk": durable, "postgres": table, "valkey_then_postgres": Tiered(cache, table)}
+        ways = dict(zip(stores.WHERE, (cache, durable, table)))
         for round_ in range(ROUNDS):
             jobs = [(w, n) for w in ways for n in (1, 10, 50)]
             random.Random(f"{SEED}/{size}/{round_}").shuffle(jobs)
@@ -249,61 +254,55 @@ def part_space(pool, neo):
 
 
 def part_restart(pool, neo):
-    """100 requests a day over 432 keys; the store restarts after request 550. Compared with the same stream without a restart."""
-    out, text = [], entry(pool, 0)
-    for name in ("S1", "S2", "S3", "S4"):
-        for how in ("restart", "kill"):
+    """100 requests a day over 432 keys. The store is off for requests 550-579, then on again. Compared with the same stream without the outage."""
+    out, text, window = [], entry(pool, 0), 100
+    for where, box in zip(stores.WHERE, BOX):
+        port, kind = BOX[box][0], BOX[box][-1]
+        for how in ("stop", "kill"):
             for seed in range(ROUNDS):
                 rng = random.Random(f"{SEED}/{seed}")
-                keys, runs = [f"key|v1|{rng.randrange(432)}" for _ in range(1000)], []
-                for interrupted in (False, True):
-                    m = fresh_methods()[name]
+                keys, runs = [f"key|v1|{rng.randrange(432)}" for _ in range(1500)], []
+                for outage in (False, True):
+                    store = Store(kind, port)
+                    store.clear()
                     hits = []
                     for i, k in enumerate(keys):
-                        if i and i % 100 == 0:
-                            m.new_day()
-                        if interrupted and i == 550:
-                            for box in USES[name]:
-                                docker(*(("restart", "-t", "10", box) if how == "restart" else ("kill", box)))
-                                if how == "kill":
-                                    docker("start", box)
-                                wait_ready(BOX[box][-1], BOX[box][0])
-                            m = fresh_after(name)
-                        hits.append(m.by_key.get(k) is not None)
+                        if i and i % 100 == 0 and where == "valkey_daily":
+                            store.clear()
+                        if outage and i == 550:
+                            docker(*(("stop", "-t", "10", box) if how == "stop" else ("kill", box)))
+                        if outage and i == 580:
+                            docker("start", box)
+                            wait_ready(kind, port)
+                            store = Store(kind, port)
+                        hits.append(store.get(k) is not None)
                         if not hits[-1]:
-                            m.by_key.set(k, text)
+                            store.set(k, text)
                     runs.append(hits)
                 plain, cut = runs
-                differ = [i for i in range(550, 1000) if plain[i] != cut[i]]
-                out.append({"method": name, "how": how, "seed": seed, "reuse_next_50": sum(cut[550:600]) / 50, "reuse_next_50_without": sum(plain[550:600]) / 50,
-                            "extra_calls": len(differ), "requests_until_same": differ[-1] - 549 if differ else 0})
-        say("restart", name)
+                back = next((i - 580 for i in range(580, 1500 - window) if sum(cut[i:i + window]) >= 0.9 * sum(plain[i:i + window])), None)
+                out.append({"store": where, "how": how, "seed": seed, "reuse_next_100": sum(cut[580:680]) / 100, "reuse_next_100_without": sum(plain[580:680]) / 100,
+                            "requests_until_90_percent": back, "extra_misses_after": sum(p and not c for p, c in zip(plain[580:], cut[580:]))})
+        say("restart", where)
     return out
 
 
-def fresh_after(name):
-    return methods(*new_stores())[name]
-
-
 def part_down(pool, neo):
-    """The stores stop after request 30 of 60. From there every method must give the answers and query calls of S0."""
-    asked, out = [r for day in trace(pool, 0.30) for r in day][:60], {}
-    all_ms = fresh_methods()
-    s0 = [all_ms["S0"].handle(r, neo) for r in asked]
-    for name in USES:
+    """The store stops after request 30 of 60. From there every method must give the answers and query calls of saving nothing."""
+    asked, out = [r for day in trace(pool, 0.30, SAME) for r in day][:60], {}
+    plain = [fresh_methods()["none"].handle(r, neo) for r in asked]
+    for name, box in USES.items():
         m = fresh_methods()[name]
         got = [m.handle(r, neo) for r in asked[:30]]
-        for box in USES[name]:
-            docker("stop", "-t", "5", box)
+        docker("stop", "-t", "5", box)
         got += [m.handle(r, neo) for r in asked[30:]]
-        after = list(zip(got[30:], s0[30:]))
-        out[name] = {"answered": sum(g["items"] is not None for g, _ in after), "s0_answered": sum(z["items"] is not None for _, z in after),
-                     "same_items": sum(g["items"] == z["items"] for g, z in after), "requests": len(after),
-                     "query_calls": sum(g["calls"]["query"] for g, _ in after), "s0_query_calls": sum(z["calls"]["query"] for _, z in after),
-                     "store_wait_max_s": max(g["store"] for g, _ in after), "store_wait_sum_s": sum(g["store"] for g, _ in after)}
-        for box in USES[name]:
-            docker("start", box)
-            wait_ready(BOX[box][-1], BOX[box][0])
+        after = list(zip(got[30:], plain[30:]))
+        out[name] = {"requests": len(after), "answered": sum(g["items"] is not None for g, _ in after), "answered_without_store": sum(z["items"] is not None for _, z in after),
+                     "same_items": sum(g["items"] == z["items"] for g, z in after), "query_calls": sum(g["calls"]["query"] for g, _ in after),
+                     "query_calls_without_store": sum(z["calls"]["query"] for _, z in after), "store_wait_max_s": max(g["store"] for g, _ in after),
+                     "store_wait_sum_s": sum(g["store"] for g, _ in after), "llm_and_search_sum_s": sum(g["llm"] + g["neo"] for g, _ in after)}
+        docker("start", box)
+        wait_ready(BOX[box][-1], BOX[box][0])
         time.sleep(1)
     say("down", out)
     return out
@@ -311,7 +310,7 @@ def part_down(pool, neo):
 
 def part_together(pool, neo):
     r, out = next(x for x in pool if x["query"] and x["key"] and x["normal"]), {}
-    for name in ("S0", *USES):
+    for name in ("none", *USES):
         counts = []
         for _ in range(ROUNDS):
             m, bar = fresh_methods(sleep=0.3)[name], threading.Barrier(10)
@@ -329,7 +328,7 @@ def part_together(pool, neo):
 
 
 def part_versions(pool, neo):
-    asked, out = [r for day in trace(pool, 0.30) for r in day][:60], {}
+    asked, out = [r for day in trace(pool, 0.30, SAME) for r in day][:60], {}
     for versioned in (True, False):
         for name in USES:
             m = fresh_methods(versioned=versioned)[name]
