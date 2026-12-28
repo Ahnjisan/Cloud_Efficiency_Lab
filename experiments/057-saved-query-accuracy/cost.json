@@ -1,0 +1,3485 @@
+{
+ "calls": {
+  "normalize": {
+   "calls": 372,
+   "tokens": {
+    "input_tokens": 3629.6290322580644,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 383.88440860215053
+   },
+   "usd": 0.0005549051075268818,
+   "usd_cached": 0.0005549051075268818,
+   "median_s": 1.9365,
+   "p95_s": 3.751
+  },
+  "key": {
+   "calls": 372,
+   "tokens": {
+    "input_tokens": 3923.6290322580644,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 495.3225806451613
+   },
+   "usd": 0.0006400241935483872,
+   "usd_cached": 0.0006400241935483872,
+   "median_s": 2.561,
+   "p95_s": 4.185
+  },
+  "query": {
+   "calls": 1116,
+   "tokens": {
+    "input_tokens": 94.41666666666667,
+    "cache_creation_input_tokens": 119.40860215053763,
+    "cache_read_input_tokens": 4179.301075268817,
+    "output_tokens": 1811.731182795699
+   },
+   "usd": 0.0013451782258064517,
+   "usd_cached": 0.0009720263440860215,
+   "median_s": 7.0565,
+   "p95_s": 10.483
+  },
+  "analysis": {
+   "usd": 0.00028576375661375664,
+   "median_s": 2.508,
+   "p95_s": 3.9895
+  }
+ },
+ "usd_per_condition": {
+  "none": 0.00218584708994709,
+  "analysis": 0.00028576375661375664,
+  "normalize": 0.0005549051075268818,
+  "normalize_with_key": 0.0006400241935483872,
+  "query": 0.0013451782258064517,
+  "T_all_saved": 0.0009723802000957692
+ },
+ "new_store_month": {
+  "none": 0,
+  "valkey_daily": 14.015999999999998,
+  "valkey_kept": 14.015999999999998,
+  "postgres": 20.87
+ },
+ "needed_per_day_new_store": {
+  "T, every key already saved": {
+   "valkey_daily": 385.01256516133145,
+   "valkey_kept": 385.01256516133145,
+   "postgres": 573.2885441578902
+  },
+  "Q or R, 10% repeated": {
+   "valkey_daily": 5091.756183648209,
+   "valkey_kept": 5091.756183648209,
+   "postgres": 7581.688895029833
+  },
+  "Q or R, 30% repeated": {
+   "valkey_daily": 1697.2520612160697,
+   "valkey_kept": 1697.2520612160697,
+   "postgres": 2527.229631676611
+  }
+ },
+ "smallest_share": {
+  "Q/valkey_daily": {
+   "time": {
+    "median": 0.176,
+    "p95": 0.352
+   },
+   "needed_hits": 0.176,
+   "needed_repeats": 0.3644601769911504,
+   "label": "도입하지 않음"
+  },
+  "Q/valkey_kept": {
+   "time": {
+    "median": 0.176,
+    "p95": 0.352
+   },
+   "needed_hits": 0.176,
+   "needed_repeats": 0.3644601769911504,
+   "label": "도입하지 않음"
+  },
+  "Q/postgres": {
+   "time": {
+    "median": 0.176,
+    "p95": 0.352
+   },
+   "needed_hits": 0.176,
+   "needed_repeats": 0.3644601769911504,
+   "label": "도입하지 않음"
+  },
+  "R/valkey_daily": {
+   "time": {
+    "median": 0.176,
+    "p95": 0.352
+   },
+   "needed_hits": 0.176,
+   "needed_repeats": 0.3644601769911504,
+   "label": "도입하지 않음"
+  },
+  "R/valkey_kept": {
+   "time": {
+    "median": 0.176,
+    "p95": 0.352
+   },
+   "needed_hits": 0.176,
+   "needed_repeats": 0.3644601769911504,
+   "label": "도입하지 않음"
+  },
+  "R/postgres": {
+   "time": {
+    "median": 0.176,
+    "p95": 0.352
+   },
+   "needed_hits": 0.176,
+   "needed_repeats": 0.3644601769911504,
+   "label": "도입하지 않음"
+  }
+ },
+ "table": [
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6651477140809012,
+    "new_store": 14.6811477140809
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.29044831928251413,
+    "new_store": 14.306448319282513
+   },
+   "T/postgres": {
+    "store_exists": 0.29044831928251413,
+    "new_store": 21.160448319282516
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6646096427905787,
+    "new_store": 14.680609642790577
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.29219705097606247,
+    "new_store": 14.30819705097606
+   },
+   "T/postgres": {
+    "store_exists": 0.29219705097606247,
+    "new_store": 21.162197050976065
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.66487867843574,
+    "new_store": 14.680878678435738
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.29145720295186894,
+    "new_store": 14.307457202951866
+   },
+   "T/postgres": {
+    "store_exists": 0.29145720295186894,
+    "new_store": 21.16145720295187
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6634662412986432,
+    "new_store": 14.679466241298641
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.2913226851292883,
+    "new_store": 14.307322685129286
+   },
+   "T/postgres": {
+    "store_exists": 0.2913226851292883,
+    "new_store": 21.16132268512929
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6339395792421916,
+    "new_store": 14.64993957924219
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.2924660866212238,
+    "new_store": 14.308466086621221
+   },
+   "T/postgres": {
+    "store_exists": 0.2924660866212238,
+    "new_store": 21.162466086621226
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.632098089484127,
+    "new_store": 14.648098089484126
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.632098089484127,
+    "new_store": 14.648098089484126
+   },
+   "QR/postgres": {
+    "store_exists": 0.632098089484127,
+    "new_store": 21.50209808948413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6648114195244497,
+    "new_store": 14.680811419524447
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.2919280153309012,
+    "new_store": 14.3079280153309
+   },
+   "T/postgres": {
+    "store_exists": 0.2919280153309012,
+    "new_store": 21.1619280153309
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655469114484127,
+    "new_store": 14.671469114484125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.628107914484127,
+    "new_store": 14.644107914484126
+   },
+   "QR/postgres": {
+    "store_exists": 0.628107914484127,
+    "new_store": 21.498107914484127
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6619192863389658,
+    "new_store": 14.677919286338964
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.2902465425486432,
+    "new_store": 14.306246542548642
+   },
+   "T/postgres": {
+    "store_exists": 0.2902465425486432,
+    "new_store": 21.160246542548645
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655469114484127,
+    "new_store": 14.671469114484125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6292479644841271,
+    "new_store": 14.645247964484126
+   },
+   "QR/postgres": {
+    "store_exists": 0.6292479644841271,
+    "new_store": 21.499247964484127
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6633317234760625,
+    "new_store": 14.67933172347606
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.29212979206477213,
+    "new_store": 14.30812979206477
+   },
+   "T/postgres": {
+    "store_exists": 0.29212979206477213,
+    "new_store": 21.162129792064775
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655184101984127,
+    "new_store": 14.671184101984124
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6287729436507937,
+    "new_store": 14.644772943650793
+   },
+   "QR/postgres": {
+    "store_exists": 0.6287729436507937,
+    "new_store": 21.498772943650795
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.5718596041212238,
+    "new_store": 14.587859604121222
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.2913899440405786,
+    "new_store": 14.307389944040576
+   },
+   "T/postgres": {
+    "store_exists": 0.2913899440405786,
+    "new_store": 21.16138994404058
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.5826959228174603,
+    "new_store": 14.598695922817459
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5826959228174603,
+    "new_store": 14.598695922817459
+   },
+   "QR/postgres": {
+    "store_exists": 0.5826959228174603,
+    "new_store": 21.452695922817462
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6520994852905786,
+    "new_store": 14.668099485290577
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.2927351222663851,
+    "new_store": 14.308735122266384
+   },
+   "T/postgres": {
+    "store_exists": 0.2927351222663851,
+    "new_store": 21.162735122266387
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6502438853174604,
+    "new_store": 14.666243885317458
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.576805664484127,
+    "new_store": 14.592805664484125
+   },
+   "QR/postgres": {
+    "store_exists": 0.576805664484127,
+    "new_store": 21.446805664484128
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6498126823067077,
+    "new_store": 14.665812682306706
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.29172623859703023,
+    "new_store": 14.307726238597029
+   },
+   "T/postgres": {
+    "store_exists": 0.29172623859703023,
+    "new_store": 21.16172623859703
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.648913826984127,
+    "new_store": 14.664913826984126
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5740505436507938,
+    "new_store": 14.590050543650792
+   },
+   "QR/postgres": {
+    "store_exists": 0.5740505436507938,
+    "new_store": 21.444050543650796
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6510906016212238,
+    "new_store": 14.667090601621222
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.29172623859703023,
+    "new_store": 14.307726238597029
+   },
+   "T/postgres": {
+    "store_exists": 0.29172623859703023,
+    "new_store": 21.16172623859703
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6513839353174603,
+    "new_store": 14.667383935317458
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5755706103174603,
+    "new_store": 14.591570610317458
+   },
+   "QR/postgres": {
+    "store_exists": 0.5755706103174603,
+    "new_store": 21.44557061031746
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6768507646454173,
+    "new_store": 14.692850764645415
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.32616280117767543,
+    "new_store": 14.342162801177674
+   },
+   "T/postgres": {
+    "store_exists": 0.32616280117767543,
+    "new_store": 21.196162801177678
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6775233537583206,
+    "new_store": 14.69352335375832
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.3263645779115464,
+    "new_store": 14.342364577911544
+   },
+   "T/postgres": {
+    "store_exists": 0.3263645779115464,
+    "new_store": 21.19636457791155
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6774560948470303,
+    "new_store": 14.69345609484703
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.3272389437583205,
+    "new_store": 14.343238943758319
+   },
+   "T/postgres": {
+    "store_exists": 0.3272389437583205,
+    "new_store": 21.19723894375832
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6775233537583206,
+    "new_store": 14.69352335375832
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.3275079794034818,
+    "new_store": 14.34350797940348
+   },
+   "T/postgres": {
+    "store_exists": 0.3275079794034818,
+    "new_store": 21.197507979403483
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.645709888717998,
+    "new_store": 14.661709888717997
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.330870924967998,
+    "new_store": 14.346870924967996
+   },
+   "T/postgres": {
+    "store_exists": 0.330870924967998,
+    "new_store": 21.200870924967997
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6332381394841271,
+    "new_store": 14.649238139484126
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6332381394841271,
+    "new_store": 14.649238139484126
+   },
+   "QR/postgres": {
+    "store_exists": 0.6332381394841271,
+    "new_store": 21.50323813948413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6756401042421917,
+    "new_store": 14.69164010424219
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.3300638180325141,
+    "new_store": 14.346063818032512
+   },
+   "T/postgres": {
+    "store_exists": 0.3300638180325141,
+    "new_store": 21.200063818032515
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6549940936507938,
+    "new_store": 14.670994093650792
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6273478811507938,
+    "new_store": 14.643347881150792
+   },
+   "QR/postgres": {
+    "store_exists": 0.6273478811507938,
+    "new_store": 21.497347881150795
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6759091398873529,
+    "new_store": 14.69190913988735
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.32757523831477214,
+    "new_store": 14.34357523831477
+   },
+   "T/postgres": {
+    "store_exists": 0.32757523831477214,
+    "new_store": 21.197575238314773
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6549940936507938,
+    "new_store": 14.670994093650792
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6278229019841269,
+    "new_store": 14.643822901984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.6278229019841269,
+    "new_store": 21.49782290198413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6747657383954174,
+    "new_store": 14.690765738395415
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.32569198879864314,
+    "new_store": 14.341691988798642
+   },
+   "T/postgres": {
+    "store_exists": 0.32569198879864314,
+    "new_store": 21.195691988798643
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.654899089484127,
+    "new_store": 14.670899089484125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6259228186507938,
+    "new_store": 14.641922818650793
+   },
+   "QR/postgres": {
+    "store_exists": 0.6259228186507938,
+    "new_store": 21.495922818650794
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.574818996217998,
+    "new_store": 14.590818996217996
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.3419013864196109,
+    "new_store": 14.35790138641961
+   },
+   "T/postgres": {
+    "store_exists": 0.3419013864196109,
+    "new_store": 21.211901386419612
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.5826009186507938,
+    "new_store": 14.598600918650792
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5826009186507938,
+    "new_store": 14.598600918650792
+   },
+   "QR/postgres": {
+    "store_exists": 0.5826009186507938,
+    "new_store": 21.452600918650795
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6620538041615465,
+    "new_store": 14.678053804161545
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.3403544314599335,
+    "new_store": 14.356354431459932
+   },
+   "T/postgres": {
+    "store_exists": 0.3403544314599335,
+    "new_store": 21.210354431459933
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.651193926984127,
+    "new_store": 14.667193926984126
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5728154894841271,
+    "new_store": 14.588815489484125
+   },
+   "QR/postgres": {
+    "store_exists": 0.5728154894841271,
+    "new_store": 21.44281548948413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6624573576292883,
+    "new_store": 14.678457357629286
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.33026559476638506,
+    "new_store": 14.346265594766383
+   },
+   "T/postgres": {
+    "store_exists": 0.33026559476638506,
+    "new_store": 21.200265594766385
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6490088311507937,
+    "new_store": 14.665008831150791
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5700603686507937,
+    "new_store": 14.586060368650791
+   },
+   "QR/postgres": {
+    "store_exists": 0.5700603686507937,
+    "new_store": 21.440060368650794
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6633317234760625,
+    "new_store": 14.67933172347606
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.31910061549219154,
+    "new_store": 14.33510061549219
+   },
+   "T/postgres": {
+    "store_exists": 0.31910061549219154,
+    "new_store": 21.189100615492194
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6512889311507937,
+    "new_store": 14.667288931150791
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5720554561507937,
+    "new_store": 14.588055456150792
+   },
+   "QR/postgres": {
+    "store_exists": 0.5720554561507937,
+    "new_store": 21.442055456150793
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6799446745647721,
+    "new_store": 14.695944674564771
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.5023138898470303,
+    "new_store": 14.518313889847029
+   },
+   "T/postgres": {
+    "store_exists": 0.5023138898470303,
+    "new_store": 21.37231388984703
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6806845225889657,
+    "new_store": 14.696684522588964
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.5028519611373529,
+    "new_store": 14.51885196113735
+   },
+   "T/postgres": {
+    "store_exists": 0.5028519611373529,
+    "new_store": 21.372851961137354
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6800119334760626,
+    "new_store": 14.696011933476061
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.5049369873873528,
+    "new_store": 14.520936987387351
+   },
+   "T/postgres": {
+    "store_exists": 0.5049369873873528,
+    "new_store": 21.374936987387354
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6802137102099334,
+    "new_store": 14.696213710209932
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.5061476477905786,
+    "new_store": 14.522147647790577
+   },
+   "T/postgres": {
+    "store_exists": 0.5061476477905786,
+    "new_store": 21.376147647790578
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.655754126984127,
+    "new_store": 14.671754126984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.655754126984127,
+    "new_store": 21.52575412698413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6440956748470302,
+    "new_store": 14.660095674847028
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.49309941900025606,
+    "new_store": 14.509099419000254
+   },
+   "T/postgres": {
+    "store_exists": 0.49309941900025606,
+    "new_store": 21.363099419000257
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6284879311507937,
+    "new_store": 14.644487931150792
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6284879311507937,
+    "new_store": 14.644487931150792
+   },
+   "QR/postgres": {
+    "store_exists": 0.6284879311507937,
+    "new_store": 21.498487931150795
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.679070308717998,
+    "new_store": 14.695070308717996
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.4957225165405787,
+    "new_store": 14.511722516540576
+   },
+   "T/postgres": {
+    "store_exists": 0.4957225165405787,
+    "new_store": 21.36572251654058
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6555641186507937,
+    "new_store": 14.671564118650792
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.629532976984127,
+    "new_store": 14.645532976984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.629532976984127,
+    "new_store": 21.499532976984128
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6782632017825141,
+    "new_store": 14.694263201782512
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.4896692145244496,
+    "new_store": 14.505669214524447
+   },
+   "T/postgres": {
+    "store_exists": 0.4896692145244496,
+    "new_store": 21.35966921452445
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6550890978174605,
+    "new_store": 14.67108909781746
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.6261128269841271,
+    "new_store": 14.642112826984125
+   },
+   "QR/postgres": {
+    "store_exists": 0.6261128269841271,
+    "new_store": 21.496112826984128
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6777923894034819,
+    "new_store": 14.69379238940348
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.48321235904057863,
+    "new_store": 14.499212359040577
+   },
+   "T/postgres": {
+    "store_exists": 0.48321235904057863,
+    "new_store": 21.35321235904058
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.6547090811507937,
+    "new_store": 14.670709081150791
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.626967864484127,
+    "new_store": 14.642967864484126
+   },
+   "QR/postgres": {
+    "store_exists": 0.626967864484127,
+    "new_store": 21.496967864484127
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 0,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.5730030056131593,
+    "new_store": 14.589003005613158
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.4734598169034819,
+    "new_store": 14.48945981690348
+   },
+   "T/postgres": {
+    "store_exists": 0.4734598169034819,
+    "new_store": 21.343459816903483
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.5769006686507937,
+    "new_store": 14.592900668650792
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5769006686507937,
+    "new_store": 14.592900668650792
+   },
+   "QR/postgres": {
+    "store_exists": 0.5769006686507937,
+    "new_store": 21.446900668650795
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 7,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6654840086373528,
+    "new_store": 14.681484008637351
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.46915524658090124,
+    "new_store": 14.485155246580899
+   },
+   "T/postgres": {
+    "store_exists": 0.46915524658090124,
+    "new_store": 21.3391552465809
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.651763951984127,
+    "new_store": 14.667763951984124
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.578515739484127,
+    "new_store": 14.594515739484125
+   },
+   "QR/postgres": {
+    "store_exists": 0.578515739484127,
+    "new_store": 21.44851573948413
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 30,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6652149729921916,
+    "new_store": 14.68121497299219
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.46612859557283676,
+    "new_store": 14.482128595572835
+   },
+   "T/postgres": {
+    "store_exists": 0.46612859557283676,
+    "new_store": 21.336128595572838
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.650908914484127,
+    "new_store": 14.666908914484125
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.5749055811507937,
+    "new_store": 14.590905581150793
+   },
+   "QR/postgres": {
+    "store_exists": 0.5749055811507937,
+    "new_store": 21.444905581150795
+   }
+  },
+  {
+   "per_day": 10,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 90,
+   "none": 0.655754126984127,
+   "T/valkey_daily": {
+    "store_exists": 0.6658875621050948,
+    "new_store": 14.681887562105093
+   },
+   "T/valkey_kept": {
+    "store_exists": 0.44131005730670764,
+    "new_store": 14.457310057306707
+   },
+   "T/postgres": {
+    "store_exists": 0.44131005730670764,
+    "new_store": 21.31131005730671
+   },
+   "QR/valkey_daily": {
+    "store_exists": 0.650623901984127,
+    "new_store": 14.666623901984126
+   },
+   "QR/valkey_kept": {
+    "store_exists": 0.568825314484127,
+    "new_store": 14.584825314484124
+   },
+   "QR/postgres": {
+    "store_exists": 0.568825314484127,
+    "new_store": 21.438825314484127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.4761949249219155,
+    "new_store": 19.492194924921915
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9158499488332055,
+    "new_store": 16.931849948833204
+   },
+   "T/postgres": {
+    "store_exists": 2.9158499488332055,
+    "new_store": 23.785849948833206
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.463415731776754,
+    "new_store": 19.479415731776754
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9186075641961087,
+    "new_store": 16.934607564196106
+   },
+   "T/postgres": {
+    "store_exists": 2.9186075641961087,
+    "new_store": 23.78860756419611
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.463012178309012,
+    "new_store": 19.47901217830901
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.918540305284819,
+    "new_store": 16.934540305284816
+   },
+   "T/postgres": {
+    "store_exists": 2.918540305284819,
+    "new_store": 23.78854030528482
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.4609271520590115,
+    "new_store": 19.47692715205901
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9197509656880443,
+    "new_store": 16.935750965688044
+   },
+   "T/postgres": {
+    "store_exists": 2.9197509656880443,
+    "new_store": 23.789750965688047
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.302734192704174,
+    "new_store": 19.31873419270417
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.913428628026754,
+    "new_store": 16.929428628026752
+   },
+   "T/postgres": {
+    "store_exists": 2.913428628026754,
+    "new_store": 23.783428628026755
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.288014449007937,
+    "new_store": 20.304014449007937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.288014449007937,
+    "new_store": 20.304014449007937
+   },
+   "QR/postgres": {
+    "store_exists": 6.288014449007937,
+    "new_store": 27.158014449007936
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.456488063913851,
+    "new_store": 19.47248806391385
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.91679157359127,
+    "new_store": 16.932791573591267
+   },
+   "T/postgres": {
+    "store_exists": 2.91679157359127,
+    "new_store": 23.78679157359127
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.550510961507937,
+    "new_store": 20.566510961507937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.285544340674605,
+    "new_store": 20.301544340674603
+   },
+   "QR/postgres": {
+    "store_exists": 6.285544340674605,
+    "new_store": 27.155544340674606
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.457833242139658,
+    "new_store": 19.473833242139655
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.922306804317077,
+    "new_store": 16.938306804317076
+   },
+   "T/postgres": {
+    "store_exists": 2.922306804317077,
+    "new_store": 23.79230680431708
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.549845932341271,
+    "new_store": 20.56584593234127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.2783240240079365,
+    "new_store": 20.294324024007935
+   },
+   "QR/postgres": {
+    "store_exists": 6.2783240240079365,
+    "new_store": 27.148324024007938
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.456084510446109,
+    "new_store": 19.47208451044611
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.917396903792883,
+    "new_store": 16.933396903792882
+   },
+   "T/postgres": {
+    "store_exists": 2.917396903792883,
+    "new_store": 23.787396903792885
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55070096984127,
+    "new_store": 20.566700969841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.280129103174604,
+    "new_store": 20.2961291031746
+   },
+   "QR/postgres": {
+    "store_exists": 6.280129103174604,
+    "new_store": 27.150129103174606
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 4.946463739599335,
+    "new_store": 18.962463739599333
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9232484290751413,
+    "new_store": 16.93924842907514
+   },
+   "T/postgres": {
+    "store_exists": 2.9232484290751413,
+    "new_store": 23.793248429075142
+   },
+   "QR/valkey_daily": {
+    "store_exists": 5.736230249007937,
+    "new_store": 19.752230249007937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.736230249007937,
+    "new_store": 19.752230249007937
+   },
+   "QR/postgres": {
+    "store_exists": 5.736230249007937,
+    "new_store": 26.606230249007936
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.395551490284818,
+    "new_store": 19.411551490284815
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.921432438470302,
+    "new_store": 16.9374324384703
+   },
+   "T/postgres": {
+    "store_exists": 2.921432438470302,
+    "new_store": 23.791432438470302
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.50082378234127,
+    "new_store": 20.51682378234127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.732145069841271,
+    "new_store": 19.748145069841268
+   },
+   "QR/postgres": {
+    "store_exists": 5.732145069841271,
+    "new_store": 26.60214506984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.402882711615464,
+    "new_store": 19.418882711615463
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.917934975083206,
+    "new_store": 16.933934975083204
+   },
+   "T/postgres": {
+    "store_exists": 2.917934975083206,
+    "new_store": 23.787934975083207
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.504338936507938,
+    "new_store": 20.520338936507937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.737465303174603,
+    "new_store": 19.7534653031746
+   },
+   "QR/postgres": {
+    "store_exists": 5.737465303174603,
+    "new_store": 26.607465303174603
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.394071794236432,
+    "new_store": 19.41007179423643
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9145047706073997,
+    "new_store": 16.9305047706074
+   },
+   "T/postgres": {
+    "store_exists": 2.9145047706073997,
+    "new_store": 23.784504770607402
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.505573990674604,
+    "new_store": 20.521573990674604
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.73072000734127,
+    "new_store": 19.746720007341267
+   },
+   "QR/postgres": {
+    "store_exists": 5.73072000734127,
+    "new_store": 26.60072000734127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.3956242422606255,
+    "new_store": 20.411624242260622
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9186748231073993,
+    "new_store": 16.934674823107397
+   },
+   "T/postgres": {
+    "store_exists": 2.9186748231073993,
+    "new_store": 23.7886748231074
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.401610285365464,
+    "new_store": 20.417610285365463
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9189438587525602,
+    "new_store": 16.934943858752558
+   },
+   "T/postgres": {
+    "store_exists": 2.9189438587525602,
+    "new_store": 23.78894385875256
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.397978304155787,
+    "new_store": 20.413978304155783
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9220377686719154,
+    "new_store": 16.938037768671915
+   },
+   "T/postgres": {
+    "store_exists": 2.9220377686719154,
+    "new_store": 23.792037768671918
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.406452926978367,
+    "new_store": 20.422452926978366
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9200200013332056,
+    "new_store": 16.936020001333205
+   },
+   "T/postgres": {
+    "store_exists": 2.9200200013332056,
+    "new_store": 23.790020001333207
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.097061935042882,
+    "new_store": 20.11306193504288
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9171951270590117,
+    "new_store": 16.933195127059008
+   },
+   "T/postgres": {
+    "store_exists": 2.9171951270590117,
+    "new_store": 23.787195127059015
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.2939997115079365,
+    "new_store": 20.309999711507935
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.2939997115079365,
+    "new_store": 20.309999711507935
+   },
+   "QR/postgres": {
+    "store_exists": 6.2939997115079365,
+    "new_store": 27.163999711507937
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.378742255526754,
+    "new_store": 20.39474225552675
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9173296448815926,
+    "new_store": 16.933329644881592
+   },
+   "T/postgres": {
+    "store_exists": 2.9173296448815926,
+    "new_store": 23.787329644881595
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.5514610031746034,
+    "new_store": 20.5674610031746
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.283834265674603,
+    "new_store": 20.2998342656746
+   },
+   "QR/postgres": {
+    "store_exists": 6.283834265674603,
+    "new_store": 27.153834265674604
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.378944032260625,
+    "new_store": 20.394944032260625
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9169260914138504,
+    "new_store": 16.932926091413847
+   },
+   "T/postgres": {
+    "store_exists": 2.9169260914138504,
+    "new_store": 23.78692609141385
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.5517460156746035,
+    "new_store": 20.5677460156746
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.284119278174604,
+    "new_store": 20.300119278174602
+   },
+   "QR/postgres": {
+    "store_exists": 6.284119278174604,
+    "new_store": 27.154119278174605
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.377935148591271,
+    "new_store": 20.393935148591268
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.914101217139657,
+    "new_store": 16.930101217139654
+   },
+   "T/postgres": {
+    "store_exists": 2.914101217139657,
+    "new_store": 23.784101217139657
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.550510961507937,
+    "new_store": 20.566510961507937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.2796540823412705,
+    "new_store": 20.29565408234127
+   },
+   "QR/postgres": {
+    "store_exists": 6.2796540823412705,
+    "new_store": 27.14965408234127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.432342114760624,
+    "new_store": 19.44834211476062
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9148410651638508,
+    "new_store": 16.93084106516385
+   },
+   "T/postgres": {
+    "store_exists": 2.9148410651638508,
+    "new_store": 23.784841065163853
+   },
+   "QR/valkey_daily": {
+    "store_exists": 5.737750315674604,
+    "new_store": 19.7537503156746
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.737750315674604,
+    "new_store": 19.7537503156746
+   },
+   "QR/postgres": {
+    "store_exists": 5.737750315674604,
+    "new_store": 26.607750315674604
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.261644490970302,
+    "new_store": 20.2776444909703
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9173296448815926,
+    "new_store": 16.933329644881592
+   },
+   "T/postgres": {
+    "store_exists": 2.9173296448815926,
+    "new_store": 23.787329644881595
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.5012037990079365,
+    "new_store": 20.517203799007934
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.729769965674604,
+    "new_store": 19.745769965674604
+   },
+   "QR/postgres": {
+    "store_exists": 5.729769965674604,
+    "new_store": 26.599769965674604
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.2691102301235295,
+    "new_store": 20.28511023012353
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.920490813712238,
+    "new_store": 16.936490813712236
+   },
+   "T/postgres": {
+    "store_exists": 2.920490813712238,
+    "new_store": 23.79049081371224
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.503768911507938,
+    "new_store": 20.519768911507935
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.7298649698412705,
+    "new_store": 19.745864969841268
+   },
+   "QR/postgres": {
+    "store_exists": 5.7298649698412705,
+    "new_store": 26.59986496984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.278526477704173,
+    "new_store": 20.29452647770417
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.916388020123528,
+    "new_store": 16.932388020123526
+   },
+   "T/postgres": {
+    "store_exists": 2.916388020123528,
+    "new_store": 23.78638802012353
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.5001587531746035,
+    "new_store": 20.5161587531746
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.723689699007937,
+    "new_store": 19.739689699007936
+   },
+   "QR/postgres": {
+    "store_exists": 5.723689699007937,
+    "new_store": 26.59368969900794
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.704544421817077,
+    "new_store": 20.720544421817074
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.928898177623528,
+    "new_store": 16.944898177623525
+   },
+   "T/postgres": {
+    "store_exists": 2.928898177623528,
+    "new_store": 23.798898177623528
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.70111421734127,
+    "new_store": 20.71711421734127
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9291672132686895,
+    "new_store": 16.94516721326869
+   },
+   "T/postgres": {
+    "store_exists": 2.9291672132686895,
+    "new_store": 23.79916721326869
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.703602797059012,
+    "new_store": 20.71960279705901
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9290999543573992,
+    "new_store": 16.945099954357396
+   },
+   "T/postgres": {
+    "store_exists": 2.9290999543573992,
+    "new_store": 23.799099954357402
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.704947975284818,
+    "new_store": 20.720947975284815
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.927552999397722,
+    "new_store": 16.94355299939772
+   },
+   "T/postgres": {
+    "store_exists": 2.927552999397722,
+    "new_store": 23.797552999397723
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.55754126984127,
+    "new_store": 20.573541269841268
+   },
+   "QR/postgres": {
+    "store_exists": 6.55754126984127,
+    "new_store": 27.42754126984127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.3293069557283665,
+    "new_store": 20.345306955728365
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.931521275163851,
+    "new_store": 16.94752127516385
+   },
+   "T/postgres": {
+    "store_exists": 2.931521275163851,
+    "new_store": 23.80152127516385
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.2795590781746045,
+    "new_store": 20.295559078174602
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.2795590781746045,
+    "new_store": 20.295559078174602
+   },
+   "QR/postgres": {
+    "store_exists": 6.2795590781746045,
+    "new_store": 27.149559078174605
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.692034264317077,
+    "new_store": 20.708034264317075
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9388524964944964,
+    "new_store": 16.954852496494496
+   },
+   "T/postgres": {
+    "store_exists": 2.9388524964944964,
+    "new_store": 23.8088524964945
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.550605965674603,
+    "new_store": 20.5666059656746
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.284689303174604,
+    "new_store": 20.3006893031746
+   },
+   "QR/postgres": {
+    "store_exists": 6.284689303174604,
+    "new_store": 27.154689303174607
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.6892766489541735,
+    "new_store": 20.70527664895417
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.925938785526754,
+    "new_store": 16.94193878552675
+   },
+   "T/postgres": {
+    "store_exists": 2.925938785526754,
+    "new_store": 23.795938785526754
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.5513659990079365,
+    "new_store": 20.567365999007933
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.282409203174604,
+    "new_store": 20.2984092031746
+   },
+   "QR/postgres": {
+    "store_exists": 6.282409203174604,
+    "new_store": 27.152409203174606
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.684635784075142,
+    "new_store": 20.70063578407514
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9286964008896574,
+    "new_store": 16.944696400889654
+   },
+   "T/postgres": {
+    "store_exists": 2.9286964008896574,
+    "new_store": 23.798696400889657
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.549655924007936,
+    "new_store": 20.565655924007935
+   },
+   "QR/valkey_kept": {
+    "store_exists": 6.276708953174604,
+    "new_store": 20.292708953174603
+   },
+   "QR/postgres": {
+    "store_exists": 6.276708953174604,
+    "new_store": 27.146708953174606
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 0,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 5.598875179115464,
+    "new_store": 19.61487517911546
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.952775091131593,
+    "new_store": 16.96877509113159
+   },
+   "T/postgres": {
+    "store_exists": 2.952775091131593,
+    "new_store": 23.822775091131593
+   },
+   "QR/valkey_daily": {
+    "store_exists": 5.72786988234127,
+    "new_store": 19.74386988234127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.72786988234127,
+    "new_store": 19.74386988234127
+   },
+   "QR/postgres": {
+    "store_exists": 5.72786988234127,
+    "new_store": 26.59786988234127
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 7,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.551328621897722,
+    "new_store": 20.56732862189772
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.952371537663851,
+    "new_store": 16.96837153766385
+   },
+   "T/postgres": {
+    "store_exists": 2.952371537663851,
+    "new_store": 23.82237153766385
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.5030088781746045,
+    "new_store": 20.519008878174603
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.742120507341271,
+    "new_store": 19.758120507341268
+   },
+   "QR/postgres": {
+    "store_exists": 5.742120507341271,
+    "new_store": 26.612120507341274
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 30,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.538549428752561,
+    "new_store": 20.55454942875256
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.941004781655786,
+    "new_store": 16.957004781655783
+   },
+   "T/postgres": {
+    "store_exists": 2.941004781655786,
+    "new_store": 23.811004781655786
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.494648511507938,
+    "new_store": 20.510648511507938
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.721409599007937,
+    "new_store": 19.737409599007936
+   },
+   "QR/postgres": {
+    "store_exists": 5.721409599007937,
+    "new_store": 26.59140959900794
+   }
+  },
+  {
+   "per_day": 100,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 90,
+   "none": 6.55754126984127,
+   "T/valkey_daily": {
+    "store_exists": 6.554288013994497,
+    "new_store": 20.570288013994496
+   },
+   "T/valkey_kept": {
+    "store_exists": 2.9225085810509475,
+    "new_store": 16.938508581050947
+   },
+   "T/postgres": {
+    "store_exists": 2.9225085810509475,
+    "new_store": 23.79250858105095
+   },
+   "QR/valkey_daily": {
+    "store_exists": 6.503103882341271,
+    "new_store": 20.51910388234127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 5.739175378174605,
+    "new_store": 19.755175378174602
+   },
+   "QR/postgres": {
+    "store_exists": 5.739175378174605,
+    "new_store": 26.609175378174605
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.37879439506593,
+    "new_store": 47.39479439506593
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.174507109219157,
+    "new_store": 43.190507109219155
+   },
+   "T/postgres": {
+    "store_exists": 29.174507109219157,
+    "new_store": 50.044507109219154
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.36083626575141,
+    "new_store": 47.37683626575141
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.150159383332053,
+    "new_store": 43.16615938333205
+   },
+   "T/postgres": {
+    "store_exists": 29.150159383332053,
+    "new_store": 50.02015938333206
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.40105709470302,
+    "new_store": 47.41705709470302
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.191994426154636,
+    "new_store": 43.207994426154634
+   },
+   "T/postgres": {
+    "store_exists": 29.191994426154636,
+    "new_store": 50.06199442615464
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.35982738208206,
+    "new_store": 47.37582738208206
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.153656846719155,
+    "new_store": 43.16965684671915
+   },
+   "T/postgres": {
+    "store_exists": 29.153656846719155,
+    "new_store": 50.023656846719156
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.37186672720302,
+    "new_store": 47.38786672720302
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.162198728453028,
+    "new_store": 43.178198728453026
+   },
+   "T/postgres": {
+    "store_exists": 29.162198728453028,
+    "new_store": 50.032198728453025
+   },
+   "QR/valkey_daily": {
+    "store_exists": 62.83976771924604,
+    "new_store": 76.85576771924605
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.83976771924604,
+    "new_store": 76.85576771924605
+   },
+   "QR/postgres": {
+    "store_exists": 62.83976771924604,
+    "new_store": 83.70976771924605
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.37213576284819,
+    "new_store": 47.38813576284819
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.165628932928833,
+    "new_store": 43.18162893292883
+   },
+   "T/postgres": {
+    "store_exists": 29.165628932928833,
+    "new_store": 50.03562893292883
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5092897984127,
+    "new_store": 79.5252897984127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.824947069246036,
+    "new_store": 76.84094706924603
+   },
+   "QR/postgres": {
+    "store_exists": 62.824947069246036,
+    "new_store": 83.69494706924604
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.38605835748528,
+    "new_store": 47.40205835748528
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.18022411667883,
+    "new_store": 43.19622411667883
+   },
+   "T/postgres": {
+    "store_exists": 29.18022411667883,
+    "new_store": 50.050224116678834
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.50947980674603,
+    "new_store": 79.52547980674603
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.8042361609127,
+    "new_store": 76.8202361609127
+   },
+   "QR/postgres": {
+    "store_exists": 62.8042361609127,
+    "new_store": 83.6742361609127
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.1,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.366889567767544,
+    "new_store": 47.38288956776754
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.15533831950141,
+    "new_store": 43.17133831950141
+   },
+   "T/postgres": {
+    "store_exists": 29.15533831950141,
+    "new_store": 50.025338319501415
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.50653467757937,
+    "new_store": 79.52253467757936
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.84233283174604,
+    "new_store": 76.85833283174604
+   },
+   "QR/postgres": {
+    "store_exists": 62.84233283174604,
+    "new_store": 83.71233283174604
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.35384133897722,
+    "new_store": 47.36984133897722
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.151101008090123,
+    "new_store": 43.16710100809012
+   },
+   "T/postgres": {
+    "store_exists": 29.151101008090123,
+    "new_store": 50.02110100809013
+   },
+   "QR/valkey_daily": {
+    "store_exists": 57.28544411924603,
+    "new_store": 71.30144411924603
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.28544411924603,
+    "new_store": 71.30144411924603
+   },
+   "QR/postgres": {
+    "store_exists": 57.28544411924603,
+    "new_store": 78.15544411924603
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.373480941073986,
+    "new_store": 47.389480941073984
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16118984478367,
+    "new_store": 43.17718984478367
+   },
+   "T/postgres": {
+    "store_exists": 29.16118984478367,
+    "new_store": 50.03118984478367
+   },
+   "QR/valkey_daily": {
+    "store_exists": 64.9937021859127,
+    "new_store": 79.00970218591269
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.315560440079366,
+    "new_store": 71.33156044007936
+   },
+   "QR/postgres": {
+    "store_exists": 57.315560440079366,
+    "new_store": 78.18556044007937
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.375229672767546,
+    "new_store": 47.391229672767544
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.17174949385625,
+    "new_store": 43.187749493856245
+   },
+   "T/postgres": {
+    "store_exists": 29.17174949385625,
+    "new_store": 50.04174949385625
+   },
+   "QR/valkey_daily": {
+    "store_exists": 64.9897120109127,
+    "new_store": 79.0057120109127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.2635931609127,
+    "new_store": 71.2795931609127
+   },
+   "QR/postgres": {
+    "store_exists": 57.2635931609127,
+    "new_store": 78.1335931609127
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 1,
+   "share": 0.3,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 33.37670936881593,
+    "new_store": 47.39270936881593
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.176457617646573,
+    "new_store": 43.19245761764657
+   },
+   "T/postgres": {
+    "store_exists": 29.176457617646573,
+    "new_store": 50.046457617646574
+   },
+   "QR/valkey_daily": {
+    "store_exists": 64.99921242757937,
+    "new_store": 79.01521242757937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.28952929841271,
+    "new_store": 71.30552929841271
+   },
+   "QR/postgres": {
+    "store_exists": 57.28952929841271,
+    "new_store": 78.1595292984127
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.36109846619496,
+    "new_store": 58.37709846619496
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.1964335142998,
+    "new_store": 43.2124335142998
+   },
+   "T/postgres": {
+    "store_exists": 29.1964335142998,
+    "new_store": 50.0664335142998
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.33567459772722,
+    "new_store": 58.35167459772722
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.176323099823993,
+    "new_store": 43.192323099823994
+   },
+   "T/postgres": {
+    "store_exists": 29.176323099823993,
+    "new_store": 50.046323099823994
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.33735607050948,
+    "new_store": 58.35335607050948
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.173565484461086,
+    "new_store": 43.189565484461085
+   },
+   "T/postgres": {
+    "store_exists": 29.173565484461086,
+    "new_store": 50.043565484461084
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.32376977042883,
+    "new_store": 58.33976977042883
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.145720295186894,
+    "new_store": 43.161720295186896
+   },
+   "T/postgres": {
+    "store_exists": 29.145720295186894,
+    "new_store": 50.015720295186895
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 43.923982801719156,
+    "new_store": 57.939982801719154
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.175515992888506,
+    "new_store": 43.191515992888505
+   },
+   "T/postgres": {
+    "store_exists": 29.175515992888506,
+    "new_store": 50.04551599288851
+   },
+   "QR/valkey_daily": {
+    "store_exists": 62.83891268174603,
+    "new_store": 76.85491268174603
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.83891268174603,
+    "new_store": 76.85491268174603
+   },
+   "QR/postgres": {
+    "store_exists": 62.83891268174603,
+    "new_store": 83.70891268174603
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.30984717579174,
+    "new_store": 58.325847175791736
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.169126396315928,
+    "new_store": 43.18512639631592
+   },
+   "T/postgres": {
+    "store_exists": 29.169126396315928,
+    "new_store": 50.03912639631593
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.50966981507938,
+    "new_store": 79.52566981507937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.8253270859127,
+    "new_store": 76.8413270859127
+   },
+   "QR/postgres": {
+    "store_exists": 62.8253270859127,
+    "new_store": 83.6953270859127
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.35423805724334,
+    "new_store": 58.37023805724334
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.18244366075141,
+    "new_store": 43.19844366075141
+   },
+   "T/postgres": {
+    "store_exists": 29.18244366075141,
+    "new_store": 50.05244366075141
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.51052485257937,
+    "new_store": 79.52652485257937
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.82048187341271,
+    "new_store": 76.83648187341271
+   },
+   "QR/postgres": {
+    "store_exists": 62.82048187341271,
+    "new_store": 83.69048187341271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.1,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.33190809869496,
+    "new_store": 58.34790809869496
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16751218244496,
+    "new_store": 43.18351218244496
+   },
+   "T/postgres": {
+    "store_exists": 29.16751218244496,
+    "new_store": 50.03751218244496
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.51442002341271,
+    "new_store": 79.53042002341272
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.825992115079366,
+    "new_store": 76.84199211507936
+   },
+   "QR/postgres": {
+    "store_exists": 62.825992115079366,
+    "new_store": 83.69599211507936
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 42.6754556314369,
+    "new_store": 56.691455631436895
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.170538833453026,
+    "new_store": 43.18653883345303
+   },
+   "T/postgres": {
+    "store_exists": 29.170538833453026,
+    "new_store": 50.04053883345303
+   },
+   "QR/valkey_daily": {
+    "store_exists": 57.32525086507936,
+    "new_store": 71.34125086507936
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.32525086507936,
+    "new_store": 71.34125086507936
+   },
+   "QR/postgres": {
+    "store_exists": 57.32525086507936,
+    "new_store": 78.19525086507936
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.18676336813045,
+    "new_store": 58.20276336813045
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.17316193099335,
+    "new_store": 43.18916193099335
+   },
+   "T/postgres": {
+    "store_exists": 29.17316193099335,
+    "new_store": 50.04316193099335
+   },
+   "QR/valkey_daily": {
+    "store_exists": 64.99351217757938,
+    "new_store": 79.00951217757938
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.34976194007937,
+    "new_store": 71.36576194007937
+   },
+   "QR/postgres": {
+    "store_exists": 57.34976194007937,
+    "new_store": 78.21976194007937
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.17936488788851,
+    "new_store": 58.19536488788851
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.170269797807862,
+    "new_store": 43.18626979780786
+   },
+   "T/postgres": {
+    "store_exists": 29.170269797807862,
+    "new_store": 50.040269797807866
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.00614773174603,
+    "new_store": 79.02214773174603
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.330286085912704,
+    "new_store": 71.34628608591271
+   },
+   "QR/postgres": {
+    "store_exists": 57.330286085912704,
+    "new_store": 78.20028608591271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 4,
+   "share": 0.3,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 44.16893975663851,
+    "new_store": 58.18493975663851
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.164485531436895,
+    "new_store": 43.180485531436894
+   },
+   "T/postgres": {
+    "store_exists": 29.164485531436895,
+    "new_store": 50.0344855314369
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.00263257757936,
+    "new_store": 79.01863257757935
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.33788641924603,
+    "new_store": 71.35388641924604
+   },
+   "QR/postgres": {
+    "store_exists": 57.33788641924603,
+    "new_store": 78.20788641924604
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.79512986474335,
+    "new_store": 72.81112986474335
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.1602482200256,
+    "new_store": 43.1762482200256
+   },
+   "T/postgres": {
+    "store_exists": 29.1602482200256,
+    "new_store": 50.0302482200256
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.764392542283666,
+    "new_store": 72.78039254228366
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.1860083830498,
+    "new_store": 43.2020083830498
+   },
+   "T/postgres": {
+    "store_exists": 29.1860083830498,
+    "new_store": 50.0560083830498
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.75773391006593,
+    "new_store": 72.77373391006593
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.18896777514657,
+    "new_store": 43.20496777514657
+   },
+   "T/postgres": {
+    "store_exists": 29.18896777514657,
+    "new_store": 50.05896777514657
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.74374405651754,
+    "new_store": 72.75974405651755
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.154127659098183,
+    "new_store": 43.170127659098185
+   },
+   "T/postgres": {
+    "store_exists": 29.154127659098183,
+    "new_store": 50.024127659098184
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 65.5754126984127,
+    "new_store": 79.59141269841271
+   },
+   "QR/postgres": {
+    "store_exists": 65.5754126984127,
+    "new_store": 86.44541269841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 56.509672059098186,
+    "new_store": 70.52567205909818
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.181165741436896,
+    "new_store": 43.19716574143689
+   },
+   "T/postgres": {
+    "store_exists": 29.181165741436896,
+    "new_store": 50.0511657414369
+   },
+   "QR/valkey_daily": {
+    "store_exists": 62.8119314984127,
+    "new_store": 76.8279314984127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.8119314984127,
+    "new_store": 76.8279314984127
+   },
+   "QR/postgres": {
+    "store_exists": 62.8119314984127,
+    "new_store": 83.6819314984127
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.65059046438044,
+    "new_store": 72.66659046438045
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16811751264657,
+    "new_store": 43.184117512646566
+   },
+   "T/postgres": {
+    "store_exists": 29.16811751264657,
+    "new_store": 50.03811751264657
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.50710470257937,
+    "new_store": 79.52310470257936
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.8119314984127,
+    "new_store": 76.8279314984127
+   },
+   "QR/postgres": {
+    "store_exists": 62.8119314984127,
+    "new_store": 83.6819314984127
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.66437854119495,
+    "new_store": 72.68037854119495
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16966446760625,
+    "new_store": 43.185664467606244
+   },
+   "T/postgres": {
+    "store_exists": 29.16966446760625,
+    "new_store": 50.03966446760625
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.50681969007937,
+    "new_store": 79.52281969007936
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.817156727579366,
+    "new_store": 76.83315672757936
+   },
+   "QR/postgres": {
+    "store_exists": 62.817156727579366,
+    "new_store": 83.68715672757936
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.1,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 58.615750348332064,
+    "new_store": 72.63175034833206
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16784847700141,
+    "new_store": 43.183848477001405
+   },
+   "T/postgres": {
+    "store_exists": 29.16784847700141,
+    "new_store": 50.03784847700141
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.5107148609127,
+    "new_store": 79.5267148609127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 62.85515839424604,
+    "new_store": 76.87115839424604
+   },
+   "QR/postgres": {
+    "store_exists": 62.85515839424604,
+    "new_store": 83.72515839424604
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 0,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 51.576096398130446,
+    "new_store": 65.59209639813045
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16798299482399,
+    "new_store": 43.18398299482399
+   },
+   "T/postgres": {
+    "store_exists": 29.16798299482399,
+    "new_store": 50.03798299482399
+   },
+   "QR/valkey_daily": {
+    "store_exists": 57.31689049841271,
+    "new_store": 71.33289049841271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.31689049841271,
+    "new_store": 71.33289049841271
+   },
+   "QR/postgres": {
+    "store_exists": 57.31689049841271,
+    "new_store": 78.18689049841271
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 7,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 57.77972208099335,
+    "new_store": 71.79572208099336
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.156347203170764,
+    "new_store": 43.17234720317076
+   },
+   "T/postgres": {
+    "store_exists": 29.156347203170764,
+    "new_store": 50.026347203170765
+   },
+   "QR/valkey_daily": {
+    "store_exists": 64.99503224424603,
+    "new_store": 79.01103224424602
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.33551131507937,
+    "new_store": 71.35151131507936
+   },
+   "QR/postgres": {
+    "store_exists": 57.33551131507937,
+    "new_store": 78.20551131507938
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 30,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 57.7627055764369,
+    "new_store": 71.77870557643689
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.18405787462238,
+    "new_store": 43.200057874622374
+   },
+   "T/postgres": {
+    "store_exists": 29.18405787462238,
+    "new_store": 50.05405787462238
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.01593316091271,
+    "new_store": 79.0319331609127
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.346626802579365,
+    "new_store": 71.36262680257937
+   },
+   "QR/postgres": {
+    "store_exists": 57.346626802579365,
+    "new_store": 78.21662680257937
+   }
+  },
+  {
+   "per_day": 1000,
+   "keys": 16,
+   "share": 0.3,
+   "gap": 90,
+   "none": 65.5754126984127,
+   "T/valkey_daily": {
+    "store_exists": 57.84341626998529,
+    "new_store": 71.85941626998529
+   },
+   "T/valkey_kept": {
+    "store_exists": 29.16710862897722,
+    "new_store": 43.18310862897722
+   },
+   "T/postgres": {
+    "store_exists": 29.16710862897722,
+    "new_store": 50.03710862897722
+   },
+   "QR/valkey_daily": {
+    "store_exists": 65.0011125109127,
+    "new_store": 79.01711251091271
+   },
+   "QR/valkey_kept": {
+    "store_exists": 57.34026152341271,
+    "new_store": 71.35626152341271
+   },
+   "QR/postgres": {
+    "store_exists": 57.34026152341271,
+    "new_store": 78.21026152341271
+   }
+  }
+ ]
+}
