@@ -52,6 +52,15 @@ class Reading(unittest.TestCase):
         self.assertEqual(s.answer("eq", "주소 수", ["2K"]), ["i0", "i2"])
         self.assertEqual(s.answer("ge", "비트 폭", ["14"]), ["i0", "i2"])
 
+    def test_psrr_span_follows_the_reviewer(self):
+        s = spec(["80dB ~ 65dB(120Hz)", "65dB ~ 40dB(100Hz ~ 1MHz)", "65dB(1kHz)", "70dB(1kHz)", "68dB ~ 45db(1kHz)"], "DigiKey_2064", "mixed")
+        self.assertEqual(s.answer("eq", "값", ["65dB"]), ["i0", "i1", "i2", "i4"])
+        self.assertEqual(s.answer("in", "값", ["40dB", "70dB"]), ["i0", "i1", "i3"])
+        self.assertEqual(s.answer("between", "값", ["65dB", "80dB"]), ["i0", "i2", "i3"])
+
+    def test_descending_range_is_unclear_elsewhere(self):
+        self.assertIsNone(spec(["80dB ~ 65dB", "70dB"]).answer("eq", "값", ["70dB"]))
+
     def test_unknown_unit_is_an_error_not_a_guess(self):
         with self.assertRaises(ValueError):
             S.factor("furlong", 1000)

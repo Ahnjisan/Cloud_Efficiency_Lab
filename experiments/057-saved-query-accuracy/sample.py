@@ -21,6 +21,7 @@ PILOT = 3
 KINDS_PER_SPEC, VALUES_PER_KIND, TRIES = 3, 4, 400
 NUM = r"[-+]?\d+(?:\.\d+)?"
 RANGE_LIKE_MIXED = {"DigiKey_276", "TME_98", "TME_364"}      # supply/output voltages written as ranges, some as one number
+SPAN = {"DigiKey_2064"}      # PSRR: "80dB ~ 65dB" meets "70dB" because 70 lies inside it (decided by the reviewer, see README design log)
 PREFIX = {"p": 1e-12, "n": 1e-9, "µ": 1e-6, "μ": 1e-6, "m": 1e-3, "k": 1e3, "K": 1e3, "M": 1e6, "G": 1e9}
 BASES = ("V/µs", "V/μs", "bit", "B", "Hz", "V", "A", "s", "dB", "Ω", "%", "°C", "pcs.", "mm")
 SCALAR_KINDS = ("eq", "ge", "le", "gt", "lt", "between", "in")
@@ -128,9 +129,20 @@ def close(a, b):
     return abs(a - b) <= 1e-9 * max(1e-15, abs(a), abs(b))
 
 
+def satisfied_span(kind, reading, values):
+    """The stored value is a span. A single wanted number must lie inside it; a wanted interval or bound must cover all of it."""
+    low, high = sorted(n.value for n in reading)
+    ge = lambda x, v: x > v or close(x, v)
+    return {"eq": lambda: ge(values[0], low) and ge(high, values[0]), "in": lambda: any(ge(v, low) and ge(high, v) for v in values),
+            "between": lambda: ge(low, values[0]) and ge(values[-1], high), "ge": lambda: ge(low, values[0]), "le": lambda: ge(values[0], high),
+            "gt": lambda: not ge(values[0], low), "lt": lambda: not ge(high, values[0])}[kind]()
+
+
 def satisfied(kind, target, reading, values):
     """True / False, or None when only a part of an interval satisfies the condition."""
     low, high = reading[0].value, reading[1].value
+    if low > high and target not in ("구간", "하한", "상한"):
+        reading, low, high = reading[::-1], high, low               # "80dB ~ 65dB"
     ge = lambda x, v: x > v or close(x, v)
     if target == "구간":
         if kind == "eq":
@@ -163,7 +175,7 @@ class Spec:
             lookup = {n.text: n.value for _, r in parsed for alt in r.values() for pair in alt for n in pair}
             values, found = [lookup[t] for t in texts], []
             for item, r in parsed:
-                verdicts = {satisfied(kind, target, reading, values) for reading in r.get(target, [])}
+                verdicts = {satisfied_span(kind, reading, values) if self.id in SPAN else satisfied(kind, target, reading, values) for reading in r.get(target, [])}
                 if kind == "contains" and True in verdicts:
                     verdicts = {True}                                # one of several listed ranges is enough
                 if None in verdicts or len(verdicts) > 1:
@@ -172,6 +184,10 @@ class Spec:
                     found.append(item)
             results.append(sorted(found))
         return results[0] if results[0] == results[1] else None
+
+    def alone(self, text):
+        """The value is written as a single number for some item."""
+        return any(a.text == b.text == text for _, r in self.parsed[1000] for a, b in r.get("값", []))
 
     def targets(self, kind):
         names = {t for _, r in self.parsed[1000] for t in r}
@@ -213,6 +229,8 @@ def four_conditions(spec, kind, rng):
             rng.shuffle(pool)
             good = []
             for texts in pool[:TRIES]:
+                if spec.id in SPAN and kind == "eq" and not spec.alone(texts[0]):
+                    continue                                         # keeps the conditions that were already reviewed
                 a = spec.answer(kind, target, texts)
                 if a and len(a) < len(spec.items):
                     good.append((target, texts, a))

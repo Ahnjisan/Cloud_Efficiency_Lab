@@ -9594,11 +9594,19 @@
      ],
      "context": "",
      "request_value": "70dB",
-     "answer_items": 3,
+     "answer_items": 11,
      "answer": [
+      "DigiKey_48",
       "DigiKey_49",
+      "DigiKey_53",
       "DigiKey_57",
-      "DigiKey_66"
+      "DigiKey_62",
+      "DigiKey_66",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
+      "DigiKey_77",
+      "DigiKey_78"
      ]
     },
     {
@@ -9610,11 +9618,22 @@
      ],
      "context": "",
      "request_value": "65dB",
-     "answer_items": 3,
+     "answer_items": 14,
      "answer": [
+      "DigiKey_48",
+      "DigiKey_51",
+      "DigiKey_52",
+      "DigiKey_53",
       "DigiKey_56",
       "DigiKey_61",
-      "DigiKey_74"
+      "DigiKey_62",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
+      "DigiKey_74",
+      "DigiKey_75",
+      "DigiKey_77",
+      "DigiKey_78"
      ]
     },
     {
@@ -9626,12 +9645,17 @@
      ],
      "context": "",
      "request_value": "75dB",
-     "answer_items": 5,
+     "answer_items": 10,
      "answer": [
       "DigiKey_45",
+      "DigiKey_48",
       "DigiKey_54",
       "DigiKey_55",
       "DigiKey_60",
+      "DigiKey_62",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
       "DigiKey_72"
      ]
     },
@@ -9644,10 +9668,20 @@
      ],
      "context": "",
      "request_value": "68dB",
-     "answer_items": 2,
+     "answer_items": 12,
      "answer": [
+      "DigiKey_48",
+      "DigiKey_51",
+      "DigiKey_52",
+      "DigiKey_53",
+      "DigiKey_62",
       "DigiKey_64",
-      "DigiKey_65"
+      "DigiKey_65",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
+      "DigiKey_77",
+      "DigiKey_78"
      ]
     },
     {
@@ -9767,11 +9801,22 @@
      ],
      "context": "",
      "request_value": "54dB 또는 65dB",
-     "answer_items": 3,
+     "answer_items": 14,
      "answer": [
+      "DigiKey_48",
+      "DigiKey_51",
+      "DigiKey_52",
+      "DigiKey_53",
       "DigiKey_56",
       "DigiKey_61",
-      "DigiKey_74"
+      "DigiKey_62",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
+      "DigiKey_74",
+      "DigiKey_75",
+      "DigiKey_77",
+      "DigiKey_78"
      ]
     },
     {
@@ -9784,10 +9829,15 @@
      ],
      "context": "",
      "request_value": "73dB 또는 80dB",
-     "answer_items": 2,
+     "answer_items": 7,
      "answer": [
       "DigiKey_43",
-      "DigiKey_63"
+      "DigiKey_48",
+      "DigiKey_62",
+      "DigiKey_63",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71"
      ]
     },
     {
@@ -9801,13 +9851,24 @@
      ],
      "context": "",
      "request_value": "52dB 또는 62dB 또는 68dB",
-     "answer_items": 5,
+     "answer_items": 16,
      "answer": [
       "DigiKey_44",
+      "DigiKey_48",
       "DigiKey_50",
+      "DigiKey_51",
+      "DigiKey_52",
+      "DigiKey_53",
+      "DigiKey_62",
       "DigiKey_64",
       "DigiKey_65",
-      "DigiKey_76"
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
+      "DigiKey_75",
+      "DigiKey_76",
+      "DigiKey_77",
+      "DigiKey_78"
      ]
     },
     {
@@ -9821,13 +9882,24 @@
      ],
      "context": "",
      "request_value": "60dB 또는 62dB 또는 73dB",
-     "answer_items": 5,
+     "answer_items": 16,
      "answer": [
       "DigiKey_43",
       "DigiKey_44",
       "DigiKey_46",
       "DigiKey_47",
-      "DigiKey_50"
+      "DigiKey_48",
+      "DigiKey_50",
+      "DigiKey_51",
+      "DigiKey_52",
+      "DigiKey_53",
+      "DigiKey_62",
+      "DigiKey_67",
+      "DigiKey_68",
+      "DigiKey_71",
+      "DigiKey_75",
+      "DigiKey_77",
+      "DigiKey_78"
      ]
     }
    ]
