@@ -4,8 +4,8 @@
 
 - [x] 규칙 파일 해시 확인, worktree 생성(`exp/058-rules-before-llm`)
 - [x] 실행 전 결정과 수집 규칙
-- [ ] 자료 수집 → `candidates.csv`, `values.csv`
-- [ ] 정답 → `gold.csv`, human-review 120개
+- [x] 자료 수집 → `candidates.csv`, `values.csv`
+- [x] 정답 → `gold.csv`, human-review 120개
 - [ ] 프롬프트(기존 1,029개로만 다듬기), 채점·분석 코드 고정
 - [ ] 본 실행 A·B·D 각 3번
 - [ ] 3단계 운영 시험

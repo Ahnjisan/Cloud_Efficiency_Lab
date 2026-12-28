@@ -1,0 +1,473 @@
+# 형식: @제품군;제품;페이지ID;언어  /  항목 | 값 | 머리글 단위 | 정답 읽기
+@bearing;Timken 6000;4569cc716f;en
+Bore d | 10 | mm | 10 mm
+O.D. D | 26 | mm | 26 mm
+Width B | 8 | mm | 8 mm
+Radius Rs min | 0.3 | mm | 0.3 mm
+D2 max | 29.2 | mm | 29.2 mm
+f max | 0.70 | mm | 0.70 mm
+Dynamic load rating Cr | 4.60 | kN | 4.60 kN
+Static load rating C0r | 2.00 | kN | 2.00 kN
+Reference speed Grease | 26000 | RPM | 26000 rpm
+Reference speed Oil | 38000 | RPM | 38000 rpm
+Weight | 0.020 | kg | 0.020 kg
+@stepper;Oriental Motor PK296-01AA;180339e220;en
+Step Angle | 1.8° |  | 1.8 deg
+Holding Torque oz-in | 440 | oz-in | 440 ozfin
+Holding Torque N·m | 3.1 | N·m | 3.1 Nm
+Current per Phase | 1.4 | A/phase | 1.4 A
+Voltage | 6.2 | VDC | 6.2 V
+Resistance per Phase | 4.4 | Ω/phase | 4.4 ohm
+Inductance | 30.8 | mH/phase | 30.8 mH
+Rotor Inertia J oz-in² | 7.7 | oz-in² | ?관성은 기준 단위 표에 없음
+Rotor Inertia J kg·m² | 1400×10⁻⁷ | kg·m² | ?관성은 기준 단위 표에 없음
+Lead Wires | 6 |  | 6 num
+L1 inch (mm) | 2.60 (66) | inch (mm) | 2.60 in
+Weight lb. (kg) | 3.7 (1.7) | lb. (kg) | 3.7 lb
+@pressure;Danfoss MBS 3000;703dce6375;en
+Accuracy (incl. non-linearity, hysteresis and repeatability) | ≤ ± 0.5% FS (typ.) |  | -0.5..0.5 pct
+Accuracy (incl. non-linearity, hysteresis and repeatability) | ≤ ± 1% FS (max.) |  | -1..1 pct
+Non-linearity BFSL (conformity) | ≤ ± 0.2% FS |  | -0.2..0.2 pct
+Hysteresis and repeatability | ≤ ± 0.1% FS |  | -0.1..0.1 pct
+Thermal zero point shift | ≤ ± 0.1% FS / 10K (typ.) |  | ?온도 계수(%/K)는 기준 단위 표에 없음
+Thermal zero point shift | ≤ ± 0.2% FS / 10K (max.) |  | ?온도 계수(%/K)는 기준 단위 표에 없음
+Thermal sensitivity (span) shift | ≤ ± 0.1% FS / 10K (typ.) |  | ?온도 계수(%/K)는 기준 단위 표에 없음
+Thermal sensitivity (span) shift | ≤ ± 0.2% FS / 10K (max.) |  | ?온도 계수(%/K)는 기준 단위 표에 없음
+Response time: Liquids with viscosity < 100 cSt | < 4 ms |  | 4 ms
+Overload pressure (static) | 6 × FS (max. 1500 bar) |  | ?측정 범위(FS)를 알아야 하는 배수
+Burst pressure | 6 × FS (max. 2000 bar) |  | ?측정 범위(FS)를 알아야 하는 배수
+Power-up time | < 50 ms |  | 50 ms
+Durability, P: 10 – 90% FS | > 10 × 10⁶ cycles |  | 10000000 num
+MTTFd - Calculation based on the SN 29500 | > 100 years |  | 100 year
+Nom. output signal (short-circuit protected) | 4 – 20 mA |  | 4..20 mA
+Supply voltage [UB], polarity protected | 9 – 32 V DC |  | 9..32 V
+Supply voltage dependency | < 0.1% FS / 10 V |  | ?전압 계수(%/V)는 기준 단위 표에 없음
+Output limitation | 22.4 mA |  | 22.4 mA
+Load [RL] (load connected to 0 V) | RL ≤ (UB- 9 V) / 0.02 A |  | ?공급 전압을 알아야 하는 식
+Sensor operating temperature Normal | -40 – 85 °C |  | -40..85 degC
+Sensor operating temperature ATEX Zone 2 | -20 - 85°C |  | -20..85 degC
+Media temperature range | -40 – 85 °C |  | -40..85 degC
+Compensated temperature range | 0 – 80 °C |  | 0..80 degC
+Transport/storage temperature range | -50 – 85 °C |  | -50..85 degC
+Insulation resistance | > 100 MΩ at 500 V DC |  | 100 Mohm
+Vibration stability Sinusoidal | 15.9 mm-pp, 5 Hz – 25 Hz |  | 15.9 mm ; 5..25 Hz
+Vibration stability Sinusoidal | 20 g, 25 Hz – 2 kHz |  | 20 gee ; 25..2000 Hz
+Vibration stability Random | 7.5 grms , 5 Hz – 1 kHz |  | 7.5 gee ; 5..1000 Hz
+Shock resistance Shock | 500 g / 1 ms |  | 500 gee ; 1 ms
+Shock resistance Free fall | 1 m |  | 1 m
+@pressure;Reotemp TSTDS;07f7c443c9;en
+Output Signal | 4-20mA, 3-wire (standard) |  | 4..20 mA
+Output Signal | 0-5V, 0-10V, 1-6V (3-wire) |  | 0..5 V ; 0..10 V ; 1..6 V
+Pressure Ranges | Vacuum, Compound, Pressure to 7,500psi |  | 7500 psi
+Proof Pressure 0/30 - 0/300 psi | 3 x range |  | ?측정 범위를 알아야 하는 배수
+Burst Pressure 0/30 - 0/300 psi | 10 x range |  | ?측정 범위를 알아야 하는 배수
+Proof Pressure 0/500 - 0/7,500 psi | 2.5 x range |  | ?측정 범위를 알아야 하는 배수
+Burst Pressure 0/500 - 0/7,500 psi | 4 x range |  | ?측정 범위를 알아야 하는 배수
+Accuracy NLH at 77°F (BSL) | ±0.5% of span (3/4" Tri-Clamp® +/- 1.0%) |  | -0.5..0.5 pct
+Input | 15-30 Vdc (4-20mA) |  | 15..30 V
+Input | 15-30 Vdc (0-5V, 1-6V) |  | 15..30 V
+Input | 15-30 Vdc (0-10V) |  | 15..30 V
+Temperature Media | -13 to 185°F |  | -13..185 degF
+Temperature Ambient | -13 to 185°F |  | -13..185 degF
+Weight | Approximately 6.7 oz |  | 6.7 oz
+Environmental Rating | IP67 |  | =
+Switching Output | 2 Transistors PNP |  | 2 num
+@pump;Pedrollo F4-32/160B;56ee87e7eb;en
+Speed n | 1750 min-1 |  | 1750 rpm
+Manometric suction head | up to 7 m |  | 7 m
+Liquid temperature | between -10 °C and +90 °C |  | -10..90 degC
+Ambient temperature | between -10 °C and +40 °C |  | -10..40 degC
+Maximum pressure in the pump body | 10 bar (PN10) |  | 10 bar
+Protection | IP55 |  | =
+POWER (P2) kW | 0.37 | kW | 0.37 kW
+POWER (P2) HP | 0.5 | HP | ?영국 마력인지 미터 마력인지 모름
+Q l/min | 50 – 200 | l/min | 50..200 l/min
+H m | 7.5 – 4.5 | m | 4.5..7.5 m
+@pump;KSB MegaCPK;eb7330f4bb;en
+Flow rate Q [m3/h] 50 Hz | ≤ 3300 | m3/h | 3300 m3/h
+Head H [m] 50 Hz | ≤ 162 | m | 162 m
+Fluid temperature Tmin. [°C] | ≥ -40 | °C | -40 degC
+Fluid temperature Tmax. [°C] | ≤ +400 | °C | 400 degC
+Operating pressure p [bar] | ≤ 40 | bar | 40 bar
+Flow rate Q [m3/h] 60 Hz | ≤ 2700 | m3/h | 2700 m3/h
+Head H [m] 60 Hz | ≤ 233 | m | 233 m
+@hose;Danfoss GH194-04;de5fbcdf7f;en
+Operating temperature | -40°C to +150°C (-40°F to +302°F) |  | -40..150 degC
+Hose I.D. (nominal) mm | 6,4 | mm | 6.4 mm
+Hose I.D. (nominal) in | 0.25 | in | 0.25 in
+Hose O.D. mm | 13,5 | mm | 13.5 mm
+Hose O.D. in | 0.53 | in | 0.53 in
+Working Pressure bar | 225 | bar | 225 bar
+Working Pressure psi | 3,250 | psi | 3250 psi
+Min. Burst Pressure bar | 900 | bar | 900 bar
+Min. Burst Pressure psi | 13,000 | psi | 13000 psi
+Min. Bend Radius mm | 100,0 | mm | 100 mm
+Min. Bend Radius in | 3.94 | in | 3.94 in
+Weight kg/m | 0,25 | kg/m | 0.25 kg/m
+Weight lbs/ft | 0.17 | lbs/ft | 0.17 lb/ft
+@hose;Semperit 1SN DN6;aadbad0081;en
+Temperature range | -40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent) |  | -40..100 degC
+Nominal mm | 6 | mm | 6 mm
+Nominal inch | 1/4 | inch | 0.25 in
+Internal-Ø mm | 6.6 | mm | 6.6 mm
+Internal-Ø inch | 0.26 | inch | 0.26 in
+Braid-Ø mm | 10.8 | mm | 10.8 mm
+Braid-Ø inch | 0.43 | inch | 0.43 in
+External-Ø mm | 12.9 | mm | 12.9 mm
+External-Ø inch | 0.51 | inch | 0.51 in
+Work. pressure (max.) bar | 225 | bar | 225 bar
+Work. pressure (max.) psi | 3265 | psi | 3265 psi
+Min. burst pressure bar | 900 | bar | 900 bar
+Min. burst pressure psi | 13060 | psi | 13060 psi
+Bending radius (min.) mm | 100 | mm | 100 mm
+Bending radius (min.) inch | 3.9 | inch | 3.9 in
+Weight approx. lbs/ft | 0.12 | lbs/ft | 0.12 lb/ft
+Weight approx. kg/m | 0.18 | kg/m | 0.18 kg/m
+@gearhead;DieQua PD040;05a722d44e;en
+Maximum Backlash in Arc Minutes 1 Stage | 15 | Arc Minutes | 15 arcmin
+Maximum Backlash in Arc Minutes 2 Stages | 25 | Arc Minutes | 25 arcmin
+Efficiency % - Full Load 1 Stage | 96 | % | 96 pct
+Efficiency % - Full Load 2 Stages | 94 | % | 94 pct
+Rated Input Speed in RPM Continuous | 3000 | RPM | 3000 rpm
+Rated Input Speed in RPM Intermittent | 6000 | RPM | 6000 rpm
+Operating Temperature | -25C to +90C |  | -25..90 degC
+Protection | IP64 |  | =
+Running Noise | 70 dB(A) |  | 70 dB
+Life Rating | 20,000 hours |  | 20000 h
+Torsional Rigidity Nm/arc min 1 Stage | 0.4 | Nm/arc min | ?비틀림 강성은 기준 단위 표에 없음
+Torsional Rigidity Nm/arc min 2 Stages | 0.5 | Nm/arc min | ?비틀림 강성은 기준 단위 표에 없음
+Approximate Weight in kg 1 Stage | 0.3 | kg | 0.3 kg
+Approximate Weight in kg 2 Stages | 0.4 | kg | 0.4 kg
+@gearhead;Delta PS062-C;1c76d9ac38;en
+Rated Output Torque (Ratio 5) | 48 | N-m | 48 Nm
+Rated Output Torque (Ratio 10) | 43 | N-m | 43 Nm
+Max. Acceleration Torque | 1.8 Times of Rated Output Torque | N-m | ?정격 토크를 알아야 하는 배수
+Max. Output Torque | 3 Times of Rated Output Torque | N-m | ?정격 토크를 알아야 하는 배수
+Rated Input Speed | 3,000 | rpm | 3000 rpm
+Max. Input Speed | 6,000 | rpm | 6000 rpm
+Backlash | ≤3 | arcmin | 3 arcmin
+Torsional Rigidity | 6 | N-m / arcmin | ?비틀림 강성은 기준 단위 표에 없음
+Max. Radial Force | 1,180 | N | 1180 N
+Max. Axial Force | 590 | N | 590 N
+Service Life | S5 Cycle Operation: >30,000 (S1 Continuous Operation: >15,000 hrs) | hr | 30000 h ; 15000 h
+Efficiency | ≥97 | % | 97 pct
+Operating Temperature | – 25˚C ~ +90˚C |  | -25..90 degC
+Protection Class | IP65 |  | =
+Noise Level | ≤58 | dB | 58 dB
+Weight | 1.35 | kg | 1.35 kg
+Mass Moment of Inertia (Ratio 5) | 0.13 | kg.cm2 | ?관성은 기준 단위 표에 없음
+Mass Moment of Inertia (Ratio 10) | 0.13 | kg.cm2 | ?관성은 기준 단위 표에 없음
+@actuator;Thomson Electrak 1 S12-09A04;2e0f893e8a;en
+Maximum load, dynamic / static | 110 / 1300 | N | 110 N ; 1300 N
+Speed, at no load / at maximum load | 75 / 52 | mm/s | 75 mm/s ; 52 mm/s
+Available input voltages | 12, 24, 36 | Vdc | 12 V ; 24 V ; 36 V
+Standard stroke lengths | 1, 2, 3, 4, 5, 6 | inch | 1 in ; 2 in ; 3 in ; 4 in ; 5 in ; 6 in
+Operating temperature limits | -25 – +65 | °C | -25..65 degC
+Full load duty cycle @ 25 °C | 25 | % | 25 pct
+End play, maximum | 0,9 | mm | 0.9 mm
+Restraining torque | 2,3 | Nm | 2.3 Nm
+Lead cross section | 1 | mm2 | 1 mm2
+Lead length | 110 | mm | 110 mm
+Protection class | IP65 |  | =
+@actuator;Concentric LD;daacb7aec1;en
+Nominal stroke lengths | 2” [50mm], 4” [100mm], 6” [150mm], 8” [200mm], 10” [250mm], 12” [300mm] |  | 2 in ; 4 in ; 6 in ; 8 in ; 10 in ; 12 in
+Input voltage | 12VDC, 24VDC |  | 12 V ; 24 V
+Standard gear ratio | 20:1 [other ratios available] |  | 20 num
+Dynamic load range | 34 lbs. [150 Newtons] –to- 225 lbs. [1000 Newtons] |  | 34..225 lbf
+Maximum static load | 562 lbs. [2,500 Newtons] |  | 562 lbf
+Maximum current draw | 3.2 Amps @ 12 VDC |  | 3.2 A
+Speed at no load | 0.28 in/sec [7 mm/sec] –to- 1.73 in/sec [43.9 mm/sec] |  | 0.28..1.73 in/s
+Speed at full load | 0.22 in/sec [5.5 mm/sec] –to- 1.44 in/sec [36.5 mm/sec] |  | 0.22..1.44 in/s
+Noise level | ≤70dB |  | 70 dB
+Mounting hole diameter (both ends) | 1/4” [6.4mm] |  | 0.25 in
+Duty cycle | 25% or 1 min continuous operation in 4 min. |  | 25 pct
+Working temperature | -13F [-25C] to +149F [+65C] |  | -13..149 degF
+IP rating | IP65 |  | =
+@solenoid;Danfoss EV220S 10;f85d0061d7;en
+Ambient temperature [°C] | Up to 50°C |  | 50 degC
+Kv value [m3/h] DN10 | 1.6 m3/h |  | 1.6 m3/h
+Min. Opening differential pressure [bar] DN10 | 0.2 bar |  | 0.2 bar
+Max. Opening differential pressure [bar] | 10 bar |  | 10 bar
+Max. working pressure [bar] | 10 bar |  | 10 bar
+Max. test pressure [bar] | 15 bar |  | 15 bar
+Viscosity [cSt] | Max. 50 cSt |  | 50 cSt
+@solenoid;SMC LVM07R6;15d564f250;en
+Number of ports | 2 |  | 2 num
+Operating pressure range | −75 kPa to 0.1 MPa |  | -75..100 kPa
+Orifice diameter | 0.8 mm |  | 0.8 mm
+Response time | 10 ms or less |  | 10 ms
+Proof pressure | 0.15 MPa |  | 0.15 MPa
+Ambient Temperature | 0 to 50°C |  | 0..50 degC
+Fluid Temperature | 0 to 50°C (No Freezing) |  | 0..50 degC
+Valve chamber volume | 8 µL |  | 8 uL
+Enclosure | IP40 or equivalent |  | =
+Weight | 7 g |  | 7 g
+Rated Voltage | 12, 24 VDC |  | 12 V ; 24 V
+Voltage fluctuation | ±10% of rated voltage |  | -10..10 pct
+Power Consumption Standard | 2.8 W (0.12 A) |  | 2.8 W
+Power Consumption With power saving Inrush | 2.8 W (0.12 A) |  | 2.8 W
+Power Consumption With power saving Holding | 0.8 W |  | 0.8 W
+Coil switching noise | 50 dB |  | 50 dB
+@proximity;Autonics PRDT08-2;9be68a24b5;ko
+검출면 지름 | Ø 8 mm |  | 8 mm
+검출거리 | 2 mm |  | 2 mm
+설정거리 | 0 ~ 1.4 mm |  | 0..1.4 mm
+응차거리 | ≤ 검출거리의 15 % |  | 15 pct
+표준 검출체: 철 | 8 × 8 × 1 mm |  | 8 mm ; 8 mm ; 1 mm
+응답주파수 | 1 kHz |  | 1 kHz
+온도의 영향 | 사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %) |  | -15..15 pct
+본체 중량 (포장) 배선인출형 Normal | ≈ 43 g (≈ 63 g) |  | 43 g
+본체 중량 (포장) 배선인출 커넥터형 Normal | ≈ 25 g (≈ 45 g) |  | 25 g
+본체 중량 (포장) 커넥터형 Normal | ≈ 10 g (≈ 32 g) |  | 10 g
+전원전압 | 12-24 VDC (ripple P-P: ≤ 10 %), 사용 전압 범위: 10-30 VDC |  | 12..24 V ; 10..30 V
+누설전류 | 검출면 Ø 8mm: ≤ 0.8 mA |  | 0.8 mA
+제어출력 | 2 ~ 100 mA |  | 2..100 mA
+잔류전압 | ≤ 3.5 V (무극성: ≤ 5 V) |  | 3.5 V
+절연저항 | ≥ 50 MΩ (500 VDC megger) |  | 50 Mohm
+내전압 | 1,000 VAC 50/60 Hz에서 1분간 (전단자와 케이스간) |  | 1000 V
+내진동 | 10 ~ 55 Hz (주기 1분간) 복진폭 1 mm X, Y, Z 각 방향 2시간 |  | 10..55 Hz ; 1 mm
+내충격 | 500 m/s² (≈ 50 G) X, Y, Z 각 방향 3회 |  | 500 m/s2
+사용 주위 온도 | -25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것) |  | -25..70 degC ; -30..80 degC
+사용 주위 습도 | 35 ~ 95 %RH, 보관 시: 35 ~ 95 %RH (결빙 또는 결로되지 않을 것) |  | 35..95 pct ; 35..95 pct
+보호구조 | IP67 (IEC 규격) |  | =
+배선 사양 | 검출면 Ø 8 mm: Ø 3.5 mm, 2심 |  | 3.5 mm ; 2 num
+소선 사양 | AWG 24 (0.08 mm, 40심), 절연체 외경: Ø 1 mm |  | ?규격 코드와 길이가 섞여 있어 한 종류로 적을 수 없음
+커넥터 사양 | M12 커넥터 |  | =
+@smps;Suntronix MSF200-S 3R3;a339f712b7;en
+INPUT Current Typ. 110V | 3.4A |  | 3.4 A
+Efficiency Typ. | 75% Typ |  | 75 pct
+Inrush Current Typ. 110V | 15 (Ta=25℃, Cold Start) | A | 15 A
+Inrush Current Typ. 220V | 30 (Ta=25℃, Cold Start) | A | 30 A
+Leakage Current Max. 110V | 3.5 | mA | 3.5 mA
+Leakage Current Max. 220V | 3.5 | mA | 3.5 mA
+OUTPUT Norminal Voltage | 3.3 | V | 3.3 V
+Setting Voltage Range | 3.0~3.6 | V | 3.0..3.6 V
+OUTPUT Current | 40 | A | 40 A
+Line Regulations | 25 | mV | 25 mV
+Load Regulations | 50 | mV | 50 mV
+Temperature Drift | 50 | mV | 50 mV
+Ripple Max. | 50 | mV | 50 mV
+Ripple & Noise Max. | 100 | mV | 100 mV
+Turn-on Time Typ. | 800 max (AC IN 110V, Io=100%) | ms | 800 ms
+Hold-up Time Typ. | 15 typ (AC IN 110V, Io=100%) | ms | 15 ms
+Over Voltage Protection | Works at115~140% of rating(In the case of 3.3V, it is 115~160%) | V | 115..160 pct
+Over Current Protection | Works at over 110% of rating and recovers automatically | A | 110 pct
+Electrical Isolation (1) Input - Output | AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁ |  | 3 kV ; 20 mA ; 100 Mohm
+Electrical Isolation (2) Input - F.G | AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁ |  | 2 kV ; 20 mA ; 100 Mohm
+Electrical Isolation (3) Output - F.G | AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁ |  | 0.5 kV ; 100 mA ; 100 Mohm
+Operating temp. & Humidity | - 10 ~ 50℃, 20 ~ 90% RH (Non Condensing) |  | -10..50 degC ; 20..90 pct
+Storage temp. & Humidity | - 20 ~ 75℃, 20 ~ 90% RH (Non Condensing) |  | -20..75 degC ; 20..90 pct
+Vibration | 10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis |  | 10..55 Hz ; 1 gee
+Size(WxHxD) / Weight | 97 X 54 X 200 / 1000 | mm / g | 97 mm ; 54 mm ; 200 mm ; 1000 g
+@smps;Weidmüller PRO MAX 70W 5V 14A;5a15a78113;ko
+깊이 | 125 mm |  | 125 mm
+깊이 (인치) | 4.9212 inch |  | 4.9212 in
+높이 | 130 mm |  | 130 mm
+높이 (인치) | 5.1181 inch |  | 5.1181 in
+너비 | 32 mm |  | 32 mm
+폭 (인치) | 1.2598 inch |  | 1.2598 in
+순중량 | 650 g |  | 650 g
+보관 온도 | -40 °C...85 °C |  | -40..85 degC
+작동 온도 | -25 °C...70 °C |  | -25..70 degC
+작동 온도에서 습도 | 5 ~ 95%, 응결 없음 |  | 5..95 pct
+개시 | ≥ -40 °C |  | -40 degC
+AC 입력 전압 범위 | 85…277 V AC |  | 85..277 V
+권장 백업 퓨즈 | 6 A, Char. B, 회로 차단기, 3 - 5 A Char. C, 회로 차단기 |  | 6 A ; 3..5 A
+주파수 범위 AC | 45…65 Hz |  | 45..65 Hz
+정격 입력 전압 | 100~240 V AC |  | 100..240 V
+DC 입력 전압 범위 | 80...370 V DC |  | 80..370 V
+유입 전류 | 최대 15 A |  | 15 A
+입력 전압 대비 전류 소비량 AC 입력 전압 | 230 V |  | 230 V
+입력 전압 대비 전류 소비량 AC 입력 전류 | 1 A |  | 1 A
+입력 전압 대비 전류 소비량 DC 입력 전압 | 120 V |  | 120 V
+입력 전압 대비 전류 소비량 DC 입력 전류 | 1.5 A |  | 1.5 A
+전력 소비, 공칭 | 81.4 VA |  | 81.4 VA
+출력 전력 | 70 W |  | 70 W
+정격 출력 전압 | 5 V DC |  | 5 V
+잔류 리플, 브레이킹 스파이크 | <50 mVss @ UNenn, Full Load |  | 50 mV
+병렬 결선 옵션 | 예, 최대 5 |  | 5 num
+출력 전압, 최대 | 7 V |  | 7 V
+출력 전압, 최소 | 4.5 V |  | 4.5 V
+U의 경우 공칭 출력 전류공칭 | 14 A @ 60°C |  | 14 A
+연속 출력 전류 @ U공칭 | 16,8 A @ 45°C, 10,5 A @ 70°C |  | 16.8 A ; 10.5 A
+AC 장애 브리징 시간 @ I공칭 | 최소 20 ms |  | 20 ms
+효율성 | 86% |  | 86 pct
+보호 등급 | IP20 |  | =
+부하의 역전압으로부터 보호 | > 7.5 V DC |  | 7.5 V
+전류 제한 | > 120% IN |  | 120 pct
+감소 | > 60°C / 75% @ 70°C |  | 60 degC ; 75 pct
+역률 입력 일반 | 0.9 |  | 0.9 num
+역률 주변 온도 | 25 °C |  | 25 degC
+MTBF 작동 시간(시간), 최소 | 1400000 h |  | 1400000 h
+MTBF 듀티 사이클 | 100 % |  | 100 pct
+누전 전류, 최대 | 3.5 mA |  | 3.5 mA
+전원 손실(유휴 상태) | 1 W |  | 1 W
+전원 손실 (정격 부하) | 11.7 W |  | 11.7 W
+작동 고도 | 3000m, 3000~6000m 정격감소, @ 6000m 75% 부하 |  | 3000 m ; 3000..6000 m
+오염 심각도 | 2 |  | 2 num
+절연 전압 (입력 / 출력) | 4 kV |  | 4 kV
+절연 전압 (입력 / 접지) | 3.5 kV |  | 3.5 kV
+절연 전압 (출력 / 접지) | 0.5 kV |  | 0.5 kV
+내충격성 IEC 60068-2-27 | 모든 방향에서 30 g |  | 30 gee
+내진동성 IEC 60068-2-6 | 2.3 g |  | 2.3 gee
+입력 단자대 수 | L/N/PE의 경우 3 |  | 3 num
+입력 스크류드라이버 블레이드 | 0.8 x 4.0, PZ 1 |  | ?길이 단위가 없고 규격 코드가 섞임
+케이블 직경 입력 (AWG), 최대 | 10 AWG |  | =
+케이블 직경 (AWG) (입력), 최소 | 26 AWG |  | =
+와이어 사이즈, 연선 (입력), 최대 | 4 mm² |  | 4 mm2
+컨덕터 단면적, 플렉서블 (입력), 최소 | 0.22 mm² |  | 0.22 mm2
+컨덕터 단면적, 리지드 (입력), 최대 | 6 mm² |  | 6 mm2
+컨덕터 단면적, 리지드 (입력), 최소 | 0.18 mm² |  | 0.18 mm2
+조임 토크 (입력). 최소 | 0.5 Nm |  | 0.5 Nm
+조임 토크 (입력). 최대 | 0.6 Nm |  | 0.6 Nm
+출력 단자대 수 | 8 (++,---,11,13,14) |  | 8 num
+케이블 직경 (AWG) (출력), 최대 | 12 AWG |  | =
+케이블 직경 (AWG) (출력), 최소 | 26 AWG |  | =
+컨덕터 단면적, 플렉서블 (출력), 최대 | 4 mm² |  | 4 mm2
+컨덕터 단면적, 플렉서블 (출력), 최소 | 0.5 mm² |  | 0.5 mm2
+컨덕터 단면적, 리지드 (출력), 최대 | 6 mm² |  | 6 mm2
+컨덕터 단면적, 리지드 (출력), 최소 | 0.5 mm² |  | 0.5 mm2
+조임 토크 (출력), 최소 | 0.5 Nm |  | 0.5 Nm
+조임 토크 (출력), 최대 | 0.6 Nm |  | 0.6 Nm
+출력 스크류드라이버 블레이드 | 0.6 x 3.5 |  | ?길이 단위가 없음
+접점 부하(NO 접점) | 최대 30 V DC / 1 A |  | 30 V ; 1 A
+@tempctrl;Hanyoung BR6;c98dc2d050;ko
+입력범위 | -40.0 ~ 90.0 ℃ |  | -40..90 degC
+표시정도 | ± 1 % of FS ± 1 Digit |  | ?비율과 디지트의 합이라 하나로 정할 수 없음
+제어출력 릴레이출력 접점구성 | 1 c, 250 V a.c., 5 A (저항부하) |  | 250 V ; 5 A
+제어출력 전압 펄스출력 | 10 - 15 V d.c. (부하저항 600 Ω 이상) |  | 10..15 V
+제어출력 전류 출력 | 4-20 mA d.c. (부하저항 600 Ω 이하) |  | 4..20 mA
+사용주위온도 | 0 ~ 50 ℃ |  | 0..50 degC
+선간저항 | 1선당 10 Ω 이하 |  | 10 ohm
+사용주위습도 | 35 ~ 85 % RH (단, 결로되지 않을것) |  | 35..85 pct
+중량 | 110 g |  | 110 g
+AC 전원형 전원전압 | 100 - 240V~ 50/60Hz |  | 100..240 V ; 50 Hz ; 60 Hz
+DC 전원형 전원전압 | 10 - 24V , Class2 |  | 10..24 V
+전압 변동률 | 전원 전압의 ±10% |  | -10..10 pct
+AC 전원형 소비전력 | 10.0 VA 이하 |  | 10 VA
+DC 전원형 소비전력 | 2.0 VA 이하 |  | 2 VA
+센서 레인지(℃) | －40.0 ~ 90.0 | ℃ | -40..90 degC
+센서 정도 | ± 1.5 ℃ |  | -1.5..1.5 degC
+@loadcell;A&D LCB03K003M;8b41debb0c;en
+Capacity | 3.059kg (30N) |  | 3.059 kg
+Rated output | 2mV/V±10% |  | ?mV/V는 기준 단위 표에 없음
+Safe load limit | 150% of R.C. |  | 150 pct
+Combined error | 0.02% of R.O. |  | 0.02 pct
+Recommended excitation voltage | DC5 to 12V |  | 5..12 V
+Maximum excitation voltage | DC15V |  | 15 V
+Zero balance | ±5% of R.O. |  | -5..5 pct
+Input terminal resistance | 420±30Ω |  | 390..450 ohm
+Output terminal resistance | 350±5Ω |  | 345..355 ohm
+Insulation resistance | 2000MΩ/DC50V(B/E) |  | 2000 Mohm
+Compensated temperature range | –10ºC to 40ºC |  | -10..40 degC
+Temperature effect on Zero balance | 0.023% of R.O./10ºC |  | ?온도 계수(%/°C)는 기준 단위 표에 없음
+Temperature effect on Span | 0.014% of Load/10ºC Typ. |  | ?온도 계수(%/°C)는 기준 단위 표에 없음
+Cable diameter/length | ø3.5/0.4m (LCB03) |  | ?지름 3.5의 단위가 적혀 있지 않음
+Maximum platform size | 300×300mm (LCB03) |  | 300 mm ; 300 mm
+Dustproof/waterproof | IP54 |  | =
+Net Weight | 0.23kg |  | 0.23 kg
+@inverter;Rockwell PowerFlex 527;49c67e3052;ko
+정격 용량 | 100 - 120V: 0.4...1.1 kW / 0.5...1.5 Hp |  | 0.4..1.1 kW
+정격 용량 | 200 - 240V: 0.4...15 kW / 0.5...20 Hp |  | 0.4..15 kW
+정격 용량 | 380 - 480V: 0.4...22 kW / 0.5...30 Hp |  | 0.4..22 kW
+정격 용량 | 525 - 600V: 0.4...22 kW / 0.5...30 Hp |  | 0.4..22 kW
+과부하 용량 Normal Duty 어플리케이션 | 60초간 110%, 3초간 150%(20 Hp 이상) |  | 110 pct ; 150 pct
+과부하 용량 Heavy Duty 어플리케이션 | 60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능) |  | 150 pct ; 180 pct
+단상 전압 | 100...120V / 200...240V |  | 100..120 V ; 200..240 V
+입력 사양 전압 오차 | -15%/+10% |  | -15..10 pct
+3상 전압 | 200...240V / 380...480V / 525...600V |  | 200..240 V ; 380..480 V ; 525..600 V
+입력 사양 주파수 | 50 ~ 60 Hz |  | 50..60 Hz
+논리 제어 순시 정전 보상 | >0.5초, 보통 2초 |  | 0.5 s ; 2 s
+최대 단락 정격 | 100,000 암페어 대칭 |  | 100000 A
+간헐 전류 | 60초 동안 150% |  | 150 pct
+최대 출력 주파수 | 590 Hz |  | 590 Hz
+입력 주파수 범위 | 47 ~ 63 Hz |  | 47..63 Hz
+주변 작동 온도 IP20 | -20°C ~ 50°C (-4°F ~ 122°F) |  | -20..50 degC
+주변 작동 온도 IP20 Zero Stacking | -20°C** ~ 45°C (-4°F ~ 113°F) |  | -20..45 degC
+주변 작동 온도 IP20 | -20°C ~ 70°C (-4°F ~ 158°F), 정격전류 저하 시(제어 모듈 팬 키트 옵션 사용시) |  | -20..70 degC
+고도 | 감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트) |  | 1000..4000 m
+외함 | IP20 NEMA/개방형 |  | =
+외함 | IP30 NEMA/UL 타입 1(인입구 키트 사용 시) |  | =
+제어 I/O | 디지털 입력 4개(24 VDC, 프로그램식 3개) |  | 4 num
+제어 I/O | 아날로그 입력 2개(양방향 전압 1개, 전류 1개) |  | 2 num
+제어 I/O | 디지털 출력 2개 |  | 2 num
+제어 I/O | 아날로그 출력 1개(단방향 전압 또는 전류 1개) |  | 1 num
+제어 I/O | 릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC) |  | 2 num
+캐리어 주파수 | 2~8 kHz, 기본값은 4 kHz |  | 2..8 kHz ; 4 kHz
+펄스 트레인 입력 | 1~100k Hz |  | ?하한에도 k가 붙는지 알 수 없음
+치수 mm(인치) 프레임 A | 152 (5.98) H x 72 (2.83) W x 172 (6.77) D | mm(인치) | 152 mm ; 72 mm ; 172 mm
+@inverter;Danfoss VACON 1000;4c8a1c4947;ko
+입력 주파수 | 50/60 Hz (±5% transients) |  | 50 Hz ; 60 Hz
+입력 전압 허용 한계 | IEC 610002-4에 따라 ±10% 정격, 최대 3%의 불균형 |  | -10..10 pct ; 3 pct
+입력 전압 저하 | 감소된 전력으로 연속 작동 트립 없이 -30% 정격, 70-90%의 전원 용량 감소 |  | -30 pct ; 70..90 pct
+단락 회로 전류 정격(SCCR) | 31.5 kA, 100 ms |  | 31.5 kA ; 100 ms
+입력 전류 THD | <5%(정격 부하 시) |  | 5 pct
+입력 전압 THD | <5%(정격 부하 시) |  | 5 pct
+출력 전류 THDi(1번째 49번째) | 정격 속도에서 <2% |  | 2 pct
+출력 dU/dt | <3000 V/µs |  | 3000 V/us
+역률 | >0.96(정격 부하 시) |  | 0.96 num
+시스템 효율 | >98.5%(정격 부하 시, 변압기 제외) |  | 98.5 pct
+시스템 효율 | >96.5%(정격 부하 시, 변압기 포함) |  | 96.5 pct
+출력 전압 범위 | 2.4–11 kV |  | 2.4..11 kV
+출력 주파수 범위 | 0–75 Hz(더 높은 주파수, 예를 들면 120 Hz 평가 가능) |  | 0..75 Hz
+주파수 분해능 | 0.01 Hz |  | 0.01 Hz
+속도 제어 범위 | 1–100%(폐쇄 루프 벡터 제어 포함), 5-100%(센서리스 벡터 제어 포함) |  | 1..100 pct ; 5..100 pct
+정상 상태 속도 제어 정확도(정격 속도의 %) | ±0.01%(센서 정확도에 따라 다른 폐쇄 루프 벡터 제어) |  | -0.01..0.01 pct
+정상 상태 속도 제어 정확도(정격 속도의 %) | ±0.5%(센서리스 벡터 제어) |  | -0.5..0.5 pct
+가속/감속 시간 | 0 3000 s(구성 가능) |  | 0..3000 s
+회로 보호를 이용한 제어 전압 | 1 230 VAC, 50 Hz; 1 220 VAC, 60 Hz |  | ?앞의 1이 상 수인지 값인지 원문이 깨져 있음
+제어 전원 | 단상 AC 120 240 V, 3상 AC 240 480 V, 용량 5 kVA (기타 전압 가능) |  | ?범위 기호가 빠져 두 값인지 범위인지 모름
+설계 작동 시간 | 24시간/일 |  | ?하루당 시간은 기준 단위 표에 없음
+12개월당 최소 가용성 | 99.97% |  | 99.97 pct
+MTBF | 전압 등급 및 전류 등급에 따라 최대 200,000시간의 중단 없는 작동 |  | 200000 h
+제품 수명 | 20년 |  | 20 year
+보조용 2차 변압기 | 3상, 460 VAC, 중립 및 380 VAC 탭 포함, 50/60 Hz |  | 3 num ; 460 V ; 380 V ; 50 Hz ; 60 Hz
+캐비닛 판금 두께 | 도어 및 패널: 1.5 mm. 베이스 플린스: 5 mm |  | 1.5 mm ; 5 mm
+전원 셀 바이패스 | IGBT를 통한 자동, 1 ms 바이패스 시간(옵션, +PPCB) |  | 1 ms
+제어 전압용 UPS(DC) | 가동 시간 30분 |  | 30 min
+냉각 팬용 외부 보조 AC 전압(옵션, +QDEX) | 380–460 VAC, 50 Hz |  | 380..460 V ; 50 Hz
+냉각 팬용 외부 보조 AC 전압(옵션, +QDEX) | 380–460 VAC, 60 Hz |  | 380..460 V ; 60 Hz
+외함 IP 및 접근 | IP31 (IEC) (표준) |  | =
+외함 IP 및 접근 | IP42 (IEC) (옵션, +IP42) |  | =
+주위 온도(작동) | 0–40°C(정상 작동); 40–50°C(용량 감소 작동) |  | 0..40 degC ; 40..50 degC
+주변 온도(보관/운반) | -40–70°C |  | -40..70 degC
+상대 습도(작동) | 5–95% 비응축 |  | 5..95 pct
+상대 습도(보관/운반) | 10-95% 비응축 |  | 10..95 pct
+고도 | <1000 m(표준); 1000–2000 m(용량 감소), >2000 m(요청 시) |  | 1000 m ; 1000..2000 m ; 2000 m
+배송 전 공장에서 시스템 번인 | 최소 4시간, IEEE 1566에 따름 |  | 4 h
+소음 수준 | 외함으로부터 1 m에서 ≤85 dB(A) |  | 85 dB
+@cylinder;SMC CP96 32;4dc2f1f9f0;en
+Bore size [mm] | 32 | mm | 32 mm
+Proof pressure | 1.5 MPa |  | 1.5 MPa
+Max. operating pressure | 1.0 MPa |  | 1.0 MPa
+Min. operating pressure | 0.05 MPa |  | 0.05 MPa
+Ambient and fluid temperatures | Without auto switch: –20 to 70°C (No freezing) |  | -20..70 degC
+Ambient and fluid temperatures | With auto switch: –10 to 60°C (No freezing) |  | -10..60 degC
+Operating piston speed | 50 to 1000 mm/s |  | 50..1000 mm/s
+Allowable stroke tolerance Up to 500 | +2 0 |  | ?단위가 적혀 있지 않음
+Allowable stroke tolerance 501 to 1000 | +2.4 0 |  | ?단위가 적혀 있지 않음
+Allowable stroke tolerance 1001 to 1500 | +2.8 0 |  | ?단위가 적혀 있지 않음
+Allowable stroke tolerance 1501 to 2000 | +3.2 0 |  | ?단위가 적혀 있지 않음
+Port size | G 1/8 |  | =
+Standard stroke [mm] | 25, 50, 80, 100, 125, 160, 200, 250, 320, 400, 500 | mm | 25 mm ; 50 mm ; 80 mm ; 100 mm ; 125 mm ; 160 mm ; 200 mm ; 250 mm ; 320 mm ; 400 mm ; 500 mm
+Max. stroke | 2000 |  | ?단위가 적혀 있지 않음
+@cylinder;Parker Atlas Series A;c1e11852f2;en
+Nominal Pressure | Up to 250 PSI Air Service |  | 250 psi
+Standard Temperature | -10°F. to +165°F. |  | -10..165 degF
+Bore Sizes | 1 1/2" through 14" |  | 1.5..14 in
+Piston Rod Diameters | 5/8" through 4" |  | 0.625..4 in
+Mounting Styles | 14 standard styles at various application ratings |  | 14 num
+Rod Ends | Four Standard Choices – Specials to Order |  | 4 num
+@ballvalve;Swagelok 41G;5625691af0;ko
+최대 사용 압력 | 3000 psig(206 bar) |  | 3000 psi
+온도 범위 | –53 ~ 148°C(–65 ~ 300°F) |  | -53..148 degC
+연결구 | 1/16 ~ 3/4 in. 및 3 ~ 12 mm |  | 0.0625..0.75 in ; 3..12 mm
+유량 계수(Cv) | 0.08 ~ 2.4 |  | ?Cv는 기준 단위 표에 없음
+말단 연결부 크기 | 1/16 ~ 3/8 in.; 3 ~ 8 mm |  | 0.0625..0.375 in ; 3..8 mm
+@ballvalve;Festo VZBF 1/2";202c770c02;ko
+DN 밸브 공칭 직경 | 1/2" |  | 0.5 in
+밸브 기능 | 2/2 |  | =
+앵글 시트 피팅 PN 공칭 압력 차압에서 개방 토크 | 8 Nm |  | 8 Nm
+내경 | 15 mm |  | 15 mm
+유량 Kv | 32 m³/h |  | 32 m3/h
+제품 무게 | 1,550 g |  | 1550 g

@@ -1,0 +1,819 @@
+id,kind,group,product,item,value,header_unit,lang,source
+T001,table,bearing,NSK 6205,d,25,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T002,table,bearing,NSK 6205,D,52,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T003,table,bearing,NSK 6205,B,15,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T004,table,bearing,NSK 6205,r (min.),1,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T005,table,bearing,NSK 6205,Cr,15400,N,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T006,table,bearing,NSK 6205,C0r,7850,N,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T007,table,bearing,NSK 6205,"Limiting speed, Grease",15000,min-1,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T008,table,bearing,NSK 6205,"Limiting speed, Oil (Oil-bath)",18000,min-1,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T009,table,bearing,NSK 6205,da (min.),30,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T010,table,bearing,NSK 6205,da (max.),32,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T011,table,bearing,NSK 6205,Da (max.),47,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T012,table,bearing,NSK 6205,ra (max.),1,mm,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T013,table,bearing,NSK 6205,Factor fo,13.9,,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T014,table,bearing,NSK 6205,Mass (approx.),0.129,kg,en,https://www.oss.nsk.com/6205-dgbb-sr.html
+T015,table,bearing,Koyo 6306NR,d(mm),30,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T016,table,bearing,Koyo 6306NR,D(mm),72,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T017,table,bearing,Koyo 6306NR,B(mm),19,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T018,table,bearing,Koyo 6306NR,r(min.)(mm),1.1,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T019,table,bearing,Koyo 6306NR,r1(min.)(mm),0.5,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T020,table,bearing,Koyo 6306NR,Basic load ratings : Cr(kN),33.3,kN,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T021,table,bearing,Koyo 6306NR,Basic load ratings : C0r(kN),15.0,kN,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T022,table,bearing,Koyo 6306NR,Fatigue load limit : Cu(kN),1.15,kN,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T023,table,bearing,Koyo 6306NR,factor : f0,13.3,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T024,table,bearing,Koyo 6306NR,Limiting speeds(Grease lub.)(min-1),9600,min-1,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T025,table,bearing,Koyo 6306NR,Limiting speeds(Oil lub.)(min-1),12000,min-1,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T026,table,bearing,Koyo 6306NR,Dimensions of locating snap ring : D2(min.)(mm),78.6,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T027,table,bearing,Koyo 6306NR,Dimensions of locating snap ring : f(±0.05)(mm),1.65,mm,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T028,table,bearing,Koyo 6306NR,da(min.)(mm),36.5 mm,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T029,table,bearing,Koyo 6306NR,Da(max.)(mm),65.5 mm,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T030,table,bearing,Koyo 6306NR,Dx(min.)(mm),80 mm,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T031,table,bearing,Koyo 6306NR,Cy(max.)(mm),4.67 mm,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T032,table,bearing,Koyo 6306NR,ra(max.)(mm),1 mm,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T033,table,bearing,Koyo 6306NR,rb(max.)(mm),0.5 mm,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T034,table,bearing,Koyo 6306NR,Mass(Refer.)(kg),0.346 kg,,en,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR
+T035,table,stepper,Pololu 2267,Size,42.3 mm square × 38 mm,,en,https://www.pololu.com/product/2267
+T036,table,stepper,Pololu 2267,Weight,285 g (10 oz),,en,https://www.pololu.com/product/2267
+T037,table,stepper,Pololu 2267,Shaft diameter,5 mm “D”,,en,https://www.pololu.com/product/2267
+T038,table,stepper,Pololu 2267,Steps per revolution,200,,en,https://www.pololu.com/product/2267
+T039,table,stepper,Pololu 2267,Current rating,1.68 A per coil,,en,https://www.pololu.com/product/2267
+T040,table,stepper,Pololu 2267,Voltage rating,2.8 V,,en,https://www.pololu.com/product/2267
+T041,table,stepper,Pololu 2267,Resistance,1.65 Ω per coil,,en,https://www.pololu.com/product/2267
+T042,table,stepper,Pololu 2267,Holding torque,3.7 kg-cm (51 oz-in),,en,https://www.pololu.com/product/2267
+T043,table,stepper,Pololu 2267,Inductance,3.2 mH per coil,,en,https://www.pololu.com/product/2267
+T044,table,stepper,Pololu 2267,Lead length,30 cm (12″),,en,https://www.pololu.com/product/2267
+T045,table,stepper,Oriental Motor PV264-02BA,Motor Type,2-Phase,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T046,table,stepper,Oriental Motor PV264-02BA,Basic Step Angle,1.8º,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T047,table,stepper,Oriental Motor PV264-02BA,Step Angle,1.8 °,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T048,table,stepper,Oriental Motor PV264-02BA,Frame Size,2.36 in 60 mm,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T049,table,stepper,Oriental Motor PV264-02BA,Motor Length,1.71 in. 43.5 mm,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T050,table,stepper,Oriental Motor PV264-02BA,Holding Torque,106 oz-in 0.75 N·m,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T051,table,stepper,Oriental Motor PV264-02BA,Current per Phase (A/phase),2,A/phase,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T052,table,stepper,Oriental Motor PV264-02BA,Voltage (VDC),2.9,VDC,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T053,table,stepper,Oriental Motor PV264-02BA,Resistance (Ω/phase),1.46,Ω/phase,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T054,table,stepper,Oriental Motor PV264-02BA,Inductance (mH/phase),1.8,mH/phase,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T055,table,stepper,Oriental Motor PV264-02BA,Output Shaft Diameter,1/4 in.,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T056,table,stepper,Oriental Motor PV264-02BA,Lead Wires,6,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T057,table,stepper,Oriental Motor PV264-02BA,Rotor Inertia,1.53 oz-in² 280x10-7 kg·m²,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T058,table,stepper,Oriental Motor PV264-02BA,Shaft Runout,0.05 mm (0.002 in.) T.I.R.,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T059,table,stepper,Oriental Motor PV264-02BA,Stop Position Accuracy,±2 arc minutes (±0.034º),,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T060,table,stepper,Oriental Motor PV264-02BA,Radial Load,0 in. from Shaft End = 11.2 lb,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T061,table,stepper,Oriental Motor PV264-02BA,Radial Load,0.2 in. from Shaft End = 13.5 lb,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T062,table,stepper,Oriental Motor PV264-02BA,Radial Load,0.39 in. from Shaft End = 16.8 lb,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T063,table,stepper,Oriental Motor PV264-02BA,Radial Load,0.59 in. from Shaft End = 22 lb,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T064,table,stepper,Oriental Motor PV264-02BA,Radial Load,0.79 in. from Shaft End = 33.7 lb,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T065,table,stepper,Oriental Motor PV264-02BA,Radial Load,0 mm from Shaft End = 60 N,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T066,table,stepper,Oriental Motor PV264-02BA,Radial Load,5 mm from Shaft End = 50 N,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T067,table,stepper,Oriental Motor PV264-02BA,Radial Load,10 mm from Shaft End = 75 N,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T068,table,stepper,Oriental Motor PV264-02BA,Radial Load,15 mm from Shaft End = 100 N,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T069,table,stepper,Oriental Motor PV264-02BA,Radial Load,20 mm from Shaft End = 150 N,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T070,table,stepper,Oriental Motor PV264-02BA,Axial Load,4.5 lb 20 N,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T071,table,stepper,Oriental Motor PV264-02BA,Radial Play,0.025 mm (0.001 in.) maximum of 5 N (1.12 lb.),,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T072,table,stepper,Oriental Motor PV264-02BA,Axial Play,0.075 mm (0.003 in.) maximum of 10 N (2.2 lb.),,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T073,table,stepper,Oriental Motor PV264-02BA,Concentricity,0.075 mm (0.003 in.) T.I.R.,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T074,table,stepper,Oriental Motor PV264-02BA,Perpendicularity,0.075 mm (0.003 in.) T.I.R.,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T075,table,stepper,Oriental Motor PV264-02BA,Insulation Class,Class B [266ºF (130ºC)],,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T076,table,stepper,Oriental Motor PV264-02BA,Insulation Resistance,100 MΩ or more when 500 VDC megger is applied between the windings and the case under normal ambient temperature and humidity.,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T077,table,stepper,Oriental Motor PV264-02BA,Dielectric Strength,Sufficient to withstand 1.0 kVAC at 50 Hz or 60 Hz applied between the windings and the case for 1 minute under normal ambient temperature and humidity.,,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T078,table,stepper,Oriental Motor PV264-02BA,Temperature Rise,"Temperature rise of the windings is 144ºF (80ºC) or less measured by the change resistance method. (at rated voltage, at standstill, 2 phases energized)",,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T079,table,stepper,Oriental Motor PV264-02BA,Ambient Temperature Range,14 ~ 122ºF (-10 ~ 50ºC) (non-freezing),,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T080,table,stepper,Oriental Motor PV264-02BA,Ambient Humidity,85% or less (Non-condensing),,en,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba
+T081,table,pressure,MKS 430E,Full Scale Pressure Ranges,"1, 2, 10, 100, and 1000 Torr; 100, 200, 300, 400, and 500 psia",,en,https://www.mks.com/p/430E
+T082,table,pressure,MKS 430E,Fitting Type,¼ inch NPT,,en,https://www.mks.com/p/430E
+T083,table,pressure,MKS 430E,Accuracy,±0.50% of Reading,,en,https://www.mks.com/p/430E
+T084,table,pressure,MKS 430E,Analog Output,Two-wire 4-20 mA,,en,https://www.mks.com/p/430E
+T085,table,pressure,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,en,https://www.mks.com/p/430E
+T086,table,pressure,MKS 430E,Zero Temperature Coefficient,0.020% Full Scale/°C,,en,https://www.mks.com/p/430E
+T087,table,pressure,MKS 430E,Span Temperature Coefficient,0.040% Reading/°C,,en,https://www.mks.com/p/430E
+T088,table,pressure,MKS 430E,Volume,7.0 cc,,en,https://www.mks.com/p/430E
+T089,table,pressure,MKS 430E,Overpressure Limit,"120% of FS, or 35 psia (240 kPa) - whichever is greater",,en,https://www.mks.com/p/430E
+T090,table,pressure,MKS 430E,Power Requirements,24 to 32 VDC,,en,https://www.mks.com/p/430E
+T091,table,pressure,MKS 430E,Response Time,With snubber: 250 msec,,en,https://www.mks.com/p/430E
+T092,table,pressure,MKS 430E,Response Time,Without snubber: 20 msec,,en,https://www.mks.com/p/430E
+T093,table,pressure,MKS 430E,Enclosure Rating,NEMA4,,en,https://www.mks.com/p/430E
+T094,table,pressure,MKS 430E,Weight,6 lbs (3 kg),,en,https://www.mks.com/p/430E
+T095,table,hose,Danfoss D5300W-20,Bend radius min (inch),3.150,inch,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T096,table,hose,Danfoss D5300W-20,Bend radius min (mm),80.010,mm,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T097,table,hose,Danfoss D5300W-20,Burst pressure (bar),1270,bar,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T098,table,hose,Danfoss D5300W-20,Burst pressure (psi),18415,psi,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T099,table,hose,Danfoss D5300W-20,Construction,2 Ply braid,,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T100,table,hose,Danfoss D5300W-20,Inside diameter (inch),0.50,inch,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T101,table,hose,Danfoss D5300W-20,Inside diameter (mm),12.70,mm,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T102,table,hose,Danfoss D5300W-20,Outside diameter (inch),0.73,inch,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T103,table,hose,Danfoss D5300W-20,Outside diameter (mm),18.54,mm,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T104,table,hose,Danfoss D5300W-20,Tube wall thickness (inch),0.50,inch,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T105,table,hose,Danfoss D5300W-20,Tube wall thickness (mm),12.70,mm,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T106,table,hose,Danfoss D5300W-20,Working pressure max (bar),275,bar,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T107,table,hose,Danfoss D5300W-20,Working pressure max (psi),3988,psi,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T108,table,hose,Danfoss D5300W-20,Working temperature max (C),100,C,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T109,table,hose,Danfoss D5300W-20,Working temperature max (F),212.0,F,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T110,table,hose,Danfoss D5300W-20,Working temperature min (C),-40,C,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T111,table,hose,Danfoss D5300W-20,Working temperature min (F),-40.0,F,en,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20
+T112,table,gearhead,Harmonic Drive HPG-A,Frame Sizes,6,,en,https://www.automate.org/products/harmonic-drive-llc/servo-mount-planetary-gearhead
+T113,table,gearhead,Harmonic Drive HPG-A,Peak Torque,"5Nm to 3,200Nm",,en,https://www.automate.org/products/harmonic-drive-llc/servo-mount-planetary-gearhead
+T114,table,gearhead,Harmonic Drive HPG-A,Ratios,3:1 to 50:1,,en,https://www.automate.org/products/harmonic-drive-llc/servo-mount-planetary-gearhead
+T115,table,gearhead,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,en,https://www.automate.org/products/harmonic-drive-llc/servo-mount-planetary-gearhead
+T116,table,gearhead,Harmonic Drive HPG-A,Repeatability,±20 arc-sec,,en,https://www.automate.org/products/harmonic-drive-llc/servo-mount-planetary-gearhead
+T117,table,gearhead,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,en,https://www.diequa.com/?p=2407
+T118,table,gearhead,DieQua PHCH,Output Shaft Diameters,16 mm through 40 mm,,en,https://www.diequa.com/?p=2407
+T119,table,gearhead,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,en,https://www.diequa.com/?p=2407
+T120,table,gearhead,DieQua PHCH,Backlash Options,3 precision levels available,,en,https://www.diequa.com/?p=2407
+T121,table,gearhead,DieQua PHCH,Torque Capacity Range,37 Nm to 600 Nm,,en,https://www.diequa.com/?p=2407
+T122,table,gearhead,DieQua PHCH,Max. Radial Load Capacity,"Up to 11,380 N (via Taper Roller Bearings)",,en,https://www.diequa.com/?p=2407
+T123,table,gearhead,DieQua PHCH,Max. Axial Load Capacity,"Up to 8,830 N (via Taper Roller Bearings)",,en,https://www.diequa.com/?p=2407
+T124,table,gearhead,DieQua PHCH,Motor Interface,Square Servo and Stepper motor input (accommodates 60 mm through 220 mm; optional sizes available),,en,https://www.diequa.com/?p=2407
+T125,table,actuator,Pololu 3625,Nominal stroke length,4″ [10.2 cm],,en,https://www.pololu.com/product/3625
+T126,table,actuator,Pololu 3625,Actual stroke length,2.80″ [7.1 cm],,en,https://www.pololu.com/product/3625
+T127,table,actuator,Pololu 3625,Retracted length,13.86″ [35.2 cm] (from mounting hole to mounting hole),,en,https://www.pololu.com/product/3625
+T128,table,actuator,Pololu 3625,Extended length,16.65″ [42.3 cm] (from mounting hole to mounting hole),,en,https://www.pololu.com/product/3625
+T129,table,actuator,Pololu 3625,Weight,9 lb [4 kg],,en,https://www.pololu.com/product/3625
+T130,table,actuator,Pololu 3625,Gear ratio,20:1 (standard),,en,https://www.pololu.com/product/3625
+T131,table,actuator,Pololu 3625,Rated dynamic load capacity,1000 lbs [450 kgf or 4500 N],,en,https://www.pololu.com/product/3625
+T132,table,actuator,Pololu 3625,Maximum static load,"3000 lbs [1360 kgf or 13,600 N]",,en,https://www.pololu.com/product/3625
+T133,table,actuator,Pololu 3625,Nominal operating voltage,12 V,,en,https://www.pololu.com/product/3625
+T134,table,actuator,Pololu 3625,"Speed at 12 V, no load",0.66 in/s [16.8 mm/s],,en,https://www.pololu.com/product/3625
+T135,table,actuator,Pololu 3625,"Speed at 12 V, max load",0.56 in/s [14.3 mm/s],,en,https://www.pololu.com/product/3625
+T136,table,actuator,Pololu 3625,Noise level,≤ 70 dB,,en,https://www.pololu.com/product/3625
+T137,table,actuator,Pololu 3625,Mounting hole diameter,1/2″ [13 mm],,en,https://www.pololu.com/product/3625
+T138,table,actuator,Pololu 3625,Working temperature,-13°F [-25°C] to 149°F [65°C],,en,https://www.pololu.com/product/3625
+T139,table,actuator,Pololu 3625,IP rating,"IP65 (total dust protection, water resistant)",,en,https://www.pololu.com/product/3625
+T140,table,solenoid,STC 2P050-1/4,Port Size,"1/4"" Female NPT",,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T141,table,solenoid,STC 2P050-1/4,Orifice,5mm,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T142,table,solenoid,STC 2P050-1/4,Valve Type,2-Way,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T143,table,solenoid,STC 2P050-1/4,Operating Temperature,32°F to 122°F (0°C to 50°C),,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T144,table,solenoid,STC 2P050-1/4,Operating Pressure,Vacuum to 50 PSI,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T145,table,solenoid,STC 2P050-1/4,Coil Power,20W,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T146,table,solenoid,STC 2P050-1/4,Voltage Options,12VDC,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T147,table,solenoid,STC 2P050-1/4,Voltage Options,24VDC,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T148,table,solenoid,STC 2P050-1/4,Voltage Options,24VAC (50/60Hz),,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T149,table,solenoid,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T150,table,solenoid,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T151,table,solenoid,STC 2P050-1/4,Voltage Tolerance,±10% of Specified Voltage,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T152,table,solenoid,STC 2P050-1/4,Ingress Protection,IP65,,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T153,table,solenoid,STC 2P050-1/4,Coil Duty,"100% ED, Continuous Duty",,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T154,table,solenoid,STC 2P050-1/4,Dimension A,83.3,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T155,table,solenoid,STC 2P050-1/4,Dimension B,71.3,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T156,table,solenoid,STC 2P050-1/4,Dimension C,56.8,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T157,table,solenoid,STC 2P050-1/4,Dimension D,35.6,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T158,table,solenoid,STC 2P050-1/4,Dimension E,34.0,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T159,table,solenoid,STC 2P050-1/4,Dimension F,30.0,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T160,table,solenoid,STC 2P050-1/4,Dimension G,23.0,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T161,table,solenoid,STC 2P050-1/4,Dimension H,27.5,mm,en,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm
+T162,table,proximity,Panasonic GX-303S,최대 동작 거리(주3),0.8mm±10%,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T163,table,proximity,Panasonic GX-303S,안정 검출 범위(주3),0~0.56mm,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T164,table,proximity,Panasonic GX-303S,표준 검출 물체,철 3×3×t1mm,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T165,table,proximity,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T166,table,proximity,Panasonic GX-303S,전원 전압(주4),DC 10~30V[리플(p-p) 10%도 포함],,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T167,table,proximity,Panasonic GX-303S,소비 전류,10mA 이하,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T168,table,proximity,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T169,table,proximity,Panasonic GX-303S,인가 전압,30V DC 이하(출력-0V 간),,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T170,table,proximity,Panasonic GX-303S,잔류 전압,2V 이하(주6)(최대 유입 전류에서),,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T171,table,proximity,Panasonic GX-303S,응답 주파수(주7),5kHz,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T172,table,proximity,Panasonic GX-303S,오손도,3,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T173,table,proximity,Panasonic GX-303S,사용 표고,"2,000m 이하",,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T174,table,proximity,Panasonic GX-303S,보호 구조,IP67(IEC),,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T175,table,proximity,Panasonic GX-303S,사용 주위 온도,"-25~+70℃, 보관 시: -25~+70℃(단, 결로 및 결빙이 없을 것)",,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T176,table,proximity,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T177,table,proximity,Panasonic GX-303S,내전압,AC500V 1분간 충전부 전체・케이스간,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T178,table,proximity,Panasonic GX-303S,절연 저항,DC500V 절연 저항계에서 50MΩ 이상 충전부 전체・케이스간,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T179,table,proximity,Panasonic GX-303S,내진동,내구 10~55Hz 복진폭 1.5mm XYZ 각 방향 2시간,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T180,table,proximity,Panasonic GX-303S,내충격,내구 500m/s2 XYZ 각 방향 10회,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T181,table,proximity,Panasonic GX-303S,검출 거리의 변동 온도 특성,사용 주위 온도 범위에서 +23℃일 때 검출 거리의 ±15% 이내,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T182,table,proximity,Panasonic GX-303S,검출 거리의 변동 전압 특성,정격 전원 전압의 ±15%의 변동에서 ±2.5% 이내,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T183,table,proximity,Panasonic GX-303S,케이블,0.09mm2 3심 ø2.4mm,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T184,table,proximity,Panasonic GX-303S,질량(주6) 본체 질량,약 20g,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T185,table,proximity,Panasonic GX-303S,질량(주6) 포장 질량,약 40g,,ko,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300
+T186,table,proximity,Keyence ER-GM12PC,No. of control outputs,2,,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T187,table,proximity,Keyence ER-GM12PC,Detecting distance,"4 mm 0.16"" ±10% *2",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T188,table,proximity,Keyence ER-GM12PC,Response frequency,150 Hz *3 *4,,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T189,table,proximity,Keyence ER-GM12PC,Hysteresis distance,15% or less of detecting distance,,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T190,table,proximity,Keyence ER-GM12PC,"Standard detectable object (Iron, t = 1 mm 0.04"")","12 × 12 mm 0.47"" × 0.47""",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T191,table,proximity,Keyence ER-GM12PC,Temperature characteristics,±10% or less of detecting distance at +25°C +77°F (-25 to +55°C -13°F to +131°F),,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T192,table,proximity,Keyence ER-GM12PC,Temperature characteristics,±15% or less of detecting distance at +25°C +77°F (+55 to +70°C 131°F to 158°F),,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T193,table,proximity,Keyence ER-GM12PC,Control output,"Open-collector, 30 VDC or less; 50 mA or less for 1 output; 50 mA or less in total for 2 outputs",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T194,table,proximity,Keyence ER-GM12PC,Residual voltage,PNP output: 2.2 V or less (Output current: 10 mA or less) / 2.3 V or less (Output current: 10 to 50 mA) *6,,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T195,table,proximity,Keyence ER-GM12PC,Power voltage,"16 to 30 VDC (including 10% or less ripple (P-P)), Class 2",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T196,table,proximity,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T197,table,proximity,Keyence ER-GM12PC,Enclosure rating,"IP67 (IEC60529), IP67G (JIS C 0920)",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T198,table,proximity,Keyence ER-GM12PC,Ambient temperature,-25 to +70°C -13°F to +158°F (no freezing) *7,,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T199,table,proximity,Keyence ER-GM12PC,Relative humidity,Up to 95% RH (no condensation),,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T200,table,proximity,Keyence ER-GM12PC,Vibration resistance,"10 to 500 Hz; Power spectral density: 0.816 G2/Hz; X, Y, and Z directions",,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T201,table,proximity,Keyence ER-GM12PC,Shock resistance,1000 m/s2 3280.8 ft/s2 (100 G),,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T202,table,proximity,Keyence ER-GM12PC,Weight,Approx. 35 g 1.24 oz,,en,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/
+T203,table,smps,Power Plaza SFS10-24,SMPS,10W,,en,https://www.devicemart.co.kr/goods/view?no=1311516
+T204,table,smps,Power Plaza SFS10-24,출력전압,24V,,ko,https://www.devicemart.co.kr/goods/view?no=1311516
+T205,table,smps,Power Plaza SFS10-24,출력전류,420mA,,ko,https://www.devicemart.co.kr/goods/view?no=1311516
+T206,table,smps,Power Plaza SFS10-24,입력전압,AC 85~264V,,ko,https://www.devicemart.co.kr/goods/view?no=1311516
+T207,table,smps,Power Plaza SFS10-24,변환효율,80%,,ko,https://www.devicemart.co.kr/goods/view?no=1311516
+T208,table,smps,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T209,table,smps,Advanced Energy LPS60,Efficiency,70% typical at full load,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T210,table,smps,Advanced Energy LPS60,Input range,"85 - 264 Vac, 120 - 300 Vdc",,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T211,table,smps,Advanced Energy LPS60,Inrush current,<18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T212,table,smps,Advanced Energy LPS60,Frequency,47 - 440 Hz,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T213,table,smps,Advanced Energy LPS60,Input current,1.5 A max. (RMS) @ 115 Vac,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T214,table,smps,Advanced Energy LPS60,Adjustment range,"-5, +10% minimum",,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T215,table,smps,Advanced Energy LPS60,Remote sense,Compensates for 0.5 V lead drop min.,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T216,table,smps,Advanced Energy LPS60,Hold-up time,"20 ms @ 60 W load, 115 Vac nominal line",,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T217,table,smps,Advanced Energy LPS60,Maximum power,60 W for convection; 80 W with 30 CFM forced air,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T218,table,smps,Advanced Energy LPS60,Overvoltage protection,5 V output: 5.7 -6.7 Vdc. Other outputs 10% to 25%,,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T219,table,smps,Advanced Energy LPS60,출력 전력(W),80,W,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T220,table,smps,Advanced Energy LPS60,길이(인치),5,인치,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T221,table,smps,Advanced Energy LPS60,너비(인치),3,인치,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T222,table,smps,Advanced Energy LPS60,높이(인치),1.65,인치,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T223,table,smps,Advanced Energy LPS60,최소 출력 전류(A),1.3,A,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T224,table,smps,Advanced Energy LPS60,최대 출력 전류(A),16,A,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T225,table,smps,Advanced Energy LPS60,출력 전압 범위(V),3.135V to 52.8V,,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T226,table,smps,Advanced Energy LPS60,최소 출력 전력(W),60,W,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T227,table,smps,Advanced Energy LPS60,최대 출력 전력(W),80,W,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T228,table,smps,Advanced Energy LPS60,Minimum Input Voltage (V),85,V,en,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T229,table,smps,Advanced Energy LPS60,최대 입력 전압(V),264,V,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T230,table,smps,Advanced Energy LPS60,보증(년),2,년,ko,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60
+T231,table,tempctrl,Panasonic KT4H,크기(W×H×D),48×48mm,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T232,table,tempctrl,Panasonic KT4H,정격 조작 전압(택1),100~240V AC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T233,table,tempctrl,Panasonic KT4H,정격 조작 전압(택1),24V AC/DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T234,table,tempctrl,Panasonic KT4H,정격 주파수,50/60Hz,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T235,table,tempctrl,Panasonic KT4H,정격 소비 전력,약 8VA,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T236,table,tempctrl,Panasonic KT4H,입력 범위 열전대 K,-200~1370℃(-320~2500°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T237,table,tempctrl,Panasonic KT4H,입력 범위 열전대 K,-200.0~400.0℃(-320.0~750.0°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T238,table,tempctrl,Panasonic KT4H,입력 범위 열전대 J,-200~1000℃(-320~1800°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T239,table,tempctrl,Panasonic KT4H,입력 범위 열전대 R,0~1760℃(0~3200°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T240,table,tempctrl,Panasonic KT4H,입력 범위 열전대 S,0~1760℃(0~3200°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T241,table,tempctrl,Panasonic KT4H,입력 범위 열전대 B,0~1820℃(0~3300°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T242,table,tempctrl,Panasonic KT4H,입력 범위 열전대 E,-200~800℃(-320~1500°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T243,table,tempctrl,Panasonic KT4H,입력 범위 열전대 T,-200.0~400.0℃(-320.0~750.0°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T244,table,tempctrl,Panasonic KT4H,입력 범위 열전대 N,-200~1300℃(-320~2300°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T245,table,tempctrl,Panasonic KT4H,입력 범위 열전대 PL－II,0~1390℃(0~2500°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T246,table,tempctrl,Panasonic KT4H,입력 범위 열전대 C(W/Re5-26),0~2315℃(0~4200°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T247,table,tempctrl,Panasonic KT4H,입력 범위 측온 저항체 Pt100,-200~850℃(-320~1500°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T248,table,tempctrl,Panasonic KT4H,입력 범위 측온 저항체 Pt100,-200.0~850.0℃(-320.0~1500.0°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T249,table,tempctrl,Panasonic KT4H,입력 범위 측온 저항체 JPt100,-200~500℃(-320~900°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T250,table,tempctrl,Panasonic KT4H,입력 범위 측온 저항체 JPt100,-200.0~500.0℃(-320.0~900.0°F),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T251,table,tempctrl,Panasonic KT4H,입력 종류 전류,4~20mA DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T252,table,tempctrl,Panasonic KT4H,입력 종류 전류,0~20mA DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T253,table,tempctrl,Panasonic KT4H,입력 종류 전압,0~1V DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T254,table,tempctrl,Panasonic KT4H,입력 종류 전압,0~10V DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T255,table,tempctrl,Panasonic KT4H,입력 종류 전압,1~5V DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T256,table,tempctrl,Panasonic KT4H,입력 종류 전압,0~5V DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T257,table,tempctrl,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T258,table,tempctrl,Panasonic KT4H,센서 입력 측온 저항체 허용 입력 도선 저항,10Ω 이하,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T259,table,tempctrl,Panasonic KT4H,센서 입력 직류 전류 입력 임피던스,50Ω(션트 저항 50Ω을 입력 단자 사이에 연결),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T260,table,tempctrl,Panasonic KT4H,센서 입력 직류 전류 허용 입력 전류,50mA 이하(션트 저항 50Ω을 사용한 경우),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T261,table,tempctrl,Panasonic KT4H,센서 입력 직류 전압 0~1V 입력 임피던스,1MΩ 이상,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T262,table,tempctrl,Panasonic KT4H,센서 입력 직류 전압 0~1V 허용 입력 전압,5V 이하,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T263,table,tempctrl,Panasonic KT4H,센서 입력 직류 전압 0~1V 허용 신호원 저항,2kΩ 이하,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T264,table,tempctrl,Panasonic KT4H,센서 입력 직류 전압 0~5V 입력 임피던스,100Ω 이상,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T265,table,tempctrl,Panasonic KT4H,센서 입력 직류 전압 0~5V 허용 입력 전압,15V 이하,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T266,table,tempctrl,Panasonic KT4H,센서 입력 직류 전압 0~5V 허용 신호원 저항,100Ω 이하,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T267,table,tempctrl,Panasonic KT4H,제어 출력 릴레이 접점,3A 250V AC(저항 부하),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T268,table,tempctrl,Panasonic KT4H,제어 출력 릴레이 접점,1A 250V AC(유도 부하 cosφ＝0.4),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T269,table,tempctrl,Panasonic KT4H,제어 출력 릴레이 접점 전기적 수명,10만회,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T270,table,tempctrl,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T271,table,tempctrl,Panasonic KT4H,제어 출력 직류 전류,4~20mA DC 부하 저항 : 최대 550Ω,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T272,table,tempctrl,Panasonic KT4H,경보 출력1(EVT1),릴레이 접점 1a : 제어 용량 3A 250V AC(저항 부하),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T273,table,tempctrl,Panasonic KT4H,지시 정밀도 열전대,각 입력 스팬의 ±0.2％±1 디지트 이내 또는 ±2℃(4℉) 이내 중 큰 값,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T274,table,tempctrl,Panasonic KT4H,지시 정밀도 측온 저항체,각 입력 스팬의 ±0.1％±1 디지트 이내 또는 ±1℃(2℉) 이내 중 큰 값,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T275,table,tempctrl,Panasonic KT4H,"지시 정밀도 직류 전류, 직류 전압",각 입력 스팬의 ±0.2％±1 디지트 이내,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T276,table,tempctrl,Panasonic KT4H,샘플링 주기,250ms,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T277,table,tempctrl,Panasonic KT4H,"ON/OFF 동작 갭 열전대, 측온 저항체",0.1~100.0℃(℉),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T278,table,tempctrl,Panasonic KT4H,비례대,"0~1,000℃(0~2000℉)",,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T279,table,tempctrl,Panasonic KT4H,적분 시간,0~1000초,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T280,table,tempctrl,Panasonic KT4H,미분 시간,0~300초,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T281,table,tempctrl,Panasonic KT4H,비례 주기,1~120초,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T282,table,tempctrl,Panasonic KT4H,허용 조작 전압 범위,100~240V AC의 경우 : 85~264V AC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T283,table,tempctrl,Panasonic KT4H,허용 조작 전압 범위,24V AC/DC의 경우 : 20~28V AC/DC,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T284,table,tempctrl,Panasonic KT4H,절연 저항,500V DC 10MΩ 이상,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T285,table,tempctrl,Panasonic KT4H,내전압,입력 단자 - 전원 단자 간 / 출력 단자 - 전원 단자 간 1.5kV AC 1분간,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T286,table,tempctrl,Panasonic KT4H,오동작 진동,10~55Hz 편진폭 0.35mm(각 방향 10분간)(120ms 소인),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T287,table,tempctrl,Panasonic KT4H,내구 진동,10~55Hz 편진폭 0.75mm(각 방향 1시간)(120ms 소인),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T288,table,tempctrl,Panasonic KT4H,오동작 충격,"X, Y, Z 각 방향 5회 98m/s2",,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T289,table,tempctrl,Panasonic KT4H,내구 충격,"X, Y, Z 각 방향 5회 294m/s2",,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T290,table,tempctrl,Panasonic KT4H,사용 주위 온도,0~+50℃,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T291,table,tempctrl,Panasonic KT4H,사용 주위 습도,35~85％RH(결로되지 않을 것),,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T292,table,tempctrl,Panasonic KT4H,질량,약 120g,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T293,table,tempctrl,Panasonic KT4H,방수성,"IP66(단, 패널 표면만 : 고무 패킹 사용 시)",,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T294,table,tempctrl,Panasonic KT4H,표시부 문자 크기,PV : 12mm SV : 6mm,,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T295,table,tempctrl,Panasonic KT4H,통신 속도,"2400, 4800, 9600, 19200bps 중 하나를 키 조작으로 선택",,ko,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h
+T296,table,loadcell,Omega LCMHD,풀 스케일 편차,0.003 in,,ko,https://kr.omega.com/pptst/LCMHD.html
+T297,table,loadcell,Omega LCMHD,입력 저항,350 ± 10 Ω,,ko,https://kr.omega.com/pptst/LCMHD.html
+T298,table,loadcell,Omega LCMHD,상호 교환 가능성,0.0025,,ko,https://kr.omega.com/pptst/LCMHD.html
+T299,table,loadcell,Omega LCMHD,"작동 온도, 최대",121 °C,,ko,https://kr.omega.com/pptst/LCMHD.html
+T300,table,loadcell,Omega LCMHD,최소 작동 온도,-54 °C,,ko,https://kr.omega.com/pptst/LCMHD.html
+T301,table,loadcell,Omega LCMHD,출력 저항,350 ± 10 Ω,,ko,https://kr.omega.com/pptst/LCMHD.html
+T302,table,loadcell,Omega LCMHD,"공정 온도, 최대",71 °C,,ko,https://kr.omega.com/pptst/LCMHD.html
+T303,table,loadcell,Omega LCMHD,최소 공정 온도,16 °C,,ko,https://kr.omega.com/pptst/LCMHD.html
+T304,table,loadcell,Omega LCMHD,안전 과부하,150% FS,,ko,https://kr.omega.com/pptst/LCMHD.html
+T305,table,loadcell,Omega LCMHD,공급 전력 참고,"10 Vdc, 최대 15 Vdc",,ko,https://kr.omega.com/pptst/LCMHD.html
+T306,table,loadcell,Omega LCMHD,공급 전압,10 Vdc,,ko,https://kr.omega.com/pptst/LCMHD.html
+T307,table,loadcell,Omega LCMHD,열적 스팬 효과,0.0036% FSO/°C,,ko,https://kr.omega.com/pptst/LCMHD.html
+T308,table,loadcell,Omega LCMHD,열 영점 효과,0.0036% FSO/°C,,ko,https://kr.omega.com/pptst/LCMHD.html
+T309,table,loadcell,Omega LCMHD,영점/밸런스 오차,± 1%,,ko,https://kr.omega.com/pptst/LCMHD.html
+T310,table,loadcell,AEP TCA 5kg,Nominal Load,5 kg,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T311,table,loadcell,AEP TCA 5kg,Nominal Sensitivity,2 mV/V,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T312,table,loadcell,AEP TCA 5kg,Sensitivity Tolerance,≤ ± 0.1%,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T313,table,loadcell,AEP TCA 5kg,Temperature Effect (10 °C) a) on zero,≤ ± 0.025 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T314,table,loadcell,AEP TCA 5kg,Temperature Effect (10 °C) b) on sensitivity,≤ ± 0.021 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T315,table,loadcell,AEP TCA 5kg,Linearity,≤ ± 0.03 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T316,table,loadcell,AEP TCA 5kg,Hysteresis,≤ ± 0.03 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T317,table,loadcell,AEP TCA 5kg,Repeatability,≤ ± 0.01 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T318,table,loadcell,AEP TCA 5kg,Input Resistance,440 ± 20 Ω,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T319,table,loadcell,AEP TCA 5kg,Output Resistance,350 ± 2 Ω,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T320,table,loadcell,AEP TCA 5kg,Insulation Resistance,>5 GΩ,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T321,table,loadcell,AEP TCA 5kg,Zero Balance,≤ ± 1 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T322,table,loadcell,AEP TCA 5kg,Recommended Supply Voltage,10 V,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T323,table,loadcell,AEP TCA 5kg,Nominal Supply Voltage,1-15 V,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T324,table,loadcell,AEP TCA 5kg,Maximum Supply Voltage,18 V,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T325,table,loadcell,AEP TCA 5kg,a) service load,120%,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T326,table,loadcell,AEP TCA 5kg,b) max permissible load,150%,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T327,table,loadcell,AEP TCA 5kg,c) breaking load,>300 %,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T328,table,loadcell,AEP TCA 5kg,d) max transverse load,50%,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T329,table,loadcell,AEP TCA 5kg,e) max permissible dynamic load,50%,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T330,table,loadcell,AEP TCA 5kg,Displacement At Nominal Load,~ 0.3 mm,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T331,table,loadcell,AEP TCA 5kg,Reference Temperature,+23 °C,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T332,table,loadcell,AEP TCA 5kg,Temperature Nominal Range,-10 / +40 °C,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T333,table,loadcell,AEP TCA 5kg,Service Temperature,-20 / +70 °C,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T334,table,loadcell,AEP TCA 5kg,Storage Temperature,-20 / +80 °C,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T335,table,loadcell,AEP TCA 5kg,Weight,~ 0.3 kg,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T336,table,loadcell,AEP TCA 5kg,Protection Class (En 60529),IP20,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T337,table,loadcell,AEP TCA 5kg,Cable Length,3 m,,en,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html
+T338,table,inverter,HanSeo HSDP-500KW,Product Warranty (Min),2 years,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T339,table,inverter,HanSeo HSDP-500KW,Max. DC Voltage,850 V,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T340,table,inverter,HanSeo HSDP-500KW,Rated DC Voltage,600 V,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T341,table,inverter,HanSeo HSDP-500KW,Rated DC Current,833 A,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T342,table,inverter,HanSeo HSDP-500KW,Nominal AC Power,500 kW,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T343,table,inverter,HanSeo HSDP-500KW,Output AC Voltage Range,220~480 V,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T344,table,inverter,HanSeo HSDP-500KW,Nominal AC Voltage,"220, 400, 480 V",,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T345,table,inverter,HanSeo HSDP-500KW,Rated AC Voltage,380 V,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T346,table,inverter,HanSeo HSDP-500KW,Rated AC Current,757.5 A,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T347,table,inverter,HanSeo HSDP-500KW,Frequency Range,59.95-60.05 Hz,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T348,table,inverter,HanSeo HSDP-500KW,Frequency,"50, 60 Hz",,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T349,table,inverter,HanSeo HSDP-500KW,Distortion (THD),< 2 %,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T350,table,inverter,HanSeo HSDP-500KW,No of feed-in phases,3,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T351,table,inverter,HanSeo HSDP-500KW,Max. Efficiency,93 %,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T352,table,inverter,HanSeo HSDP-500KW,Dimensions (H/W/D),2000x1600x1600 mm,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T353,table,inverter,HanSeo HSDP-500KW,Weight,3200 kg,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T354,table,inverter,HanSeo HSDP-500KW,Noise Level,< 60 dB(A),,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T355,table,inverter,HanSeo HSDP-500KW,Operating Temperature,-15 ~ +50 ℃,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T356,table,inverter,HanSeo HSDP-500KW,Protection Class,IP20,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T357,table,inverter,HanSeo HSDP-500KW,Humidity,0-90 %,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T358,table,inverter,HanSeo HSDP-500KW,Max. Altitude,2500 m,,en,https://www.enfsolar.com/pv/inverter-datasheet/12784
+T359,table,fan,NZXT F120 RGB,크기 (길이 x 너비 x 높이),120 x 120 x 25 mm,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T360,table,fan,NZXT F120 RGB,무게,190 g,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T361,table,fan,NZXT F120 RGB,속도,"2,400 ± 240 RPM",,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T362,table,fan,NZXT F120 RGB,풍량,70.67 CFM,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T363,table,fan,NZXT F120 RGB,정압,3.7 mmH₂O,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T364,table,fan,NZXT F120 RGB,소음 수준,33.05 dBA,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T365,table,fan,NZXT F120 RGB,팬 소비 전력,"12 V DC, 0.24 A, 2.88 W",,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T366,table,fan,NZXT F120 RGB,라이팅 소비 전력,"5 V DC, 0.3 A, 1.5 W",,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T367,table,fan,NZXT F120 RGB,수명,"60,000시간",,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T368,table,fan,NZXT F120 RGB,블레이드 수,9,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T369,table,fan,NZXT F120 RGB,LED 수량,8 LEDs,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T370,table,fan,NZXT F120 RGB,케이블 길이,2 x 600 mm,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T371,table,fan,NZXT F120 RGB,보증,5년,,ko,https://nzxt.com/ko-intl/products/f120-rgb?market=intl
+T372,table,fan,Same Sky CFM-A225B-125-398,Air Flow (CFM),87.18,CFM,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T373,table,fan,Same Sky CFM-A225B-125-398,Air Flow (m³/min),2.469,m³/min,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T374,table,fan,Same Sky CFM-A225B-125-398,Rated Speed (RPM),2500,RPM,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T375,table,fan,Same Sky CFM-A225B-125-398,Static Pressure (inH2O),0.13,inH2O,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T376,table,fan,Same Sky CFM-A225B-125-398,Noise (dBA),42.7,dBA,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T377,table,fan,Same Sky CFM-A225B-125-398,Voltage Rating (Vdc),12,Vdc,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T378,table,fan,Same Sky CFM-A225B-125-398,Max Input Current (mA),410,mA,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T379,table,fan,Same Sky CFM-A225B-125-398,Dimensions LxWxH (mm),120 x 120 x 25,mm,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+T380,table,fan,Same Sky CFM-A225B-125-398,Operating Temp Range (°C),-10 ~ 70,°C,en,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398
+C001,catalog,bearing,Timken 6000,Bore d,10,mm,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C002,catalog,bearing,Timken 6000,O.D. D,26,mm,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C003,catalog,bearing,Timken 6000,Width B,8,mm,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C004,catalog,bearing,Timken 6000,Radius Rs min,0.3,mm,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C005,catalog,bearing,Timken 6000,D2 max,29.2,mm,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C006,catalog,bearing,Timken 6000,f max,0.70,mm,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C007,catalog,bearing,Timken 6000,Dynamic load rating Cr,4.60,kN,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C008,catalog,bearing,Timken 6000,Static load rating C0r,2.00,kN,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C009,catalog,bearing,Timken 6000,Reference speed Grease,26000,RPM,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C010,catalog,bearing,Timken 6000,Reference speed Oil,38000,RPM,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C011,catalog,bearing,Timken 6000,Weight,0.020,kg,en,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf
+C012,catalog,stepper,Oriental Motor PK296-01AA,Holding Torque oz-in,440,oz-in,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C013,catalog,stepper,Oriental Motor PK296-01AA,Holding Torque N·m,3.1,N·m,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C014,catalog,stepper,Oriental Motor PK296-01AA,Current per Phase,1.4,A/phase,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C015,catalog,stepper,Oriental Motor PK296-01AA,Voltage,6.2,VDC,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C016,catalog,stepper,Oriental Motor PK296-01AA,Resistance per Phase,4.4,Ω/phase,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C017,catalog,stepper,Oriental Motor PK296-01AA,Inductance,30.8,mH/phase,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C018,catalog,stepper,Oriental Motor PK296-01AA,Rotor Inertia J oz-in²,7.7,oz-in²,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C019,catalog,stepper,Oriental Motor PK296-01AA,Rotor Inertia J kg·m²,1400×10⁻⁷,kg·m²,en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C020,catalog,stepper,Oriental Motor PK296-01AA,L1 inch (mm),2.60 (66),inch (mm),en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C021,catalog,stepper,Oriental Motor PK296-01AA,Weight lb. (kg),3.7 (1.7),lb. (kg),en,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf
+C022,catalog,pressure,Danfoss MBS 3000,"Accuracy (incl. non-linearity, hysteresis and repeatability)",≤ ± 0.5% FS (typ.),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C023,catalog,pressure,Danfoss MBS 3000,"Accuracy (incl. non-linearity, hysteresis and repeatability)",≤ ± 1% FS (max.),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C024,catalog,pressure,Danfoss MBS 3000,Non-linearity BFSL (conformity),≤ ± 0.2% FS,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C025,catalog,pressure,Danfoss MBS 3000,Hysteresis and repeatability,≤ ± 0.1% FS,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C026,catalog,pressure,Danfoss MBS 3000,Thermal zero point shift,≤ ± 0.1% FS / 10K (typ.),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C027,catalog,pressure,Danfoss MBS 3000,Thermal zero point shift,≤ ± 0.2% FS / 10K (max.),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C028,catalog,pressure,Danfoss MBS 3000,Thermal sensitivity (span) shift,≤ ± 0.1% FS / 10K (typ.),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C029,catalog,pressure,Danfoss MBS 3000,Thermal sensitivity (span) shift,≤ ± 0.2% FS / 10K (max.),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C030,catalog,pressure,Danfoss MBS 3000,Response time: Liquids with viscosity < 100 cSt,< 4 ms,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C031,catalog,pressure,Danfoss MBS 3000,Overload pressure (static),6 × FS (max. 1500 bar),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C032,catalog,pressure,Danfoss MBS 3000,Burst pressure,6 × FS (max. 2000 bar),,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C033,catalog,pressure,Danfoss MBS 3000,Power-up time,< 50 ms,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C034,catalog,pressure,Danfoss MBS 3000,"Durability, P: 10 – 90% FS",> 10 × 10⁶ cycles,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C035,catalog,pressure,Danfoss MBS 3000,MTTFd - Calculation based on the SN 29500,> 100 years,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C036,catalog,pressure,Danfoss MBS 3000,Nom. output signal (short-circuit protected),4 – 20 mA,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C037,catalog,pressure,Danfoss MBS 3000,"Supply voltage [UB], polarity protected",9 – 32 V DC,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C038,catalog,pressure,Danfoss MBS 3000,Supply voltage dependency,< 0.1% FS / 10 V,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C039,catalog,pressure,Danfoss MBS 3000,Output limitation,22.4 mA,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C040,catalog,pressure,Danfoss MBS 3000,Load [RL] (load connected to 0 V),RL ≤ (UB- 9 V) / 0.02 A,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C041,catalog,pressure,Danfoss MBS 3000,Sensor operating temperature Normal,-40 – 85 °C,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C042,catalog,pressure,Danfoss MBS 3000,Sensor operating temperature ATEX Zone 2,-20 - 85°C,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C043,catalog,pressure,Danfoss MBS 3000,Media temperature range,-40 – 85 °C,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C044,catalog,pressure,Danfoss MBS 3000,Compensated temperature range,0 – 80 °C,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C045,catalog,pressure,Danfoss MBS 3000,Transport/storage temperature range,-50 – 85 °C,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C046,catalog,pressure,Danfoss MBS 3000,Insulation resistance,> 100 MΩ at 500 V DC,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C047,catalog,pressure,Danfoss MBS 3000,Vibration stability Sinusoidal,"15.9 mm-pp, 5 Hz – 25 Hz",,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C048,catalog,pressure,Danfoss MBS 3000,Vibration stability Sinusoidal,"20 g, 25 Hz – 2 kHz",,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C049,catalog,pressure,Danfoss MBS 3000,Vibration stability Random,"7.5 grms , 5 Hz – 1 kHz",,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C050,catalog,pressure,Danfoss MBS 3000,Shock resistance Shock,500 g / 1 ms,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C051,catalog,pressure,Danfoss MBS 3000,Shock resistance Free fall,1 m,,en,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf
+C052,catalog,pressure,Reotemp TSTDS,Output Signal,"4-20mA, 3-wire (standard)",,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C053,catalog,pressure,Reotemp TSTDS,Output Signal,"0-5V, 0-10V, 1-6V (3-wire)",,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C054,catalog,pressure,Reotemp TSTDS,Pressure Ranges,"Vacuum, Compound, Pressure to 7,500psi",,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C055,catalog,pressure,Reotemp TSTDS,Proof Pressure 0/30 - 0/300 psi,3 x range,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C056,catalog,pressure,Reotemp TSTDS,Burst Pressure 0/30 - 0/300 psi,10 x range,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C057,catalog,pressure,Reotemp TSTDS,"Proof Pressure 0/500 - 0/7,500 psi",2.5 x range,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C058,catalog,pressure,Reotemp TSTDS,"Burst Pressure 0/500 - 0/7,500 psi",4 x range,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C059,catalog,pressure,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C060,catalog,pressure,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C061,catalog,pressure,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C062,catalog,pressure,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C063,catalog,pressure,Reotemp TSTDS,Temperature Media,-13 to 185°F,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C064,catalog,pressure,Reotemp TSTDS,Temperature Ambient,-13 to 185°F,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C065,catalog,pressure,Reotemp TSTDS,Weight,Approximately 6.7 oz,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C066,catalog,pressure,Reotemp TSTDS,Environmental Rating,IP67,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C067,catalog,pressure,Reotemp TSTDS,Switching Output,2 Transistors PNP,,en,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf
+C068,catalog,pump,Pedrollo F4-32/160B,Speed n,1750 min-1,,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C069,catalog,pump,Pedrollo F4-32/160B,Manometric suction head,up to 7 m,,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C070,catalog,pump,Pedrollo F4-32/160B,Liquid temperature,between -10 °C and +90 °C,,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C071,catalog,pump,Pedrollo F4-32/160B,Ambient temperature,between -10 °C and +40 °C,,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C072,catalog,pump,Pedrollo F4-32/160B,Maximum pressure in the pump body,10 bar (PN10),,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C073,catalog,pump,Pedrollo F4-32/160B,Protection,IP55,,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C074,catalog,pump,Pedrollo F4-32/160B,POWER (P2) kW,0.37,kW,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C075,catalog,pump,Pedrollo F4-32/160B,POWER (P2) HP,0.5,HP,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C076,catalog,pump,Pedrollo F4-32/160B,Q l/min,50 – 200,l/min,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C077,catalog,pump,Pedrollo F4-32/160B,H m,7.5 – 4.5,m,en,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf
+C078,catalog,pump,KSB MegaCPK,Flow rate Q [m3/h] 50 Hz,≤ 3300,m3/h,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C079,catalog,pump,KSB MegaCPK,Head H [m] 50 Hz,≤ 162,m,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C080,catalog,pump,KSB MegaCPK,Fluid temperature Tmin. [°C],≥ -40,°C,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C081,catalog,pump,KSB MegaCPK,Fluid temperature Tmax. [°C],≤ +400,°C,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C082,catalog,pump,KSB MegaCPK,Operating pressure p [bar],≤ 40,bar,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C083,catalog,pump,KSB MegaCPK,Flow rate Q [m3/h] 60 Hz,≤ 2700,m3/h,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C084,catalog,pump,KSB MegaCPK,Head H [m] 60 Hz,≤ 233,m,en,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF
+C085,catalog,hose,Danfoss GH194-04,Operating temperature,-40°C to +150°C (-40°F to +302°F),,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C086,catalog,hose,Danfoss GH194-04,Hose I.D. (nominal) mm,"6,4",mm,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C087,catalog,hose,Danfoss GH194-04,Hose I.D. (nominal) in,0.25,in,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C088,catalog,hose,Danfoss GH194-04,Hose O.D. mm,"13,5",mm,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C089,catalog,hose,Danfoss GH194-04,Hose O.D. in,0.53,in,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C090,catalog,hose,Danfoss GH194-04,Working Pressure bar,225,bar,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C091,catalog,hose,Danfoss GH194-04,Working Pressure psi,"3,250",psi,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C092,catalog,hose,Danfoss GH194-04,Min. Burst Pressure bar,900,bar,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C093,catalog,hose,Danfoss GH194-04,Min. Burst Pressure psi,"13,000",psi,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C094,catalog,hose,Danfoss GH194-04,Min. Bend Radius mm,"100,0",mm,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C095,catalog,hose,Danfoss GH194-04,Min. Bend Radius in,3.94,in,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C096,catalog,hose,Danfoss GH194-04,Weight kg/m,"0,25",kg/m,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C097,catalog,hose,Danfoss GH194-04,Weight lbs/ft,0.17,lbs/ft,en,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf
+C098,catalog,hose,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C099,catalog,hose,Semperit 1SN DN6,Nominal mm,6,mm,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C100,catalog,hose,Semperit 1SN DN6,Nominal inch,1/4,inch,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C101,catalog,hose,Semperit 1SN DN6,Internal-Ø mm,6.6,mm,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C102,catalog,hose,Semperit 1SN DN6,Internal-Ø inch,0.26,inch,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C103,catalog,hose,Semperit 1SN DN6,Braid-Ø mm,10.8,mm,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C104,catalog,hose,Semperit 1SN DN6,Braid-Ø inch,0.43,inch,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C105,catalog,hose,Semperit 1SN DN6,External-Ø mm,12.9,mm,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C106,catalog,hose,Semperit 1SN DN6,External-Ø inch,0.51,inch,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C107,catalog,hose,Semperit 1SN DN6,Work. pressure (max.) bar,225,bar,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C108,catalog,hose,Semperit 1SN DN6,Work. pressure (max.) psi,3265,psi,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C109,catalog,hose,Semperit 1SN DN6,Min. burst pressure psi,13060,psi,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C110,catalog,hose,Semperit 1SN DN6,Bending radius (min.) mm,100,mm,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C111,catalog,hose,Semperit 1SN DN6,Bending radius (min.) inch,3.9,inch,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C112,catalog,hose,Semperit 1SN DN6,Weight approx. lbs/ft,0.12,lbs/ft,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C113,catalog,hose,Semperit 1SN DN6,Weight approx. kg/m,0.18,kg/m,en,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf
+C114,catalog,gearhead,DieQua PD040,Maximum Backlash in Arc Minutes 1 Stage,15,Arc Minutes,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C115,catalog,gearhead,DieQua PD040,Maximum Backlash in Arc Minutes 2 Stages,25,Arc Minutes,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C116,catalog,gearhead,DieQua PD040,Efficiency % - Full Load 1 Stage,96,%,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C117,catalog,gearhead,DieQua PD040,Efficiency % - Full Load 2 Stages,94,%,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C118,catalog,gearhead,DieQua PD040,Rated Input Speed in RPM Continuous,3000,RPM,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C119,catalog,gearhead,DieQua PD040,Rated Input Speed in RPM Intermittent,6000,RPM,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C120,catalog,gearhead,DieQua PD040,Operating Temperature,-25C to +90C,,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C121,catalog,gearhead,DieQua PD040,Protection,IP64,,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C122,catalog,gearhead,DieQua PD040,Running Noise,70 dB(A),,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C123,catalog,gearhead,DieQua PD040,Life Rating,"20,000 hours",,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C124,catalog,gearhead,DieQua PD040,Torsional Rigidity Nm/arc min 1 Stage,0.4,Nm/arc min,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C125,catalog,gearhead,DieQua PD040,Torsional Rigidity Nm/arc min 2 Stages,0.5,Nm/arc min,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C126,catalog,gearhead,DieQua PD040,Approximate Weight in kg 1 Stage,0.3,kg,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C127,catalog,gearhead,DieQua PD040,Approximate Weight in kg 2 Stages,0.4,kg,en,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf
+C128,catalog,gearhead,Delta PS062-C,Rated Output Torque (Ratio 5),48,N-m,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C129,catalog,gearhead,Delta PS062-C,Rated Output Torque (Ratio 10),43,N-m,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C130,catalog,gearhead,Delta PS062-C,Max. Acceleration Torque,1.8 Times of Rated Output Torque,N-m,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C131,catalog,gearhead,Delta PS062-C,Max. Output Torque,3 Times of Rated Output Torque,N-m,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C132,catalog,gearhead,Delta PS062-C,Rated Input Speed,"3,000",rpm,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C133,catalog,gearhead,Delta PS062-C,Max. Input Speed,"6,000",rpm,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C134,catalog,gearhead,Delta PS062-C,Backlash,≤3,arcmin,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C135,catalog,gearhead,Delta PS062-C,Torsional Rigidity,6,N-m / arcmin,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C136,catalog,gearhead,Delta PS062-C,Max. Radial Force,"1,180",N,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C137,catalog,gearhead,Delta PS062-C,Max. Axial Force,590,N,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C138,catalog,gearhead,Delta PS062-C,Service Life,"S5 Cycle Operation: >30,000 (S1 Continuous Operation: >15,000 hrs)",hr,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C139,catalog,gearhead,Delta PS062-C,Efficiency,≥97,%,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C140,catalog,gearhead,Delta PS062-C,Operating Temperature,– 25˚C ~ +90˚C,,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C141,catalog,gearhead,Delta PS062-C,Protection Class,IP65,,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C142,catalog,gearhead,Delta PS062-C,Noise Level,≤58,dB,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C143,catalog,gearhead,Delta PS062-C,Weight,1.35,kg,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C144,catalog,gearhead,Delta PS062-C,Mass Moment of Inertia (Ratio 5),0.13,kg.cm2,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C145,catalog,gearhead,Delta PS062-C,Mass Moment of Inertia (Ratio 10),0.13,kg.cm2,en,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf
+C146,catalog,actuator,Thomson Electrak 1 S12-09A04,"Maximum load, dynamic / static",110 / 1300,N,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C147,catalog,actuator,Thomson Electrak 1 S12-09A04,"Speed, at no load / at maximum load",75 / 52,mm/s,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C148,catalog,actuator,Thomson Electrak 1 S12-09A04,Available input voltages,"12, 24, 36",Vdc,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C149,catalog,actuator,Thomson Electrak 1 S12-09A04,Standard stroke lengths,"1, 2, 3, 4, 5, 6",inch,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C150,catalog,actuator,Thomson Electrak 1 S12-09A04,Operating temperature limits,-25 – +65,°C,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C151,catalog,actuator,Thomson Electrak 1 S12-09A04,Full load duty cycle @ 25 °C,25,%,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C152,catalog,actuator,Thomson Electrak 1 S12-09A04,"End play, maximum","0,9",mm,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C153,catalog,actuator,Thomson Electrak 1 S12-09A04,Restraining torque,"2,3",Nm,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C154,catalog,actuator,Thomson Electrak 1 S12-09A04,Lead cross section,1,mm2,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C155,catalog,actuator,Thomson Electrak 1 S12-09A04,Lead length,110,mm,en,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf
+C156,catalog,actuator,Concentric LD,Nominal stroke lengths,"2” [50mm], 4” [100mm], 6” [150mm], 8” [200mm], 10” [250mm], 12” [300mm]",,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C157,catalog,actuator,Concentric LD,Input voltage,"12VDC, 24VDC",,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C158,catalog,actuator,Concentric LD,Standard gear ratio,20:1 [other ratios available],,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C159,catalog,actuator,Concentric LD,Dynamic load range,34 lbs. [150 Newtons] –to- 225 lbs. [1000 Newtons],,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C160,catalog,actuator,Concentric LD,Maximum static load,"562 lbs. [2,500 Newtons]",,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C161,catalog,actuator,Concentric LD,Maximum current draw,3.2 Amps @ 12 VDC,,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C162,catalog,actuator,Concentric LD,Speed at no load,0.28 in/sec [7 mm/sec] –to- 1.73 in/sec [43.9 mm/sec],,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C163,catalog,actuator,Concentric LD,Speed at full load,0.22 in/sec [5.5 mm/sec] –to- 1.44 in/sec [36.5 mm/sec],,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C164,catalog,actuator,Concentric LD,Mounting hole diameter (both ends),1/4” [6.4mm],,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C165,catalog,actuator,Concentric LD,Duty cycle,25% or 1 min continuous operation in 4 min.,,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C166,catalog,actuator,Concentric LD,Working temperature,-13F [-25C] to +149F [+65C],,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C167,catalog,actuator,Concentric LD,IP rating,IP65,,en,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf
+C168,catalog,solenoid,Danfoss EV220S 10,Ambient temperature [°C],Up to 50°C,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C169,catalog,solenoid,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C170,catalog,solenoid,Danfoss EV220S 10,Min. Opening differential pressure [bar] DN10,0.2 bar,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C171,catalog,solenoid,Danfoss EV220S 10,Max. Opening differential pressure [bar],10 bar,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C172,catalog,solenoid,Danfoss EV220S 10,Max. working pressure [bar],10 bar,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C173,catalog,solenoid,Danfoss EV220S 10,Max. test pressure [bar],15 bar,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C174,catalog,solenoid,Danfoss EV220S 10,Viscosity [cSt],Max. 50 cSt,,en,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf
+C175,catalog,solenoid,SMC LVM07R6,Operating pressure range,−75 kPa to 0.1 MPa,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C176,catalog,solenoid,SMC LVM07R6,Orifice diameter,0.8 mm,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C177,catalog,solenoid,SMC LVM07R6,Response time,10 ms or less,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C178,catalog,solenoid,SMC LVM07R6,Proof pressure,0.15 MPa,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C179,catalog,solenoid,SMC LVM07R6,Ambient Temperature,0 to 50°C,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C180,catalog,solenoid,SMC LVM07R6,Fluid Temperature,0 to 50°C (No Freezing),,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C181,catalog,solenoid,SMC LVM07R6,Valve chamber volume,8 µL,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C182,catalog,solenoid,SMC LVM07R6,Enclosure,IP40 or equivalent,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C183,catalog,solenoid,SMC LVM07R6,Weight,7 g,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C184,catalog,solenoid,SMC LVM07R6,Rated Voltage,"12, 24 VDC",,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C185,catalog,solenoid,SMC LVM07R6,Voltage fluctuation,±10% of rated voltage,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C186,catalog,solenoid,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C187,catalog,solenoid,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C188,catalog,solenoid,SMC LVM07R6,Power Consumption With power saving Holding,0.8 W,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C189,catalog,solenoid,SMC LVM07R6,Coil switching noise,50 dB,,en,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf
+C190,catalog,proximity,Autonics PRDT08-2,검출면 지름,Ø 8 mm,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C191,catalog,proximity,Autonics PRDT08-2,검출거리,2 mm,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C192,catalog,proximity,Autonics PRDT08-2,설정거리,0 ~ 1.4 mm,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C193,catalog,proximity,Autonics PRDT08-2,응차거리,≤ 검출거리의 15 %,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C194,catalog,proximity,Autonics PRDT08-2,표준 검출체: 철,8 × 8 × 1 mm,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C195,catalog,proximity,Autonics PRDT08-2,응답주파수,1 kHz,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C196,catalog,proximity,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C197,catalog,proximity,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C198,catalog,proximity,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C199,catalog,proximity,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C200,catalog,proximity,Autonics PRDT08-2,전원전압,"12-24 VDC (ripple P-P: ≤ 10 %), 사용 전압 범위: 10-30 VDC",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C201,catalog,proximity,Autonics PRDT08-2,누설전류,검출면 Ø 8mm: ≤ 0.8 mA,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C202,catalog,proximity,Autonics PRDT08-2,제어출력,2 ~ 100 mA,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C203,catalog,proximity,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C204,catalog,proximity,Autonics PRDT08-2,절연저항,≥ 50 MΩ (500 VDC megger),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C205,catalog,proximity,Autonics PRDT08-2,내전압,"1,000 VAC 50/60 Hz에서 1분간 (전단자와 케이스간)",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C206,catalog,proximity,Autonics PRDT08-2,내진동,"10 ~ 55 Hz (주기 1분간) 복진폭 1 mm X, Y, Z 각 방향 2시간",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C207,catalog,proximity,Autonics PRDT08-2,내충격,"500 m/s² (≈ 50 G) X, Y, Z 각 방향 3회",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C208,catalog,proximity,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C209,catalog,proximity,Autonics PRDT08-2,사용 주위 습도,"35 ~ 95 %RH, 보관 시: 35 ~ 95 %RH (결빙 또는 결로되지 않을 것)",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C210,catalog,proximity,Autonics PRDT08-2,보호구조,IP67 (IEC 규격),,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C211,catalog,proximity,Autonics PRDT08-2,배선 사양,"검출면 Ø 8 mm: Ø 3.5 mm, 2심",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C212,catalog,proximity,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절연체 외경: Ø 1 mm",,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C213,catalog,proximity,Autonics PRDT08-2,커넥터 사양,M12 커넥터,,ko,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf
+C214,catalog,smps,Suntronix MSF200-S 3R3,INPUT Current Typ. 110V,3.4A,,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C215,catalog,smps,Suntronix MSF200-S 3R3,Efficiency Typ.,75% Typ,,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C216,catalog,smps,Suntronix MSF200-S 3R3,Inrush Current Typ. 110V,"15 (Ta=25℃, Cold Start)",A,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C217,catalog,smps,Suntronix MSF200-S 3R3,Inrush Current Typ. 220V,"30 (Ta=25℃, Cold Start)",A,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C218,catalog,smps,Suntronix MSF200-S 3R3,Leakage Current Max. 110V,3.5,mA,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C219,catalog,smps,Suntronix MSF200-S 3R3,Leakage Current Max. 220V,3.5,mA,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C220,catalog,smps,Suntronix MSF200-S 3R3,OUTPUT Norminal Voltage,3.3,V,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C221,catalog,smps,Suntronix MSF200-S 3R3,Setting Voltage Range,3.0~3.6,V,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C222,catalog,smps,Suntronix MSF200-S 3R3,OUTPUT Current,40,A,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C223,catalog,smps,Suntronix MSF200-S 3R3,Line Regulations,25,mV,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C224,catalog,smps,Suntronix MSF200-S 3R3,Load Regulations,50,mV,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C225,catalog,smps,Suntronix MSF200-S 3R3,Temperature Drift,50,mV,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C226,catalog,smps,Suntronix MSF200-S 3R3,Ripple Max.,50,mV,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C227,catalog,smps,Suntronix MSF200-S 3R3,Ripple & Noise Max.,100,mV,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C228,catalog,smps,Suntronix MSF200-S 3R3,Turn-on Time Typ.,"800 max (AC IN 110V, Io=100%)",ms,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C229,catalog,smps,Suntronix MSF200-S 3R3,Hold-up Time Typ.,"15 typ (AC IN 110V, Io=100%)",ms,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C230,catalog,smps,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C231,catalog,smps,Suntronix MSF200-S 3R3,Over Current Protection,Works at over 110% of rating and recovers automatically,A,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C232,catalog,smps,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C233,catalog,smps,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C234,catalog,smps,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C235,catalog,smps,Suntronix MSF200-S 3R3,Operating temp. & Humidity,"- 10 ~ 50℃, 20 ~ 90% RH (Non Condensing)",,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C236,catalog,smps,Suntronix MSF200-S 3R3,Storage temp. & Humidity,"- 20 ~ 75℃, 20 ~ 90% RH (Non Condensing)",,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C237,catalog,smps,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C238,catalog,smps,Suntronix MSF200-S 3R3,Size(WxHxD) / Weight,97 X 54 X 200 / 1000,mm / g,en,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf
+C239,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,깊이,125 mm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C240,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,깊이 (인치),4.9212 inch,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C241,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,높이,130 mm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C242,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,높이 (인치),5.1181 inch,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C243,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,너비,32 mm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C244,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,폭 (인치),1.2598 inch,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C245,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,순중량,650 g,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C246,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,보관 온도,-40 °C...85 °C,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C247,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,작동 온도,-25 °C...70 °C,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C248,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,작동 온도에서 습도,"5 ~ 95%, 응결 없음",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C249,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,개시,≥ -40 °C,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C250,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,AC 입력 전압 범위,85…277 V AC,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C251,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,권장 백업 퓨즈,"6 A, Char. B, 회로 차단기, 3 - 5 A Char. C, 회로 차단기",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C252,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,주파수 범위 AC,45…65 Hz,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C253,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,정격 입력 전압,100~240 V AC,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C254,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,DC 입력 전압 범위,80...370 V DC,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C255,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,유입 전류,최대 15 A,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C256,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,입력 전압 대비 전류 소비량 AC 입력 전압,230 V,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C257,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,입력 전압 대비 전류 소비량 AC 입력 전류,1 A,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C258,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,입력 전압 대비 전류 소비량 DC 입력 전압,120 V,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C259,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,입력 전압 대비 전류 소비량 DC 입력 전류,1.5 A,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C260,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"전력 소비, 공칭",81.4 VA,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C261,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,출력 전력,70 W,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C262,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,정격 출력 전압,5 V DC,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C263,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"잔류 리플, 브레이킹 스파이크","<50 mVss @ UNenn, Full Load",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C264,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,병렬 결선 옵션,"예, 최대 5",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C265,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"출력 전압, 최대",7 V,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C266,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"출력 전압, 최소",4.5 V,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C267,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,U의 경우 공칭 출력 전류공칭,14 A @ 60°C,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C268,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,연속 출력 전류 @ U공칭,"16,8 A @ 45°C, 10,5 A @ 70°C",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C269,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,AC 장애 브리징 시간 @ I공칭,최소 20 ms,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C270,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,효율성,86%,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C271,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,보호 등급,IP20,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C272,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,부하의 역전압으로부터 보호,> 7.5 V DC,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C273,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,전류 제한,> 120% IN,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C274,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,감소,> 60°C / 75% @ 70°C,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C275,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,역률 입력 일반,0.9,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C276,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,역률 주변 온도,25 °C,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C277,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"MTBF 작동 시간(시간), 최소",1400000 h,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C278,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,MTBF 듀티 사이클,100 %,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C279,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"누전 전류, 최대",3.5 mA,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C280,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,전원 손실(유휴 상태),1 W,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C281,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,전원 손실 (정격 부하),11.7 W,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C282,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,작동 고도,"3000m, 3000~6000m 정격감소, @ 6000m 75% 부하",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C283,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,오염 심각도,2,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C284,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,절연 전압 (입력 / 출력),4 kV,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C285,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,절연 전압 (입력 / 접지),3.5 kV,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C286,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,절연 전압 (출력 / 접지),0.5 kV,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C287,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,내충격성 IEC 60068-2-27,모든 방향에서 30 g,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C288,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,내진동성 IEC 60068-2-6,2.3 g,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C289,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,입력 단자대 수,L/N/PE의 경우 3,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C290,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,입력 스크류드라이버 블레이드,"0.8 x 4.0, PZ 1",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C291,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"케이블 직경 입력 (AWG), 최대",10 AWG,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C292,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"케이블 직경 (AWG) (입력), 최소",26 AWG,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C293,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"와이어 사이즈, 연선 (입력), 최대",4 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C294,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 플렉서블 (입력), 최소",0.22 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C295,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (입력), 최대",6 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C296,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (입력), 최소",0.18 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C297,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,조임 토크 (입력). 최소,0.5 Nm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C298,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,조임 토크 (입력). 최대,0.6 Nm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C299,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,출력 단자대 수,"8 (++,---,11,13,14)",,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C300,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"케이블 직경 (AWG) (출력), 최대",12 AWG,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C301,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"케이블 직경 (AWG) (출력), 최소",26 AWG,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C302,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 플렉서블 (출력), 최대",4 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C303,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 플렉서블 (출력), 최소",0.5 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C304,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (출력), 최대",6 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C305,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (출력), 최소",0.5 mm²,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C306,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"조임 토크 (출력), 최소",0.5 Nm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C307,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,"조임 토크 (출력), 최대",0.6 Nm,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C308,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,출력 스크류드라이버 블레이드,0.6 x 3.5,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C309,catalog,smps,Weidmüller PRO MAX 70W 5V 14A,접점 부하(NO 접점),최대 30 V DC / 1 A,,ko,https://datasheet.weidmueller.com/pdf/ko/1478210000
+C310,catalog,tempctrl,Hanyoung BR6,입력범위,-40.0 ~ 90.0 ℃,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C311,catalog,tempctrl,Hanyoung BR6,표시정도,± 1 % of FS ± 1 Digit,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C312,catalog,tempctrl,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 250 V a.c., 5 A (저항부하)",,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C313,catalog,tempctrl,Hanyoung BR6,제어출력 전압 펄스출력,10 - 15 V d.c. (부하저항 600 Ω 이상),,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C314,catalog,tempctrl,Hanyoung BR6,제어출력 전류 출력,4-20 mA d.c. (부하저항 600 Ω 이하),,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C315,catalog,tempctrl,Hanyoung BR6,사용주위온도,0 ~ 50 ℃,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C316,catalog,tempctrl,Hanyoung BR6,선간저항,1선당 10 Ω 이하,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C317,catalog,tempctrl,Hanyoung BR6,사용주위습도,"35 ~ 85 % RH (단, 결로되지 않을것)",,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C318,catalog,tempctrl,Hanyoung BR6,중량,110 g,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C319,catalog,tempctrl,Hanyoung BR6,AC 전원형 전원전압,100 - 240V~ 50/60Hz,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C320,catalog,tempctrl,Hanyoung BR6,DC 전원형 전원전압,"10 - 24V , Class2",,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C321,catalog,tempctrl,Hanyoung BR6,전압 변동률,전원 전압의 ±10%,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C322,catalog,tempctrl,Hanyoung BR6,AC 전원형 소비전력,10.0 VA 이하,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C323,catalog,tempctrl,Hanyoung BR6,DC 전원형 소비전력,2.0 VA 이하,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C324,catalog,tempctrl,Hanyoung BR6,센서 레인지(℃),－40.0 ~ 90.0,℃,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C325,catalog,tempctrl,Hanyoung BR6,센서 정도,± 1.5 ℃,,ko,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf
+C326,catalog,loadcell,A&D LCB03K003M,Capacity,3.059kg (30N),,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C327,catalog,loadcell,A&D LCB03K003M,Rated output,2mV/V±10%,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C328,catalog,loadcell,A&D LCB03K003M,Safe load limit,150% of R.C.,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C329,catalog,loadcell,A&D LCB03K003M,Combined error,0.02% of R.O.,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C330,catalog,loadcell,A&D LCB03K003M,Recommended excitation voltage,DC5 to 12V,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C331,catalog,loadcell,A&D LCB03K003M,Maximum excitation voltage,DC15V,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C332,catalog,loadcell,A&D LCB03K003M,Zero balance,±5% of R.O.,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C333,catalog,loadcell,A&D LCB03K003M,Input terminal resistance,420±30Ω,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C334,catalog,loadcell,A&D LCB03K003M,Output terminal resistance,350±5Ω,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C335,catalog,loadcell,A&D LCB03K003M,Insulation resistance,2000MΩ/DC50V(B/E),,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C336,catalog,loadcell,A&D LCB03K003M,Compensated temperature range,–10ºC to 40ºC,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C337,catalog,loadcell,A&D LCB03K003M,Temperature effect on Zero balance,0.023% of R.O./10ºC,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C338,catalog,loadcell,A&D LCB03K003M,Temperature effect on Span,0.014% of Load/10ºC Typ.,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C339,catalog,loadcell,A&D LCB03K003M,Cable diameter/length,ø3.5/0.4m (LCB03),,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C340,catalog,loadcell,A&D LCB03K003M,Maximum platform size,300×300mm (LCB03),,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C341,catalog,loadcell,A&D LCB03K003M,Dustproof/waterproof,IP54,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C342,catalog,loadcell,A&D LCB03K003M,Net Weight,0.23kg,,en,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf
+C343,catalog,inverter,Rockwell PowerFlex 527,정격 용량,100 - 120V: 0.4...1.1 kW / 0.5...1.5 Hp,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C344,catalog,inverter,Rockwell PowerFlex 527,정격 용량,200 - 240V: 0.4...15 kW / 0.5...20 Hp,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C345,catalog,inverter,Rockwell PowerFlex 527,정격 용량,380 - 480V: 0.4...22 kW / 0.5...30 Hp,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C346,catalog,inverter,Rockwell PowerFlex 527,정격 용량,525 - 600V: 0.4...22 kW / 0.5...30 Hp,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C347,catalog,inverter,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C348,catalog,inverter,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C349,catalog,inverter,Rockwell PowerFlex 527,단상 전압,100...120V / 200...240V,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C350,catalog,inverter,Rockwell PowerFlex 527,입력 사양 전압 오차,-15%/+10%,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C351,catalog,inverter,Rockwell PowerFlex 527,3상 전압,200...240V / 380...480V / 525...600V,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C352,catalog,inverter,Rockwell PowerFlex 527,입력 사양 주파수,50 ~ 60 Hz,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C353,catalog,inverter,Rockwell PowerFlex 527,논리 제어 순시 정전 보상,">0.5초, 보통 2초",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C354,catalog,inverter,Rockwell PowerFlex 527,최대 단락 정격,"100,000 암페어 대칭",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C355,catalog,inverter,Rockwell PowerFlex 527,간헐 전류,60초 동안 150%,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C356,catalog,inverter,Rockwell PowerFlex 527,최대 출력 주파수,590 Hz,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C357,catalog,inverter,Rockwell PowerFlex 527,입력 주파수 범위,47 ~ 63 Hz,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C358,catalog,inverter,Rockwell PowerFlex 527,주변 작동 온도 IP20,-20°C ~ 50°C (-4°F ~ 122°F),,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C359,catalog,inverter,Rockwell PowerFlex 527,주변 작동 온도 IP20 Zero Stacking,-20°C** ~ 45°C (-4°F ~ 113°F),,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C360,catalog,inverter,Rockwell PowerFlex 527,주변 작동 온도 IP20,"-20°C ~ 70°C (-4°F ~ 158°F), 정격전류 저하 시(제어 모듈 팬 키트 옵션 사용시)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C361,catalog,inverter,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C362,catalog,inverter,Rockwell PowerFlex 527,외함,IP20 NEMA/개방형,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C363,catalog,inverter,Rockwell PowerFlex 527,외함,IP30 NEMA/UL 타입 1(인입구 키트 사용 시),,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C364,catalog,inverter,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C365,catalog,inverter,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C366,catalog,inverter,Rockwell PowerFlex 527,제어 I/O,디지털 출력 2개,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C367,catalog,inverter,Rockwell PowerFlex 527,제어 I/O,아날로그 출력 1개(단방향 전압 또는 전류 1개),,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C368,catalog,inverter,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C369,catalog,inverter,Rockwell PowerFlex 527,캐리어 주파수,"2~8 kHz, 기본값은 4 kHz",,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C370,catalog,inverter,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C371,catalog,inverter,Rockwell PowerFlex 527,치수 mm(인치) 프레임 A,152 (5.98) H x 72 (2.83) W x 172 (6.77) D,mm(인치),ko,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf
+C372,catalog,inverter,Danfoss VACON 1000,입력 주파수,50/60 Hz (±5% transients),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C373,catalog,inverter,Danfoss VACON 1000,입력 전압 허용 한계,"IEC 610002-4에 따라 ±10% 정격, 최대 3%의 불균형",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C374,catalog,inverter,Danfoss VACON 1000,입력 전압 저하,"감소된 전력으로 연속 작동 트립 없이 -30% 정격, 70-90%의 전원 용량 감소",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C375,catalog,inverter,Danfoss VACON 1000,단락 회로 전류 정격(SCCR),"31.5 kA, 100 ms",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C376,catalog,inverter,Danfoss VACON 1000,입력 전류 THD,<5%(정격 부하 시),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C377,catalog,inverter,Danfoss VACON 1000,입력 전압 THD,<5%(정격 부하 시),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C378,catalog,inverter,Danfoss VACON 1000,출력 전류 THDi(1번째 49번째),정격 속도에서 <2%,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C379,catalog,inverter,Danfoss VACON 1000,출력 dU/dt,<3000 V/µs,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C380,catalog,inverter,Danfoss VACON 1000,역률,>0.96(정격 부하 시),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C381,catalog,inverter,Danfoss VACON 1000,시스템 효율,">98.5%(정격 부하 시, 변압기 제외)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C382,catalog,inverter,Danfoss VACON 1000,시스템 효율,">96.5%(정격 부하 시, 변압기 포함)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C383,catalog,inverter,Danfoss VACON 1000,출력 전압 범위,2.4–11 kV,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C384,catalog,inverter,Danfoss VACON 1000,출력 주파수 범위,"0–75 Hz(더 높은 주파수, 예를 들면 120 Hz 평가 가능)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C385,catalog,inverter,Danfoss VACON 1000,주파수 분해능,0.01 Hz,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C386,catalog,inverter,Danfoss VACON 1000,속도 제어 범위,"1–100%(폐쇄 루프 벡터 제어 포함), 5-100%(센서리스 벡터 제어 포함)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C387,catalog,inverter,Danfoss VACON 1000,정상 상태 속도 제어 정확도(정격 속도의 %),±0.01%(센서 정확도에 따라 다른 폐쇄 루프 벡터 제어),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C388,catalog,inverter,Danfoss VACON 1000,정상 상태 속도 제어 정확도(정격 속도의 %),±0.5%(센서리스 벡터 제어),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C389,catalog,inverter,Danfoss VACON 1000,가속/감속 시간,0 3000 s(구성 가능),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C390,catalog,inverter,Danfoss VACON 1000,회로 보호를 이용한 제어 전압,"1 230 VAC, 50 Hz; 1 220 VAC, 60 Hz",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C391,catalog,inverter,Danfoss VACON 1000,제어 전원,"단상 AC 120 240 V, 3상 AC 240 480 V, 용량 5 kVA (기타 전압 가능)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C392,catalog,inverter,Danfoss VACON 1000,설계 작동 시간,24시간/일,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C393,catalog,inverter,Danfoss VACON 1000,12개월당 최소 가용성,99.97%,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C394,catalog,inverter,Danfoss VACON 1000,MTBF,"전압 등급 및 전류 등급에 따라 최대 200,000시간의 중단 없는 작동",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C395,catalog,inverter,Danfoss VACON 1000,제품 수명,20년,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C396,catalog,inverter,Danfoss VACON 1000,보조용 2차 변압기,"3상, 460 VAC, 중립 및 380 VAC 탭 포함, 50/60 Hz",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C397,catalog,inverter,Danfoss VACON 1000,캐비닛 판금 두께,도어 및 패널: 1.5 mm. 베이스 플린스: 5 mm,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C398,catalog,inverter,Danfoss VACON 1000,전원 셀 바이패스,"IGBT를 통한 자동, 1 ms 바이패스 시간(옵션, +PPCB)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C399,catalog,inverter,Danfoss VACON 1000,제어 전압용 UPS(DC),가동 시간 30분,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C400,catalog,inverter,Danfoss VACON 1000,"냉각 팬용 외부 보조 AC 전압(옵션, +QDEX)","380–460 VAC, 50 Hz",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C401,catalog,inverter,Danfoss VACON 1000,"냉각 팬용 외부 보조 AC 전압(옵션, +QDEX)","380–460 VAC, 60 Hz",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C402,catalog,inverter,Danfoss VACON 1000,외함 IP 및 접근,IP31 (IEC) (표준),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C403,catalog,inverter,Danfoss VACON 1000,외함 IP 및 접근,"IP42 (IEC) (옵션, +IP42)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C404,catalog,inverter,Danfoss VACON 1000,주위 온도(작동),0–40°C(정상 작동); 40–50°C(용량 감소 작동),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C405,catalog,inverter,Danfoss VACON 1000,주변 온도(보관/운반),-40–70°C,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C406,catalog,inverter,Danfoss VACON 1000,상대 습도(작동),5–95% 비응축,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C407,catalog,inverter,Danfoss VACON 1000,상대 습도(보관/운반),10-95% 비응축,,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C408,catalog,inverter,Danfoss VACON 1000,고도,"<1000 m(표준); 1000–2000 m(용량 감소), >2000 m(요청 시)",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C409,catalog,inverter,Danfoss VACON 1000,배송 전 공장에서 시스템 번인,"최소 4시간, IEEE 1566에 따름",,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C410,catalog,inverter,Danfoss VACON 1000,소음 수준,외함으로부터 1 m에서 ≤85 dB(A),,ko,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf
+C411,catalog,cylinder,SMC CP96 32,Bore size [mm],32,mm,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C412,catalog,cylinder,SMC CP96 32,Proof pressure,1.5 MPa,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C413,catalog,cylinder,SMC CP96 32,Max. operating pressure,1.0 MPa,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C414,catalog,cylinder,SMC CP96 32,Min. operating pressure,0.05 MPa,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C415,catalog,cylinder,SMC CP96 32,Ambient and fluid temperatures,Without auto switch: –20 to 70°C (No freezing),,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C416,catalog,cylinder,SMC CP96 32,Ambient and fluid temperatures,With auto switch: –10 to 60°C (No freezing),,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C417,catalog,cylinder,SMC CP96 32,Operating piston speed,50 to 1000 mm/s,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C418,catalog,cylinder,SMC CP96 32,Allowable stroke tolerance Up to 500,+2 0,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C419,catalog,cylinder,SMC CP96 32,Allowable stroke tolerance 501 to 1000,+2.4 0,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C420,catalog,cylinder,SMC CP96 32,Allowable stroke tolerance 1001 to 1500,+2.8 0,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C421,catalog,cylinder,SMC CP96 32,Allowable stroke tolerance 1501 to 2000,+3.2 0,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C422,catalog,cylinder,SMC CP96 32,Port size,G 1/8,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C423,catalog,cylinder,SMC CP96 32,Standard stroke [mm],"25, 50, 80, 100, 125, 160, 200, 250, 320, 400, 500",mm,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C424,catalog,cylinder,SMC CP96 32,Max. stroke,2000,,en,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf
+C425,catalog,cylinder,Parker Atlas Series A,Nominal Pressure,Up to 250 PSI Air Service,,en,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf
+C426,catalog,cylinder,Parker Atlas Series A,Standard Temperature,-10°F. to +165°F.,,en,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf
+C427,catalog,cylinder,Parker Atlas Series A,Bore Sizes,"1 1/2"" through 14""",,en,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf
+C428,catalog,cylinder,Parker Atlas Series A,Piston Rod Diameters,"5/8"" through 4""",,en,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf
+C429,catalog,cylinder,Parker Atlas Series A,Mounting Styles,14 standard styles at various application ratings,,en,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf
+C430,catalog,cylinder,Parker Atlas Series A,Rod Ends,Four Standard Choices – Specials to Order,,en,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf
+C431,catalog,ballvalve,Swagelok 41G,유량 계수(Cv),0.08 ~ 2.4,,ko,https://www.swagelok.com/downloads/webcatalogs/ko/ms-02-331.pdf
+C432,catalog,ballvalve,Swagelok 41G,말단 연결부 크기,1/16 ~ 3/8 in.; 3 ~ 8 mm,,ko,https://www.swagelok.com/downloads/webcatalogs/ko/ms-02-331.pdf
+C433,catalog,ballvalve,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,ko,https://www.festo.com/media/catalog/304199_documentation.pdf
+C434,catalog,ballvalve,"Festo VZBF 1/2""",밸브 기능,2/2,,ko,https://www.festo.com/media/catalog/304199_documentation.pdf
+C435,catalog,ballvalve,"Festo VZBF 1/2""",앵글 시트 피팅 PN 공칭 압력 차압에서 개방 토크,8 Nm,,ko,https://www.festo.com/media/catalog/304199_documentation.pdf
+C436,catalog,ballvalve,"Festo VZBF 1/2""",내경,15 mm,,ko,https://www.festo.com/media/catalog/304199_documentation.pdf
+C437,catalog,ballvalve,"Festo VZBF 1/2""",유량 Kv,32 m³/h,,ko,https://www.festo.com/media/catalog/304199_documentation.pdf
+C438,catalog,ballvalve,"Festo VZBF 1/2""",제품 무게,"1,550 g",,ko,https://www.festo.com/media/catalog/304199_documentation.pdf

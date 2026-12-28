@@ -1,0 +1,10 @@
+product,item,value,reason
+Oriental Motor PK296-01AA,Step Angle,1.8°,새 자료 안에서 겹침: Oriental Motor PV264-02BA
+Oriental Motor PK296-01AA,Lead Wires,6,새 자료 안에서 겹침: Oriental Motor PV264-02BA
+Semperit 1SN DN6,Min. burst pressure bar,900,새 자료 안에서 겹침: Danfoss GH194-04
+Thomson Electrak 1 S12-09A04,Protection class,IP65,새 자료 안에서 겹침: Delta PS062-C
+Concentric LD,Noise level,≤70dB,새 자료 안에서 겹침: Pololu 3625
+SMC LVM07R6,Number of ports,2,"기존 1,029개에 있음"
+Swagelok 41G,최대 사용 압력,3000 psig(206 bar),"기존 1,029개에 있음"
+Swagelok 41G,온도 범위,–53 ~ 148°C(–65 ~ 300°F),"기존 1,029개에 있음"
+Swagelok 41G,연결구,1/16 ~ 3/4 in. 및 3 ~ 12 mm,"기존 1,029개에 있음"
