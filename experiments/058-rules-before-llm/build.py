@@ -78,7 +78,7 @@ def main():
                 (loose if all(x in page for x in nums) else missing).append((prod,item,val))
             n += 1; i = f'{pre}{n:03d}'
             rows.append(dict(id=i,kind=kind,group=grp,product=prod,item=item,value=val,header_unit=hu,lang='ko' if re.search('[가-힣]',item+val+hu) else 'en',source=u))
-            t, el, why = read(gt); gold.append(dict(id=i,reading=gt,type=t,elements=json.dumps(el,ensure_ascii=False),abstain_reason=why))
+            gt, _, al = gt.partition(' || '); t, el, why = read(gt); gold.append(dict(id=i,reading=gt,type=t,elements=json.dumps(el,ensure_ascii=False),abstain_reason=why,alt=json.dumps(read(al)[1]) if al else ''))
     for name, rs in (('values.csv',rows),('gold.csv',gold)):
         with open(H/name,'w',encoding='utf-8',newline='') as fo: w = csv.DictWriter(fo, rs[0].keys(), lineterminator='\n'); w.writeheader(); w.writerows(rs)
     with open(H/'dropped.csv','w',encoding='utf-8',newline='') as fo: w = csv.writer(fo, lineterminator='\n'); w.writerow(['product','item','value','reason']); w.writerows(drop)

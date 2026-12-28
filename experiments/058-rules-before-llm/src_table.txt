@@ -62,11 +62,11 @@ Lead Wires | 6 |  | 6 num
 Rotor Inertia | 1.53 oz-in² 280x10-7 kg·m² |  | ?관성은 기준 단위 표에 없음
 Shaft Runout | 0.05 mm (0.002 in.) T.I.R. |  | 0.05 mm
 Stop Position Accuracy | ±2 arc minutes (±0.034º) |  | -2..2 arcmin
-Radial Load | 0 in. from Shaft End = 11.2 lb |  | 11.2 lbf
-Radial Load | 0.2 in. from Shaft End = 13.5 lb |  | 13.5 lbf
-Radial Load | 0.39 in. from Shaft End = 16.8 lb |  | 16.8 lbf
-Radial Load | 0.59 in. from Shaft End = 22 lb |  | 22 lbf
-Radial Load | 0.79 in. from Shaft End = 33.7 lb |  | 33.7 lbf
+Radial Load | 0 in. from Shaft End = 11.2 lb |  | 11.2 lbf || 11.2 lb
+Radial Load | 0.2 in. from Shaft End = 13.5 lb |  | 13.5 lbf || 13.5 lb
+Radial Load | 0.39 in. from Shaft End = 16.8 lb |  | 16.8 lbf || 16.8 lb
+Radial Load | 0.59 in. from Shaft End = 22 lb |  | 22 lbf || 22 lb
+Radial Load | 0.79 in. from Shaft End = 33.7 lb |  | 33.7 lbf || 33.7 lb
 Radial Load | 0 mm from Shaft End = 60 N |  | 60 N
 Radial Load | 5 mm from Shaft End = 50 N |  | 50 N
 Radial Load | 10 mm from Shaft End = 75 N |  | 75 N
