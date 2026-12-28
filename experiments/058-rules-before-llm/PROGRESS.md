@@ -11,4 +11,6 @@
 - [x] 3단계 운영 시험(`ops.py`)
 - [x] 보고서, 숫자 대조
 - [x] 컨테이너 정리(`lab058-pg`만 삭제)
-- [ ] 사용자가 `human-review/정답확인_120개.csv`를 채우면: 일치율 계산 → 95% 미만이면 정답을 고치고 `analyze.py`, `posthoc.py`, `verify.py`만 다시 실행 → 수정 전후를 README에 모두 남김 → `after-review/불일치_이름가림.csv` 전달
+- [x] 사용자가 `human-review/정답확인_120개.csv`를 채우면: 일치율 계산 → 95% 미만이면 정답을 고치고 `analyze.py`, `posthoc.py`, `verify.py`만 다시 실행 → 수정 전후를 README에 모두 남김 → `after-review/불일치_이름가림.csv` 전달
+- [ ] (선택) 사용자가 `after-review/불일치_이름가림.csv`를 보고 정답을 더 고치면 `corrections.csv`에 넣고 `rescore.py` 실행
+- [ ] push 여부는 사용자가 정한다

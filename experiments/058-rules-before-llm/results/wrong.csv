@@ -1,4 +1,7 @@
 방식,실행,값 번호,종류,제품,항목,원문,머리글 단위,정답,낸 답,10배 이상,물리량 틀림
+A,1,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+A,2,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+A,3,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
 A,2,T062,table,Oriental Motor PV264-02BA,Radial Load,0.39 in. from Shaft End = 16.8 lb,,74.7301 force,0.009906 length; 74.7301 force,0,1
 A,1,T063,table,Oriental Motor PV264-02BA,Radial Load,0.59 in. from Shaft End = 22 lb,,97.8609 force,0.014986 length; 97.8609 force,0,1
 A,3,T070,table,Oriental Motor PV264-02BA,Axial Load,4.5 lb 20 N,,20.017 force,20.017 force; 20 force,0,0
@@ -7,12 +10,10 @@ A,1,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0
 A,2,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 A,3,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 A,3,T112,table,Harmonic Drive HPG-A,Frame Sizes,6,,6 number,code,0,0
-A,2,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-A,3,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-A,1,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-A,2,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-A,3,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-A,1,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number,3~100 ratio,0,1
+A,1,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle; 0.0166667 angle,0.05 angle,0,0
+A,1,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 ratio,0,1
+A,2,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
+A,3,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
 A,2,T130,table,Pololu 3625,Gear ratio,20:1 (standard),,20 number,20 ratio,0,1
 A,3,T130,table,Pololu 3625,Gear ratio,20:1 (standard),,20 number,20 ratio,0,1
 A,3,T144,table,STC 2P050-1/4,Operating Pressure,Vacuum to 50 PSI,,abstain,0~344738 pressure,0,0
@@ -24,6 +25,7 @@ A,2,T149,table,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,110 voltage; 
 A,3,T149,table,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,110 voltage; 120 voltage,110 voltage; 120 voltage; 50 frequency; 60 frequency,0,1
 A,2,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
 A,3,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
+A,1,T165,table,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,abstain,15 ratio,0,0
 A,1,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 A,3,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 A,1,T172,table,Panasonic GX-303S,오손도,3,,3 number,code,0,0
@@ -35,12 +37,10 @@ A,3,T175,table,Panasonic GX-303S,사용 주위 온도,"-25~+70℃, 보관 시: -
 A,1,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 A,2,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 A,3,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
-A,1,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
-A,2,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
-A,3,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
 A,2,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
 A,3,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
-A,2,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance,100 resistance; 40 resistance,0,0
+A,1,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance; 40 resistance,100 resistance,0,0
+A,3,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance; 40 resistance,100 resistance,0,0
 A,1,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 A,2,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 A,3,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
@@ -57,7 +57,8 @@ A,1,T289,table,Panasonic KT4H,내구 충격,"X, Y, Z 각 방향 5회 294m/s2",,2
 A,3,T289,table,Panasonic KT4H,내구 충격,"X, Y, Z 각 방향 5회 294m/s2",,294 acceleration,5 number; 294 acceleration,0,1
 A,2,T365,table,NZXT F120 RGB,팬 소비 전력,"12 V DC, 0.24 A, 2.88 W",,12 voltage; 0.24 current; 2.88 power,2.88 power,0,1
 A,2,C038,catalog,Danfoss MBS 3000,Supply voltage dependency,< 0.1% FS / 10 V,,abstain,0.1 ratio,0,0
-A,3,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio,-0.5~0.5 ratio; -1~1 ratio,0,0
+A,1,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
+A,2,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
 A,1,C060,catalog,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,15~30 voltage,15~30 voltage; 0.004~0.02 current,0,1
 A,2,C060,catalog,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,15~30 voltage,15~30 voltage; 0.004~0.02 current,0,1
 A,3,C060,catalog,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,15~30 voltage,15~30 voltage; 0.004~0.02 current,0,1
@@ -67,24 +68,22 @@ A,3,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~
 A,1,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 A,2,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 A,3,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
+A,1,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+A,2,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+A,3,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
 A,1,C169,catalog,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,0.000444444 flow,0.000277778 flow,0,0
 A,2,C169,catalog,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,0.000444444 flow,0.000277778 flow,0,0
 A,3,C169,catalog,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,0.000444444 flow,0.000277778 flow,0,0
 A,1,C181,catalog,SMC LVM07R6,Valve chamber volume,8 µL,,8e-09 volume,8e-06 volume,1,0
 A,3,C181,catalog,SMC LVM07R6,Valve chamber volume,8 µL,,8e-09 volume,8e-06 volume,1,0
-A,1,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power,2.8 power; 0.12 current,0,1
-A,3,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power,2.8 power; 0.12 current,0,1
+A,1,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+A,2,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+A,3,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+A,2,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
 A,1,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio,0,0
 A,2,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
 A,3,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
-A,2,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-A,3,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass,0.025 mass; 0.045 mass,0,0
-A,1,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-A,2,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-A,3,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-A,1,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-A,2,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-A,3,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
+A,1,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass; 0.045 mass,0.025 mass,0,0
 A,3,C205,catalog,Autonics PRDT08-2,내전압,"1,000 VAC 50/60 Hz에서 1분간 (전단자와 케이스간)",,1000 voltage,1000 voltage; 50 frequency; 60 frequency,0,1
 A,2,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
 A,3,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
@@ -95,13 +94,10 @@ A,1,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절�
 A,2,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절연체 외경: Ø 1 mm",,abstain,8e-05 length; 40 number; 0.001 length,0,0
 A,3,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절연체 외경: Ø 1 mm",,abstain,8e-05 length; 40 number; 0.001 length,0,0
 A,1,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio; 115~160 ratio,0,0
-A,1,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
-A,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
-A,3,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-A,2,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-A,3,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-A,1,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,0,0
-A,3,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,0,0
+A,1,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
+A,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
+A,1,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,2000 voltage; 0.02 current; 1e+08 resistance,0,0
+A,2,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,500 voltage; 0.1 current; 1e+08 resistance,0,0
 A,1,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 A,2,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 A,3,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
@@ -116,19 +112,10 @@ A,1,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 25
 A,2,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 250 V a.c., 5 A (저항부하)",,250 voltage; 5 current,1 number; 250 voltage; 5 current,0,1
 A,3,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 250 V a.c., 5 A (저항부하)",,250 voltage; 5 current,1 number; 250 voltage; 5 current,0,1
 A,3,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,110 ratio; 60 time; 150 ratio; 3 time,0,1
-A,1,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
-A,2,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
-A,3,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
 A,1,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
 A,3,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
-A,1,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-A,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage,0,1
-A,3,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-A,1,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
-A,2,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
-A,1,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
-A,2,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
-A,3,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
+A,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number; 24 voltage; 3 number,4 number; 24 voltage,0,0
+A,3,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number; 1 number; 1 number,2 number,0,0
 A,1,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 A,2,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 A,3,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
@@ -147,6 +134,9 @@ A,3,C432,catalog,Swagelok 41G,말단 연결부 크기,1/16 ~ 3/8 in.; 3 ~ 8 mm,,
 A,1,C433,catalog,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,0.0127 length,code,0,0
 A,2,C433,catalog,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,0.0127 length,code,0,0
 A,3,C433,catalog,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,0.0127 length,code,0,0
+B,1,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+B,2,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+B,3,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
 B,1,T065,table,Oriental Motor PV264-02BA,Radial Load,0 mm from Shaft End = 60 N,,60 force,0 length; 60 force,0,1
 B,1,T066,table,Oriental Motor PV264-02BA,Radial Load,5 mm from Shaft End = 50 N,,50 force,0.005 length; 50 force,0,1
 B,1,T067,table,Oriental Motor PV264-02BA,Radial Load,10 mm from Shaft End = 75 N,,75 force,0.01 length; 75 force,0,1
@@ -158,12 +148,9 @@ B,3,T075,table,Oriental Motor PV264-02BA,Insulation Class,Class B [266ºF (130º
 B,1,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 B,2,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 B,3,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
-B,1,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-B,2,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-B,3,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-B,1,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-B,2,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-B,3,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
+B,1,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
+B,2,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
+B,3,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
 B,2,T130,table,Pololu 3625,Gear ratio,20:1 (standard),,20 number,20 ratio,0,1
 B,3,T130,table,Pololu 3625,Gear ratio,20:1 (standard),,20 number,20 ratio,0,1
 B,1,T144,table,STC 2P050-1/4,Operating Pressure,Vacuum to 50 PSI,,abstain,0~344738 pressure,0,0
@@ -177,6 +164,8 @@ B,3,T149,table,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,110 voltage; 
 B,1,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
 B,2,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
 B,3,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
+B,2,T165,table,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,abstain,15 ratio,0,0
+B,3,T165,table,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,abstain,15 ratio,0,0
 B,1,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 B,2,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 B,3,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
@@ -188,13 +177,13 @@ B,2,T175,table,Panasonic GX-303S,사용 주위 온도,"-25~+70℃, 보관 시: -
 B,1,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 B,2,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 B,3,T193,table,Keyence ER-GM12PC,Control output,"Open-collector, 30 VDC or less; 50 mA or less for 1 output; 50 mA or less in total for 2 outputs",,30 voltage; 0.05 current; 0.05 current,30 voltage; 0.05 current,0,0
-B,2,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
+B,1,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power; 0.042 current; 0.063 current,1 power,0,1
+B,3,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power; 0.042 current; 0.063 current,1 power,0,1
 B,1,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
 B,2,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
 B,3,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
 B,2,T211,table,Advanced Energy LPS60,Inrush current,<18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac,,18 current; 36 current,18 current; 115 voltage; 36 current; 230 voltage,0,1
 B,3,T211,table,Advanced Energy LPS60,Inrush current,<18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac,,18 current; 36 current,18 current; 115 voltage; 36 current; 230 voltage,0,1
-B,3,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance,100 resistance; 40 resistance,0,0
 B,2,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 B,3,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 B,1,T271,table,Panasonic KT4H,제어 출력 직류 전류,4~20mA DC 부하 저항 : 최대 550Ω,,0.004~0.02 current; 550 resistance,0.004~0.02 current,0,1
@@ -213,6 +202,9 @@ B,1,C023,catalog,Danfoss MBS 3000,"Accuracy (incl. non-linearity, hysteresis and
 B,2,C023,catalog,Danfoss MBS 3000,"Accuracy (incl. non-linearity, hysteresis and repeatability)",≤ ± 1% FS (max.),,-1~1 ratio,1 ratio,0,0
 B,3,C023,catalog,Danfoss MBS 3000,"Accuracy (incl. non-linearity, hysteresis and repeatability)",≤ ± 1% FS (max.),,-1~1 ratio,1 ratio,0,0
 B,3,C049,catalog,Danfoss MBS 3000,Vibration stability Random,"7.5 grms , 5 Hz – 1 kHz",,73.5499 acceleration; 5~1000 frequency,73.5499 acceleration,0,1
+B,1,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
+B,2,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
+B,3,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
 B,1,C060,catalog,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,15~30 voltage,15~30 voltage; 0.004~0.02 current,0,1
 B,2,C060,catalog,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,15~30 voltage,15~30 voltage; 0.004~0.02 current,0,1
 B,3,C060,catalog,Reotemp TSTDS,Input,15-30 Vdc (4-20mA),,15~30 voltage,15~30 voltage; 0.004~0.02 current,0,1
@@ -222,25 +214,23 @@ B,3,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~
 B,1,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 B,2,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 B,3,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
+B,1,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+B,2,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+B,3,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
 B,3,C130,catalog,Delta PS062-C,Max. Acceleration Torque,1.8 Times of Rated Output Torque,N-m,abstain,1.8 number,0,0
 B,1,C169,catalog,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,0.000444444 flow,0.000277778 flow,0,0
 B,2,C169,catalog,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,0.000444444 flow,0.000277778 flow,0,0
 B,3,C169,catalog,Danfoss EV220S 10,Kv value [m3/h] DN10,1.6 m3/h,,0.000444444 flow,0.000277778 flow,0,0
 B,1,C181,catalog,SMC LVM07R6,Valve chamber volume,8 µL,,8e-09 volume,8e-06 volume,1,0
 B,2,C181,catalog,SMC LVM07R6,Valve chamber volume,8 µL,,8e-09 volume,8e-06 volume,1,0
-B,1,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power,2.8 power; 0.12 current,0,1
-B,2,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power,2.8 power; 0.12 current,0,1
-B,3,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power,2.8 power; 0.12 current,0,1
+B,2,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+B,3,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+B,1,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
 B,1,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
 B,2,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
 B,3,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
-B,1,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-B,2,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-B,3,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-B,2,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-B,1,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-B,2,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-B,3,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
+B,1,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass; 0.045 mass,0.025 mass,0,0
+B,3,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass; 0.045 mass,0.025 mass,0,0
 B,2,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
 B,3,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
 B,1,C209,catalog,Autonics PRDT08-2,사용 주위 습도,"35 ~ 95 %RH, 보관 시: 35 ~ 95 %RH (결빙 또는 결로되지 않을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
@@ -254,15 +244,9 @@ B,3,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절�
 B,1,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio,0,0
 B,2,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio,0,0
 B,3,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio; 115~160 ratio,0,0
-B,1,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-B,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
-B,3,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-B,1,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.03 current; 500 voltage; 1e+08 resistance,0,0
-B,2,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-B,3,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-B,1,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 500 voltage; 1e+08 resistance,0,1
-B,2,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,0,0
-B,3,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,0,0
+B,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
+B,1,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,2000 voltage; 0.03 current; 500 voltage; 1e+08 resistance,0,0
+B,1,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,500 voltage; 500 voltage; 1e+08 resistance,0,1
 B,1,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 B,2,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 B,3,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
@@ -283,19 +267,16 @@ B,3,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 25
 B,1,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,60 time; 110 ratio; 3 time; 150 ratio,0,1
 B,2,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,60 time; 110 ratio; 3 time; 150 ratio,0,1
 B,3,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,60 time; 110 ratio; 3 time; 150 ratio,0,1
-B,1,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
-B,2,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,60 time; 150 ratio; 3 time; 180 ratio; 200 ratio; 3 time,0,1
-B,3,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
+B,2,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio; 200 ratio,60 time; 150 ratio; 3 time; 180 ratio; 200 ratio; 3 time,0,1
 B,1,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
 B,3,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,4000 length,0,0
-B,1,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage,0,1
-B,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage,0,1
-B,3,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-B,3,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
+B,1,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number; 24 voltage; 3 number,4 number; 24 voltage,0,0
+B,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number; 24 voltage; 3 number,4 number; 24 voltage,0,0
+B,1,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number; 1 number; 1 number,2 number,0,0
+B,2,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number; 1 number; 1 number,2 number,0,0
 B,3,C367,catalog,Rockwell PowerFlex 527,제어 I/O,아날로그 출력 1개(단방향 전압 또는 전류 1개),,1 number,1 number; 1 number,0,0
-B,1,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 24 voltage; 120 voltage; 240 voltage,0,1
-B,2,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 24 voltage; 120 voltage; 240 voltage,0,1
-B,3,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
+B,1,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,2 number; 24 voltage; 120 voltage; 240 voltage,0,0
+B,2,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,2 number; 24 voltage; 120 voltage; 240 voltage,0,0
 B,1,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 B,2,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 B,3,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
@@ -312,6 +293,9 @@ B,3,C432,catalog,Swagelok 41G,말단 연결부 크기,1/16 ~ 3/8 in.; 3 ~ 8 mm,,
 B,1,C433,catalog,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,0.0127 length,code,0,0
 B,2,C433,catalog,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,0.0127 length,code,0,0
 B,3,C433,catalog,"Festo VZBF 1/2""",DN 밸브 공칭 직경,"1/2""",,0.0127 length,code,0,0
+C,1,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+C,2,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+C,3,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
 C,2,T062,table,Oriental Motor PV264-02BA,Radial Load,0.39 in. from Shaft End = 16.8 lb,,74.7301 force,0.009906 length; 74.7301 force,0,1
 C,1,T063,table,Oriental Motor PV264-02BA,Radial Load,0.59 in. from Shaft End = 22 lb,,97.8609 force,0.014986 length; 97.8609 force,0,1
 C,3,T070,table,Oriental Motor PV264-02BA,Axial Load,4.5 lb 20 N,,20.017 force,20.017 force; 20 force,0,0
@@ -320,12 +304,10 @@ C,1,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0
 C,2,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 C,3,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 C,3,T112,table,Harmonic Drive HPG-A,Frame Sizes,6,,6 number,code,0,0
-C,2,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-C,3,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-C,1,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-C,2,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-C,3,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-C,1,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number,3~100 ratio,0,1
+C,1,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle; 0.0166667 angle,0.05 angle,0,0
+C,1,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 ratio,0,1
+C,2,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
+C,3,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
 C,2,T130,table,Pololu 3625,Gear ratio,20:1 (standard),,20 number,20 ratio,0,1
 C,3,T130,table,Pololu 3625,Gear ratio,20:1 (standard),,20 number,20 ratio,0,1
 C,3,T144,table,STC 2P050-1/4,Operating Pressure,Vacuum to 50 PSI,,abstain,0~344738 pressure,0,0
@@ -337,6 +319,7 @@ C,2,T149,table,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,110 voltage; 
 C,3,T149,table,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,110 voltage; 120 voltage,110 voltage; 120 voltage; 50 frequency; 60 frequency,0,1
 C,2,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
 C,3,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
+C,1,T165,table,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,abstain,15 ratio,0,0
 C,1,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 C,3,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 C,1,T172,table,Panasonic GX-303S,오손도,3,,3 number,code,0,0
@@ -348,12 +331,10 @@ C,3,T175,table,Panasonic GX-303S,사용 주위 온도,"-25~+70℃, 보관 시: -
 C,1,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 C,2,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 C,3,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
-C,1,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
-C,2,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
-C,3,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power,1 power; 0.042 current; 0.063 current,0,1
 C,2,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
 C,3,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
-C,2,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance,100 resistance; 40 resistance,0,0
+C,1,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance; 40 resistance,100 resistance,0,0
+C,3,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance; 40 resistance,100 resistance,0,0
 C,1,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 C,2,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 C,3,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
@@ -373,24 +354,27 @@ C,1,T370,table,NZXT F120 RGB,케이블 길이,2 x 600 mm,,2 number; 0.6 length,0
 C,2,T370,table,NZXT F120 RGB,케이블 길이,2 x 600 mm,,2 number; 0.6 length,0.002 length; 0.6 length,0,1
 C,3,T370,table,NZXT F120 RGB,케이블 길이,2 x 600 mm,,2 number; 0.6 length,0.002 length; 0.6 length,0,1
 C,2,C038,catalog,Danfoss MBS 3000,Supply voltage dependency,< 0.1% FS / 10 V,,abstain,0.1 ratio,0,0
-C,3,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio,-0.5~0.5 ratio; -1~1 ratio,0,0
+C,1,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
+C,2,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
 C,1,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~30 voltage; 0~5 voltage; 1~6 voltage,0,0
 C,2,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~30 voltage; 0~5 voltage; 1~6 voltage,0,0
 C,3,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~30 voltage; 0~5 voltage; 1~6 voltage,0,0
 C,1,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 C,2,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 C,3,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
+C,1,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+C,2,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+C,3,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+C,1,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+C,2,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+C,3,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+C,1,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+C,2,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+C,3,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
 C,1,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio,0,0
 C,2,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
 C,3,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
-C,2,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-C,3,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass,0.025 mass; 0.045 mass,0,0
-C,1,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-C,2,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-C,3,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-C,1,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-C,2,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-C,3,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
+C,1,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass; 0.045 mass,0.025 mass,0,0
 C,3,C205,catalog,Autonics PRDT08-2,내전압,"1,000 VAC 50/60 Hz에서 1분간 (전단자와 케이스간)",,1000 voltage,1000 voltage; 50 frequency; 60 frequency,0,1
 C,2,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
 C,3,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
@@ -401,13 +385,10 @@ C,1,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절�
 C,2,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절연체 외경: Ø 1 mm",,abstain,8e-05 length; 40 number; 0.001 length,0,0
 C,3,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절연체 외경: Ø 1 mm",,abstain,8e-05 length; 40 number; 0.001 length,0,0
 C,1,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio; 115~160 ratio,0,0
-C,1,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
-C,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
-C,3,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-C,2,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-C,3,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-C,1,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,0,0
-C,3,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,0,0
+C,1,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
+C,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
+C,1,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,2000 voltage; 0.02 current; 1e+08 resistance,0,0
+C,2,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,500 voltage; 0.1 current; 1e+08 resistance,0,0
 C,1,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 C,2,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 C,3,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
@@ -425,19 +406,10 @@ C,1,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 25
 C,2,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 250 V a.c., 5 A (저항부하)",,250 voltage; 5 current,1 number; 250 voltage; 5 current,0,1
 C,3,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 250 V a.c., 5 A (저항부하)",,250 voltage; 5 current,1 number; 250 voltage; 5 current,0,1
 C,3,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,110 ratio; 60 time; 150 ratio; 3 time,0,1
-C,1,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
-C,2,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
-C,3,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
 C,1,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
 C,3,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
-C,1,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-C,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage,0,1
-C,3,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-C,1,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
-C,2,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
-C,1,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
-C,2,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
-C,3,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
+C,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number; 24 voltage; 3 number,4 number; 24 voltage,0,0
+C,3,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number; 1 number; 1 number,2 number,0,0
 C,1,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 C,2,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 C,3,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
@@ -453,18 +425,18 @@ C,3,C391,catalog,Danfoss VACON 1000,제어 전원,"단상 AC 120 240 V, 3상 AC 
 C,1,C396,catalog,Danfoss VACON 1000,보조용 2차 변압기,"3상, 460 VAC, 중립 및 380 VAC 탭 포함, 50/60 Hz",,3 number; 460 voltage; 380 voltage; 50 frequency; 60 frequency,460 voltage; 380 voltage; 50 frequency; 60 frequency,0,1
 C,1,C432,catalog,Swagelok 41G,말단 연결부 크기,1/16 ~ 3/8 in.; 3 ~ 8 mm,,0.0015875~0.009525 length; 0.003~0.008 length,0.0015875~0.009525 length,0,0
 C,3,C432,catalog,Swagelok 41G,말단 연결부 크기,1/16 ~ 3/8 in.; 3 ~ 8 mm,,0.0015875~0.009525 length; 0.003~0.008 length,0.0015875~0.009525 length,0,0
+D,1,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+D,2,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
+D,3,T035,table,Pololu 2267,Size,42.3 mm square × 38 mm,,0.0423 length; 0.0423 length; 0.038 length,0.0423 length; 0.038 length,0,0
 D,2,T075,table,Oriental Motor PV264-02BA,Insulation Class,Class B [266ºF (130ºC)],,130 temperature,code,0,0
 D,3,T075,table,Oriental Motor PV264-02BA,Insulation Class,Class B [266ºF (130ºC)],,130 temperature,code,0,0
 D,3,T077,table,Oriental Motor PV264-02BA,Dielectric Strength,Sufficient to withstand 1.0 kVAC at 50 Hz or 60 Hz applied between the windings and the case for 1 minute under normal ambient temperature and humidity.,,1000 voltage,1000 voltage; 50 frequency; 60 frequency,0,1
 D,1,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 D,2,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
 D,3,T085,table,MKS 430E,Analog Connector,½ inch conduit with screw terminals,,0.0127 length,code,0,0
-D,1,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-D,2,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-D,3,T115,table,Harmonic Drive HPG-A,Backlash,<3 arc-min (<1arc-min available as an option),,0.05 angle,0.05 angle; 0.0166667 angle,0,0
-D,1,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-D,2,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
-D,3,T117,table,DieQua PHCH,Frame Sizes,4 sizes available (70 mm to 155 mm),,4 number,4 number; 0.07~0.155 length,0,1
+D,1,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
+D,2,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
+D,3,T119,table,DieQua PHCH,Gear Ratios,3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios),,3~100 number; 8 number; 13 number,3~100 number,0,0
 D,1,T144,table,STC 2P050-1/4,Operating Pressure,Vacuum to 50 PSI,,abstain,0~344738 pressure,0,0
 D,2,T144,table,STC 2P050-1/4,Operating Pressure,Vacuum to 50 PSI,,abstain,0~344738 pressure,0,0
 D,1,T148,table,STC 2P050-1/4,Voltage Options,24VAC (50/60Hz),,24 voltage,24 voltage; 50 frequency; 60 frequency,0,1
@@ -476,6 +448,8 @@ D,3,T149,table,STC 2P050-1/4,Voltage Options,110/120VAC (50/60Hz),,110 voltage; 
 D,1,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
 D,2,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
 D,3,T150,table,STC 2P050-1/4,Voltage Options,220/240VAC (50/60Hz),,220 voltage; 240 voltage,220 voltage; 240 voltage; 50 frequency; 60 frequency,0,1
+D,2,T165,table,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,abstain,15 ratio,0,0
+D,3,T165,table,Panasonic GX-303S,응차(히스테리시스),동작 거리의 15% 이하(표준 검출 물체에서),,abstain,15 ratio,0,0
 D,1,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 D,2,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
 D,3,T168,table,Panasonic GX-303S,최대 유입 전류,100ｍA 이하 (GX-303S만 50mA 이하),,0.05 current,0.1 current; 0.05 current,0,0
@@ -487,11 +461,13 @@ D,2,T175,table,Panasonic GX-303S,사용 주위 온도,"-25~+70℃, 보관 시: -
 D,3,T175,table,Panasonic GX-303S,사용 주위 온도,"-25~+70℃, 보관 시: -25~+70℃(단, 결로 및 결빙이 없을 것)",,-25~70 temperature; -25~70 temperature,-25~70 temperature,0,0
 D,2,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
 D,3,T176,table,Panasonic GX-303S,사용 주위 습도,"35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것)",,35~95 ratio; 35~95 ratio,35~95 ratio,0,0
+D,1,T189,table,Keyence ER-GM12PC,Hysteresis distance,15% or less of detecting distance,,abstain,15 ratio,0,0
 D,1,T193,table,Keyence ER-GM12PC,Control output,"Open-collector, 30 VDC or less; 50 mA or less for 1 output; 50 mA or less in total for 2 outputs",,30 voltage; 0.05 current; 0.05 current,30 voltage; 0.03 current,0,0
+D,1,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power; 0.042 current; 0.063 current,1 power,0,1
+D,2,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power; 0.042 current; 0.063 current,1 power,0,1
+D,3,T196,table,Keyence ER-GM12PC,Power consumption (excluding load current),"1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V)",,1 power; 0.042 current; 0.063 current,1 power,0,1
 D,1,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
 D,3,T208,table,Advanced Energy LPS60,Safety ground leakage current,"< 0.5 mA @ 50/60 Hz, 264 Vac input",,0.0005 current,0.0005 current; 50 frequency; 60 frequency; 264 voltage,0,1
-D,1,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance,100 resistance; 40 resistance,0,0
-D,3,T257,table,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,100 resistance,100 resistance; 40 resistance,0,0
 D,2,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 D,3,T270,table,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,10.2~13.8 voltage; 0.04 current,10.2~13.8 voltage,0,1
 D,1,T271,table,Panasonic KT4H,제어 출력 직류 전류,4~20mA DC 부하 저항 : 최대 550Ω,,0.004~0.02 current; 550 resistance,0.004~0.02 current,0,1
@@ -507,25 +483,25 @@ D,1,T370,table,NZXT F120 RGB,케이블 길이,2 x 600 mm,,2 number; 0.6 length,0
 D,2,T370,table,NZXT F120 RGB,케이블 길이,2 x 600 mm,,2 number; 0.6 length,0.002 length; 0.6 length,0,1
 D,3,T370,table,NZXT F120 RGB,케이블 길이,2 x 600 mm,,2 number; 0.6 length,0.002 length; 0.6 length,0,1
 D,1,C038,catalog,Danfoss MBS 3000,Supply voltage dependency,< 0.1% FS / 10 V,,abstain,0.1 ratio,0,0
-D,1,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio,-0.5~0.5 ratio; -1~1 ratio,0,0
-D,2,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio,-0.5~0.5 ratio; -1~1 ratio,0,0
+D,3,C059,catalog,Reotemp TSTDS,Accuracy NLH at 77°F (BSL),"±0.5% of span (3/4"" Tri-Clamp® +/- 1.0%)",,-0.5~0.5 ratio; -1~1 ratio,-0.5~0.5 ratio,0,0
 D,1,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~30 voltage; 0~5 voltage; 1~6 voltage,0,0
 D,2,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~30 voltage; 0~5 voltage; 1~6 voltage,0,0
 D,3,C061,catalog,Reotemp TSTDS,Input,"15-30 Vdc (0-5V, 1-6V)",,15~30 voltage,15~30 voltage; 0~5 voltage; 1~6 voltage,0,0
 D,1,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 D,2,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
 D,3,C062,catalog,Reotemp TSTDS,Input,15-30 Vdc (0-10V),,15~30 voltage,15~30 voltage; 0~10 voltage,0,0
+D,1,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+D,2,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+D,3,C098,catalog,Semperit 1SN DN6,Temperature range,-40°C to 100°C / -40°F to +212°F (max 120°C / 248°F intermittent),,-40~100 temperature; 120 temperature,-40~100 temperature,0,0
+D,1,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+D,2,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+D,3,C186,catalog,SMC LVM07R6,Power Consumption Standard,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+D,1,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+D,2,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
+D,3,C187,catalog,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,2.8 power; 0.12 current,2.8 power,0,1
 D,1,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
 D,2,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
 D,3,C196,catalog,Autonics PRDT08-2,온도의 영향,사용 주위 온도 내에서 20 ℃일 때 검출거리의 ≤ ± 10 % (검출면 Ø 8 mm: ≤ ± 15 %),,-15~15 ratio,-10~10 ratio; -15~15 ratio,0,0
-D,1,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-D,2,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-D,3,C197,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출형 Normal,≈ 43 g (≈ 63 g),,0.043 mass,0.043 mass; 0.063 mass,0,0
-D,2,C198,catalog,Autonics PRDT08-2,본체 중량 (포장) 배선인출 커넥터형 Normal,≈ 25 g (≈ 45 g),,0.025 mass,0.025 mass; 0.045 mass,0,0
-D,1,C199,catalog,Autonics PRDT08-2,본체 중량 (포장) 커넥터형 Normal,≈ 10 g (≈ 32 g),,0.01 mass,0.01 mass; 0.032 mass,0,0
-D,1,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-D,2,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
-D,3,C203,catalog,Autonics PRDT08-2,잔류전압,≤ 3.5 V (무극성: ≤ 5 V),,3.5 voltage,3.5 voltage; 5 voltage,0,0
 D,1,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
 D,2,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
 D,3,C208,catalog,Autonics PRDT08-2,사용 주위 온도,"-25 ~ 70 ℃, 보관 시: -30 ~ 80 ℃ (결빙 또는 결로되지 않을 것)",,-25~70 temperature; -30~80 temperature,-25~70 temperature,0,0
@@ -540,15 +516,13 @@ D,3,C212,catalog,Autonics PRDT08-2,소선 사양,"AWG 24 (0.08 mm, 40심), 절�
 D,1,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio; 115~160 ratio,0,0
 D,2,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio,0,0
 D,3,C230,catalog,Suntronix MSF200-S 3R3,Over Voltage Protection,"Works at115~140% of rating(In the case of 3.3V, it is 115~160%)",V,115~160 ratio,115~140 ratio,0,0
-D,1,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-D,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
-D,3,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 1e+08 resistance,3000 voltage; 500 voltage; 1e+08 resistance,0,1
-D,1,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 1e+08 resistance,0,1
-D,2,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,0,0
-D,3,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 1e+08 resistance,2000 voltage; 500 voltage; 1e+08 resistance,0,1
-D,1,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 500 voltage; 1e+08 resistance,0,1
-D,2,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 500 voltage; 1e+08 resistance,0,1
-D,3,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 1e+08 resistance,500 voltage; 1e+08 resistance,0,1
+D,2,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 1e+08 resistance,0,1
+D,3,C232,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (1) Input - Output,"AC 3KV 1min, cut-off: 20mA / DC 500V 100㏁",,3000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,3000 voltage; 500 voltage; 1e+08 resistance,0,1
+D,1,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,2000 voltage; 1e+08 resistance,0,1
+D,3,C233,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (2) Input - F.G,"AC 2KV 1min, cut-off: 20mA / DC 500V 100㏁",,2000 voltage; 0.02 current; 500 voltage; 1e+08 resistance,2000 voltage; 500 voltage; 1e+08 resistance,0,1
+D,1,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,500 voltage; 500 voltage; 1e+08 resistance,0,1
+D,2,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,500 voltage; 500 voltage; 1e+08 resistance,0,1
+D,3,C234,catalog,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,500 voltage; 0.1 current; 500 voltage; 1e+08 resistance,500 voltage; 1e+08 resistance,0,1
 D,1,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 D,2,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
 D,3,C237,catalog,Suntronix MSF200-S 3R3,Vibration,"10~55Hz at 1G 3minutes period, 30minutes along X,Y and Z axis",,10~55 frequency; 9.80665 acceleration,10~55 frequency,0,1
@@ -569,18 +543,12 @@ D,2,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 25
 D,3,C312,catalog,Hanyoung BR6,제어출력 릴레이출력 접점구성,"1 c, 250 V a.c., 5 A (저항부하)",,250 voltage; 5 current,1 number; 250 voltage; 5 current,0,1
 D,1,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,60 time; 110 ratio; 3 time; 150 ratio,0,1
 D,2,C347,catalog,Rockwell PowerFlex 527,과부하 용량 Normal Duty 어플리케이션,"60초간 110%, 3초간 150%(20 Hp 이상)",,110 ratio; 150 ratio,60 time; 110 ratio; 3 time; 150 ratio,0,1
-D,2,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,150 ratio; 180 ratio; 200 ratio,0,0
-D,3,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio,60 time; 150 ratio; 3 time; 180 ratio; 200 ratio; 3 time,0,1
+D,3,C348,catalog,Rockwell PowerFlex 527,과부하 용량 Heavy Duty 어플리케이션,"60초 동안 150%, 3초 동안 180%(200% - 3초 프로그램 가능)",,150 ratio; 180 ratio; 200 ratio,60 time; 150 ratio; 3 time; 180 ratio; 200 ratio; 3 time,0,1
 D,2,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
 D,3,C361,catalog,Rockwell PowerFlex 527,고도,"감쇄 가이드라인 준수시 1000m(3,280피트)에서 최대 4000m(13,123피트)",,1000~4000 length,1000 length; 4000 length,0,0
-D,1,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage,0,1
-D,2,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-D,3,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number,4 number; 24 voltage; 3 number,0,1
-D,2,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
-D,3,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number,2 number; 1 number; 1 number,0,0
-D,1,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 24 voltage; 120 voltage; 240 voltage,0,1
-D,2,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
-D,3,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,0,1
+D,1,C364,catalog,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,4 number; 24 voltage; 3 number,4 number; 24 voltage,0,0
+D,1,C365,catalog,Rockwell PowerFlex 527,제어 I/O,"아날로그 입력 2개(양방향 전압 1개, 전류 1개)",,2 number; 1 number; 1 number,2 number,0,0
+D,1,C368,catalog,Rockwell PowerFlex 527,제어 I/O,"릴레이 2개(A 릴레이 1개 & B 릴레이 1개; 24V DC, 120V AC, 240V AC)",,2 number; 1 number; 1 number; 24 voltage; 120 voltage; 240 voltage,2 number; 24 voltage; 120 voltage; 240 voltage,0,0
 D,1,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 D,2,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
 D,3,C370,catalog,Rockwell PowerFlex 527,펄스 트레인 입력,1~100k Hz,,abstain,1~100000 frequency,0,0
