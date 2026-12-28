@@ -53,6 +53,12 @@ class Reply:
         self.content = content
 
 
+def unfence(text):
+    """Claude has no json_object mode, so an outer ```json fence can appear. Only that fence is removed."""
+    fence = re.fullmatch(r"\s*```(?:json)?\s*(.*?)\s*```\s*", text, re.S)
+    return Reply(fence[1] if fence else text)
+
+
 class Haiku:
     """temperature is not sent: this model only accepts its default, 1, which is also what the PoC uses. Effort stays at the default, medium."""
 
@@ -63,14 +69,18 @@ class Haiku:
             raise SystemExit("ANTHROPIC_API_KEY: 없음")
         self.client, self.stage, self.max_tokens = anthropic.Anthropic(api_key=key, max_retries=4), stage, max_tokens
 
-    def invoke(self, prompt, tag=None):
+    def invoke(self, prompt, tag=None, cache_split=None):
         import anthropic
         with LOCK:
             if spent() > CAP_USD - RESERVE_USD:
                 raise BudgetStop(f"spent {spent():.3f} USD of {CAP_USD}")
+        content = prompt
+        if cache_split and prompt.count(cache_split) == 1:            # same text in two blocks; the first one is cached
+            head, tail = prompt.split(cache_split)
+            content = [{"type": "text", "text": head, "cache_control": {"type": "ephemeral"}}, {"type": "text", "text": cache_split + tail}]
         start = time.perf_counter()
         try:
-            with self.client.messages.stream(model=MODEL, max_tokens=self.max_tokens, messages=[{"role": "user", "content": prompt}]) as s:
+            with self.client.messages.stream(model=MODEL, max_tokens=self.max_tokens, messages=[{"role": "user", "content": content}]) as s:
                 m = s.get_final_message()
         except anthropic.APIStatusError as e:
             raise RuntimeError(f"API error {e.status_code} {type(e).__name__}") from None
@@ -78,15 +88,15 @@ class Haiku:
             raise RuntimeError(type(e).__name__) from None
         text = "".join(b.text for b in m.content if b.type == "text")
         usage = {k: getattr(m.usage, k, None) or 0 for k in PRICE}
-        fence = re.fullmatch(r"\s*```(?:json)?\s*(.*?)\s*```\s*", text, re.S)     # Claude has no json_object mode; only an outer fence is removed
+        reply = unfence(text)
         row = {"stage": self.stage, "tag": tag, "model": m.model, "seconds": round(time.perf_counter() - start, 3), "stop_reason": m.stop_reason,
-               "usage": usage, "usd": cost(usage), "fenced": bool(fence), "text": text}
+               "usage": usage, "usd": cost(usage), "fenced": reply.content != text, "text": text}
         with LOCK:
             RAW.mkdir(exist_ok=True)
             with (RAW / f"{self.stage}-{os.getpid()}.jsonl").open("a", encoding="utf-8", newline="\n") as f:
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")
         self.last = row
-        return Reply(fence[1] if fence else text)
+        return reply
 
 
 if __name__ == "__main__":
