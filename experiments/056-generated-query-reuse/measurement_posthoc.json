@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-28",
+ "keys": 10000,
+ "lookups_per_run": 5000,
+ "runs": [
+  {
+   "run": 1,
+   "lookup": {
+    "p50_ms": 7.323,
+    "p95_ms": 18.06,
+    "p99_ms": 26.253
+   },
+   "empty_round_trip": {
+    "p50_ms": 7.242,
+    "p95_ms": 18.232,
+    "p99_ms": 27.812
+   }
+  },
+  {
+   "run": 2,
+   "lookup": {
+    "p50_ms": 0.951,
+    "p95_ms": 8.204,
+    "p99_ms": 15.39
+   },
+   "empty_round_trip": {
+    "p50_ms": 0.875,
+    "p95_ms": 7.864,
+    "p99_ms": 14.911
+   }
+  },
+  {
+   "run": 3,
+   "lookup": {
+    "p50_ms": 0.958,
+    "p95_ms": 1.758,
+    "p99_ms": 3.659
+   },
+   "empty_round_trip": {
+    "p50_ms": 0.883,
+    "p95_ms": 1.555,
+    "p99_ms": 3.587
+   }
+  }
+ ],
+ "explain_analyze": [
+  "Index Scan using saved_query_pkey on saved_query  (cost=0.29..8.30 rows=1 width=1039) (actual time=0.025..0.027 rows=1 loops=1)",
+  "  Index Cond: (k = 'v1|308|between'::text)",
+  "  Buffers: shared hit=3",
+  "Planning Time: 0.083 ms",
+  "Execution Time: 0.087 ms"
+ ],
+ "cleanup": {
+  "container_removed": true,
+  "volume_removed": true
+ }
+}

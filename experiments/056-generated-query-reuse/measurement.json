@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-28",
+ "docker_server": "29.8.2",
+ "config": {
+  "memory_limit": "512m",
+  "value_bytes": 1024,
+  "warmup_lookups": 500,
+  "lookups_per_run": 5000,
+  "runs": 3,
+  "seed": 56,
+  "connections": 1,
+  "publish": "127.0.0.1 only"
+ },
+ "running_containers_before": 0,
+ "stores": {
+  "valkey": {
+   "image": "valkey/valkey:8",
+   "image_already_present": false,
+   "sizes": {
+    "432": {
+     "runs": [
+      {
+       "run": 1,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.129,
+       "p95_ms": 21.665,
+       "p99_ms": 94.194,
+       "max_ms": 689.877
+      },
+      {
+       "run": 2,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.247,
+       "p95_ms": 2.817,
+       "p99_ms": 5.78,
+       "max_ms": 17.583
+      },
+      {
+       "run": 3,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.266,
+       "p95_ms": 1.971,
+       "p99_ms": 3.097,
+       "max_ms": 13.513
+      }
+     ],
+     "container_memory": "4.871MiB / 512MiB",
+     "keys_before_restart": 432,
+     "keys_after_restart": 0
+    },
+    "10000": {
+     "runs": [
+      {
+       "run": 1,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.026,
+       "p95_ms": 2.325,
+       "p99_ms": 4.612,
+       "max_ms": 20.73
+      },
+      {
+       "run": 2,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 0.942,
+       "p95_ms": 2.215,
+       "p99_ms": 5.54,
+       "max_ms": 16.721
+      },
+      {
+       "run": 3,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.169,
+       "p95_ms": 3.247,
+       "p99_ms": 5.412,
+       "max_ms": 10.883
+      }
+     ],
+     "container_memory": "16.86MiB / 512MiB",
+     "keys_before_restart": 10000,
+     "keys_after_restart": 0
+    }
+   },
+   "version": "8.1.13",
+   "cleanup": {
+    "container_removed": true,
+    "volume_removed": true,
+    "image": "removed"
+   }
+  },
+  "postgres": {
+   "image": "postgres:16",
+   "image_already_present": true,
+   "sizes": {
+    "432": {
+     "runs": [
+      {
+       "run": 1,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.004,
+       "p95_ms": 1.916,
+       "p99_ms": 2.771,
+       "max_ms": 8.412
+      },
+      {
+       "run": 2,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 0.986,
+       "p95_ms": 2.106,
+       "p99_ms": 4.821,
+       "max_ms": 15.384
+      },
+      {
+       "run": 3,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 1.072,
+       "p95_ms": 2.284,
+       "p99_ms": 3.757,
+       "max_ms": 12.072
+      }
+     ],
+     "container_memory": "33.81MiB / 512MiB",
+     "keys_before_restart": 432,
+     "keys_after_restart": 432
+    },
+    "10000": {
+     "runs": [
+      {
+       "run": 1,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 7.986,
+       "p95_ms": 27.273,
+       "p99_ms": 45.92,
+       "max_ms": 129.027
+      },
+      {
+       "run": 2,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 0.862,
+       "p95_ms": 10.333,
+       "p99_ms": 21.667,
+       "max_ms": 104.782
+      },
+      {
+       "run": 3,
+       "lookups": 5000,
+       "wrong_or_missing_values": 0,
+       "p50_ms": 0.884,
+       "p95_ms": 4.488,
+       "p99_ms": 11.049,
+       "max_ms": 39.376
+      }
+     ],
+     "container_memory": "40.2MiB / 512MiB",
+     "keys_before_restart": 10000,
+     "keys_after_restart": 10000
+    }
+   },
+   "version": "16.16",
+   "cleanup": {
+    "container_removed": true,
+    "volume_removed": true,
+    "image": "kept (was here before)"
+   }
+  }
+ }
+}
