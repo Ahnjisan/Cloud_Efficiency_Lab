@@ -1,0 +1,18 @@
+{
+ "bearing":      {"lang":"en","table":["6205 deep groove ball bearing specifications bore outside diameter dynamic load rating","6306 ball bearing product specifications limiting speed"],"catalog":["deep groove ball bearing catalog pdf dimensions load ratings limiting speed","ball bearing datasheet pdf 6204"]},
+ "stepper":      {"lang":"en","table":["NEMA 17 stepper motor specifications holding torque rated current","NEMA 23 stepper motor product page specifications"],"catalog":["stepper motor datasheet pdf holding torque phase resistance inductance","NEMA 23 hybrid stepper motor data sheet pdf"]},
+ "pressure":     {"lang":"en","table":["industrial pressure transmitter 4-20mA product specifications accuracy operating temperature","pressure sensor transducer product page specifications"],"catalog":["pressure transmitter datasheet pdf measuring range accuracy","industrial pressure transducer data sheet pdf"]},
+ "pump":         {"lang":"en","table":["centrifugal pump product specifications flow rate head motor power","diaphragm pump product specifications gpm psi"],"catalog":["centrifugal pump data sheet pdf flow head temperature","magnetic drive pump datasheet pdf specifications"]},
+ "hose":         {"lang":"en","table":["hydraulic hose product specifications working pressure burst pressure bend radius","industrial air hose specifications working pressure inside diameter"],"catalog":["hydraulic hose catalog pdf working pressure minimum bend radius","hose data sheet pdf burst pressure"]},
+ "gearhead":     {"lang":"en","table":["planetary gearbox product specifications ratio backlash rated torque","servo planetary gearhead product page specifications"],"catalog":["planetary gearhead datasheet pdf backlash torsional rigidity","planetary gearbox catalog pdf nominal torque efficiency"]},
+ "actuator":     {"lang":"en","table":["electric linear actuator product specifications stroke load speed duty cycle","linear actuator 12V specifications force"],"catalog":["electric linear actuator datasheet pdf max load speed stroke","linear actuator data sheet pdf IP rating duty cycle"]},
+ "solenoid":     {"lang":"en","table":["solenoid valve product specifications orifice Cv operating pressure","2-way solenoid valve product page specifications"],"catalog":["solenoid valve datasheet pdf orifice Kv response time","2/2-way solenoid valve data sheet pdf"]},
+ "proximity":    {"lang":"ko","table":["유도형 근접센서 사양 검출거리 응답주파수 정격전압 제품","근접센서 M12 제품 상세 사양"],"catalog":["근접센서 카탈로그 pdf 검출거리 응답주파수","근접센서 데이터시트 pdf 정격 성능"]},
+ "smps":         {"lang":"ko","table":["SMPS 24V 파워서플라이 제품 사양 입력전압 출력전류 효율","스위칭 파워서플라이 제품 상세 사양"],"catalog":["SMPS 파워서플라이 카탈로그 pdf 사양 효율 리플","스위칭 전원공급장치 데이터시트 pdf"]},
+ "tempctrl":     {"lang":"ko","table":["디지털 온도조절기 제품 사양 전원전압 표시정도 소비전력","온도컨트롤러 제품 상세 사양"],"catalog":["온도조절기 카탈로그 pdf 정격 성능 샘플링 주기","온도컨트롤러 사용설명서 pdf 사양"]},
+ "loadcell":     {"lang":"ko","table":["로드셀 제품 사양 정격용량 정격출력 비직선성","로드셀 제품 상세 사양 허용과부하"],"catalog":["로드셀 카탈로그 pdf 정격출력 비직선성 허용과부하","로드셀 데이터시트 pdf"]},
+ "inverter":     {"lang":"ko","table":["인버터 제품 사양 정격용량 출력주파수 과부하내량","범용 인버터 제품 상세 사양"],"catalog":["인버터 카탈로그 pdf 표준사양 정격전류","산업용 인버터 카탈로그 pdf 제어 사양"]},
+ "cylinder":     {"lang":"ko","table":["공압 에어실린더 제품 사양 사용압력 피스톤속도 튜브내경","에어실린더 제품 상세 사양"],"catalog":["에어실린더 카탈로그 pdf 사용압력범위 보증내압력","공압실린더 카탈로그 pdf 사양"]},
+ "fan":          {"lang":"ko","table":["DC 냉각팬 제품 사양 풍량 정압 소음 회전수","축류팬 제품 상세 사양"],"catalog":["냉각팬 카탈로그 pdf 풍량 정압 소음","산업용 송풍기 카탈로그 pdf 사양"]},
+ "ballvalve":    {"lang":"ko","table":["볼밸브 제품 사양 사용압력 사용온도 호칭경","전동 볼밸브 제품 상세 사양"],"catalog":["볼밸브 카탈로그 pdf 최고사용압력 사용온도","전동밸브 카탈로그 pdf 사양"]}
+}
