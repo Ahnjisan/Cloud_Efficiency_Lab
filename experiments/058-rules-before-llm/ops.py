@@ -66,9 +66,12 @@ def fake_llm(secs, fail, poison):
             body = json.dumps({} if bad else {k['key']: k['value'].split()[0] for k in ks}).encode()
             try: self.send_response(500 if bad else 200); self.send_header('Content-Length', str(len(body))); self.end_headers(); self.wfile.write(body)
             except OSError: pass      # 부른 작업자가 이미 죽음
-    class Srv(ThreadingHTTPServer): daemon_threads = True; request_queue_size = 128
+    class Srv(ThreadingHTTPServer):
+        daemon_threads = True; request_queue_size = 128
+        def handle_error(self, *a): pass      # 강제 종료된 작업자의 끊긴 연결
     s = Srv(('127.0.0.1', 0), S); threading.Thread(target=s.serve_forever, daemon=True).start(); return s, st, seen
-def worker(schema, port, limit, wid):
+def worker(schema, port, limit, wid, naive=False):
+    """naive: 검사 코드가 제대로 잡는지 보려고 일부러 허술하게 만든 것(부르기 전에 완료로 적는다)"""
     c = psycopg.connect(DSN, options=f'-c search_path={schema}'); rng = random.Random(wid)
     while True:
         with c.cursor() as cur:
@@ -81,6 +84,7 @@ def worker(schema, port, limit, wid):
                 cur.execute("SELECT count(*) FROM job WHERE state IN('todo','run')"); left = cur.fetchone()[0]; c.commit()
                 if not left: return
                 time.sleep(.02); continue
+            if naive: cur.execute("UPDATE job SET state='done' WHERE key=ANY(%s)", ([j[0] for j in js],)); c.commit()
             # 2) 한도 1회를 먼저 쓴다. 못 쓰면 일을 돌려놓고 날이 바뀌기를 기다린다.
             cur.execute('UPDATE quota q SET used=used+1 FROM clock WHERE q.day=clock.day AND used<%s RETURNING q.day', (limit,))
             if not cur.fetchone():
@@ -103,13 +107,13 @@ def worker(schema, port, limit, wid):
                 else:
                     cur.execute("UPDATE job SET state='todo',lease=NULL,err=%s,next_at=now()+make_interval(secs=>%s) WHERE key=%s AND owner=%s AND state='run'", (err, .05*2**tries*(.5+rng.random()), k, str(wid)))
             c.commit()
-def scenario(name, fail=0., limit=10**9, workers=8, kills=0, twice=False, poison=()):
+def scenario(name, fail=0., limit=10**9, workers=8, kills=0, twice=False, poison=(), naive=False):
     # 기록한 응답 시간: 본 실행 D의 호출별 시간
     secs = [json.loads(l)['sec'] for r in (1, 2, 3) for l in open(H/f'runs/D{r}.jsonl', encoding='utf-8') if json.loads(l).get('sec')]
     s = 't_'+name; c = psycopg.connect(DSN, autocommit=False); c.execute(DDL.format(s=s)); c.commit()
     vals = values(); first = enqueue(c, vals); again = enqueue(c, vals) if twice else None
     srv, st, seen = fake_llm(secs, fail, set(poison)); port = srv.server_address[1]; t = time.time(); rng = random.Random(58)
-    start = lambda i: (p := mp.Process(target=worker, args=(s, port, limit, i), daemon=True), p.start())[0]
+    start = lambda i: (p := mp.Process(target=worker, args=(s, port, limit, i, naive), daemon=True), p.start())[0]
     ps = {i: start(i) for i in range(workers)}; nid = workers; killed = 0; again_mid = None; last = time.time()
     while any(p.is_alive() for p in ps.values()):
         time.sleep(.1)
@@ -131,7 +135,7 @@ def scenario(name, fail=0., limit=10**9, workers=8, kills=0, twice=False, poison
     r['pass'] = r['missing'] == r['dup_saved'] == r['over_limit'] == r['wrong'] == 0 and r['jobs'] == N and r['dead'] == r['alerts']
     srv.shutdown(); o = H/'results/ops'; o.mkdir(parents=True, exist_ok=True); json.dump(r, open(o/f'{name}.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1); print(json.dumps(r, ensure_ascii=False))
 POISON = tuple(f'{i} mm' for i in range(0, N, 1000))
-T = dict(fail0=dict(), fail5=dict(fail=.05), fail20=dict(fail=.2), kill=dict(fail=.05, kills=10), twice=dict(twice=True), limit=dict(limit=100), poison=dict(poison=POISON), all=dict(fail=.05, limit=100, kills=10, twice=True, poison=POISON))
+T = dict(fail0=dict(), fail5=dict(fail=.05), fail20=dict(fail=.2), kill=dict(fail=.05, kills=10), twice=dict(twice=True), limit=dict(limit=100), poison=dict(poison=POISON), naive=dict(kills=10, naive=True), all=dict(fail=.05, limit=100, kills=10, twice=True, poison=POISON))
 if __name__ == '__main__':
     a = sys.argv[1]
     if a == 'up': up()
