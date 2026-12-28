@@ -1,0 +1,401 @@
+# 형식: @제품군;제품;페이지ID;언어  /  항목 | 값 | 머리글 단위 | 정답 읽기
+@bearing;NSK 6205;69cbdec2d0;en
+d | 25 | mm | 25 mm
+D | 52 | mm | 52 mm
+B | 15 | mm | 15 mm
+r (min.) | 1 | mm | 1 mm
+Cr | 15400 | N | 15400 N
+C0r | 7850 | N | 7850 N
+Limiting speed, Grease | 15000 | min-1 | 15000 rpm
+Limiting speed, Oil (Oil-bath) | 18000 | min-1 | 18000 rpm
+da (min.) | 30 | mm | 30 mm
+da (max.) | 32 | mm | 32 mm
+Da (max.) | 47 | mm | 47 mm
+ra (max.) | 1 | mm | 1 mm
+Factor fo | 13.9 |  | 13.9 num
+Mass (approx.) | 0.129 | kg | 0.129 kg
+@bearing;Koyo 6306NR;d59074d7de;en
+d(mm) | 30 | mm | 30 mm
+D(mm) | 72 | mm | 72 mm
+B(mm) | 19 | mm | 19 mm
+r(min.)(mm) | 1.1 | mm | 1.1 mm
+r1(min.)(mm) | 0.5 | mm | 0.5 mm
+Basic load ratings : Cr(kN) | 33.3 | kN | 33.3 kN
+Basic load ratings : C0r(kN) | 15.0 | kN | 15 kN
+Fatigue load limit : Cu(kN) | 1.15 | kN | 1.15 kN
+factor : f0 | 13.3 |  | 13.3 num
+Limiting speeds(Grease lub.)(min-1) | 9600 | min-1 | 9600 rpm
+Limiting speeds(Oil lub.)(min-1) | 12000 | min-1 | 12000 rpm
+Dimensions of locating snap ring : D2(min.)(mm) | 78.6 | mm | 78.6 mm
+Dimensions of locating snap ring : f(±0.05)(mm) | 1.65 | mm | 1.65 mm
+da(min.)(mm) | 36.5 mm |  | 36.5 mm
+Da(max.)(mm) | 65.5 mm |  | 65.5 mm
+Dx(min.)(mm) | 80 mm |  | 80 mm
+Cy(max.)(mm) | 4.67 mm |  | 4.67 mm
+ra(max.)(mm) | 1 mm |  | 1 mm
+rb(max.)(mm) | 0.5 mm |  | 0.5 mm
+Mass(Refer.)(kg) | 0.346 kg |  | 0.346 kg
+@stepper;Pololu 2267;761b50e048;en
+Size | 42.3 mm square × 38 mm |  | 42.3 mm ; 38 mm
+Weight | 285 g (10 oz) |  | 285 g
+Shaft diameter | 5 mm “D” |  | 5 mm
+Steps per revolution | 200 |  | 200 num
+Current rating | 1.68 A per coil |  | 1.68 A
+Voltage rating | 2.8 V |  | 2.8 V
+Resistance | 1.65 Ω per coil |  | 1.65 ohm
+Holding torque | 3.7 kg-cm (51 oz-in) |  | 3.7 kgfcm
+Inductance | 3.2 mH per coil |  | 3.2 mH
+Lead length | 30 cm (12″) |  | 30 cm
+@stepper;Oriental Motor PV264-02BA;45f41c363c;en
+Motor Type | 2-Phase |  | 2 num
+Basic Step Angle | 1.8º |  | 1.8 deg
+Step Angle | 1.8 ° |  | 1.8 deg
+Frame Size | 2.36 in 60 mm |  | 2.36 in
+Motor Length | 1.71 in. 43.5 mm |  | 1.71 in
+Holding Torque | 106 oz-in 0.75 N·m |  | 106 ozfin
+Current per Phase (A/phase) | 2 | A/phase | 2 A
+Voltage (VDC) | 2.9 | VDC | 2.9 V
+Resistance (Ω/phase) | 1.46 | Ω/phase | 1.46 ohm
+Inductance (mH/phase) | 1.8 | mH/phase | 1.8 mH
+Output Shaft Diameter | 1/4 in. |  | 0.25 in
+Lead Wires | 6 |  | 6 num
+Rotor Inertia | 1.53 oz-in² 280x10-7 kg·m² |  | ?관성은 기준 단위 표에 없음
+Shaft Runout | 0.05 mm (0.002 in.) T.I.R. |  | 0.05 mm
+Stop Position Accuracy | ±2 arc minutes (±0.034º) |  | -2..2 arcmin
+Radial Load | 0 in. from Shaft End = 11.2 lb |  | 11.2 lbf || 11.2 lb
+Radial Load | 0.2 in. from Shaft End = 13.5 lb |  | 13.5 lbf || 13.5 lb
+Radial Load | 0.39 in. from Shaft End = 16.8 lb |  | 16.8 lbf || 16.8 lb
+Radial Load | 0.59 in. from Shaft End = 22 lb |  | 22 lbf || 22 lb
+Radial Load | 0.79 in. from Shaft End = 33.7 lb |  | 33.7 lbf || 33.7 lb
+Radial Load | 0 mm from Shaft End = 60 N |  | 60 N
+Radial Load | 5 mm from Shaft End = 50 N |  | 50 N
+Radial Load | 10 mm from Shaft End = 75 N |  | 75 N
+Radial Load | 15 mm from Shaft End = 100 N |  | 100 N
+Radial Load | 20 mm from Shaft End = 150 N |  | 150 N
+Axial Load | 4.5 lb 20 N |  | 4.5 lbf
+Radial Play | 0.025 mm (0.001 in.) maximum of 5 N (1.12 lb.) |  | 0.025 mm
+Axial Play | 0.075 mm (0.003 in.) maximum of 10 N (2.2 lb.) |  | 0.075 mm
+Concentricity | 0.075 mm (0.003 in.) T.I.R. |  | 0.075 mm
+Perpendicularity | 0.075 mm (0.003 in.) T.I.R. |  | 0.075 mm
+Insulation Class | Class B [266ºF (130ºC)] |  | 266 degF
+Insulation Resistance | 100 MΩ or more when 500 VDC megger is applied between the windings and the case under normal ambient temperature and humidity. |  | 100 Mohm
+Dielectric Strength | Sufficient to withstand 1.0 kVAC at 50 Hz or 60 Hz applied between the windings and the case for 1 minute under normal ambient temperature and humidity. |  | 1.0 kV
+Temperature Rise | Temperature rise of the windings is 144ºF (80ºC) or less measured by the change resistance method. (at rated voltage, at standstill, 2 phases energized) |  | 80 degC
+Ambient Temperature Range | 14 ~ 122ºF (-10 ~ 50ºC) (non-freezing) |  | 14..122 degF
+Ambient Humidity | 85% or less (Non-condensing) |  | 85 pct
+@pressure;MKS 430E;530afffaad;en
+Full Scale Pressure Ranges | 1, 2, 10, 100, and 1000 Torr; 100, 200, 300, 400, and 500 psia |  | 1 torr ; 2 torr ; 10 torr ; 100 torr ; 1000 torr ; 100 psi ; 200 psi ; 300 psi ; 400 psi ; 500 psi
+Fitting Type | ¼ inch NPT |  | =
+Accuracy | ±0.50% of Reading |  | -0.5..0.5 pct
+Analog Output | Two-wire 4-20 mA |  | 4..20 mA
+Analog Connector | ½ inch conduit with screw terminals |  | 0.5 in
+Zero Temperature Coefficient | 0.020% Full Scale/°C |  | ?온도 계수(%/°C)는 기준 단위 표에 없음
+Span Temperature Coefficient | 0.040% Reading/°C |  | ?온도 계수(%/°C)는 기준 단위 표에 없음
+Volume | 7.0 cc |  | 7.0 cc
+Overpressure Limit | 120% of FS, or 35 psia (240 kPa) - whichever is greater |  | ?둘 중 큰 값이라 하나로 정할 수 없음
+Power Requirements | 24 to 32 VDC |  | 24..32 V
+Response Time | With snubber: 250 msec |  | 250 ms
+Response Time | Without snubber: 20 msec |  | 20 ms
+Enclosure Rating | NEMA4 |  | =
+Weight | 6 lbs (3 kg) |  | 6 lb
+@hose;Danfoss D5300W-20;ae78dc49f7;en
+Bend radius min (inch) | 3.150 | inch | 3.150 in
+Bend radius min (mm) | 80.010 | mm | 80.010 mm
+Burst pressure (bar) | 1270 | bar | 1270 bar
+Burst pressure (psi) | 18415 | psi | 18415 psi
+Construction | 2 Ply braid |  | 2 num
+Inside diameter (inch) | 0.50 | inch | 0.50 in
+Inside diameter (mm) | 12.70 | mm | 12.70 mm
+Outside diameter (inch) | 0.73 | inch | 0.73 in
+Outside diameter (mm) | 18.54 | mm | 18.54 mm
+Tube wall thickness (inch) | 0.50 | inch | 0.50 in
+Tube wall thickness (mm) | 12.70 | mm | 12.70 mm
+Working pressure max (bar) | 275 | bar | 275 bar
+Working pressure max (psi) | 3988 | psi | 3988 psi
+Working temperature max (C) | 100 | C | 100 degC
+Working temperature max (F) | 212.0 | F | 212 degF
+Working temperature min (C) | -40 | C | -40 degC
+Working temperature min (F) | -40.0 | F | -40 degF
+@gearhead;Harmonic Drive HPG-A;b8081912c0;en
+Frame Sizes | 6 |  | 6 num
+Peak Torque | 5Nm to 3,200Nm |  | 5..3200 Nm
+Ratios | 3:1 to 50:1 |  | 3..50 num
+Backlash | <3 arc-min (<1arc-min available as an option) |  | 3 arcmin
+Repeatability | ±20 arc-sec |  | -20..20 arcsec
+@gearhead;DieQua PHCH;eeac2c8069;en
+Frame Sizes | 4 sizes available (70 mm to 155 mm) |  | 4 num
+Output Shaft Diameters | 16 mm through 40 mm |  | 16..40 mm
+Gear Ratios | 3:1 to 100:1 (8 single-stage and up to 13 two-stage ratios) |  | 3..100 num
+Backlash Options | 3 precision levels available |  | 3 num
+Torque Capacity Range | 37 Nm to 600 Nm |  | 37..600 Nm
+Max. Radial Load Capacity | Up to 11,380 N (via Taper Roller Bearings) |  | 11380 N
+Max. Axial Load Capacity | Up to 8,830 N (via Taper Roller Bearings) |  | 8830 N
+Motor Interface | Square Servo and Stepper motor input (accommodates 60 mm through 220 mm; optional sizes available) |  | 60..220 mm
+@actuator;Pololu 3625;aa38f635ba;en
+Nominal stroke length | 4″ [10.2 cm] |  | 4 in
+Actual stroke length | 2.80″ [7.1 cm] |  | 2.80 in
+Retracted length | 13.86″ [35.2 cm] (from mounting hole to mounting hole) |  | 13.86 in
+Extended length | 16.65″ [42.3 cm] (from mounting hole to mounting hole) |  | 16.65 in
+Weight | 9 lb [4 kg] |  | 9 lb
+Gear ratio | 20:1 (standard) |  | 20 num
+Rated dynamic load capacity | 1000 lbs [450 kgf or 4500 N] |  | 1000 lbf
+Maximum static load | 3000 lbs [1360 kgf or 13,600 N] |  | 3000 lbf
+Nominal operating voltage | 12 V |  | 12 V
+Speed at 12 V, no load | 0.66 in/s [16.8 mm/s] |  | 0.66 in/s
+Speed at 12 V, max load | 0.56 in/s [14.3 mm/s] |  | 0.56 in/s
+Noise level | ≤ 70 dB |  | 70 dB
+Mounting hole diameter | 1/2″ [13 mm] |  | 0.5 in
+Working temperature | -13°F [-25°C] to 149°F [65°C] |  | -13..149 degF
+IP rating | IP65 (total dust protection, water resistant) |  | =
+@solenoid;STC 2P050-1/4;d306d2b3f1;en
+Port Size | 1/4" Female NPT |  | =
+Orifice | 5mm |  | 5 mm
+Valve Type | 2-Way |  | 2 num
+Operating Temperature | 32°F to 122°F (0°C to 50°C) |  | 32..122 degF
+Operating Pressure | Vacuum to 50 PSI |  | ?하한이 숫자가 아님(진공)
+Coil Power | 20W |  | 20 W
+Voltage Options | 12VDC |  | 12 V
+Voltage Options | 24VDC |  | 24 V
+Voltage Options | 24VAC (50/60Hz) |  | 24 V
+Voltage Options | 110/120VAC (50/60Hz) |  | 110 V ; 120 V
+Voltage Options | 220/240VAC (50/60Hz) |  | 220 V ; 240 V
+Voltage Tolerance | ±10% of Specified Voltage |  | -10..10 pct
+Ingress Protection | IP65 |  | =
+Coil Duty | 100% ED, Continuous Duty |  | 100 pct
+Dimension A | 83.3 | mm | 83.3 mm
+Dimension B | 71.3 | mm | 71.3 mm
+Dimension C | 56.8 | mm | 56.8 mm
+Dimension D | 35.6 | mm | 35.6 mm
+Dimension E | 34.0 | mm | 34 mm
+Dimension F | 30.0 | mm | 30 mm
+Dimension G | 23.0 | mm | 23 mm
+Dimension H | 27.5 | mm | 27.5 mm
+@proximity;Panasonic GX-303S;1000dc11ca;ko
+최대 동작 거리(주3) | 0.8mm±10% |  | 0.72..0.88 mm
+안정 검출 범위(주3) | 0~0.56mm |  | 0..0.56 mm
+표준 검출 물체 | 철 3×3×t1mm |  | 3 mm ; 3 mm ; 1 mm
+응차(히스테리시스) | 동작 거리의 15% 이하(표준 검출 물체에서) |  | 15 pct
+전원 전압(주4) | DC 10~30V[리플(p-p) 10%도 포함] |  | 10..30 V
+소비 전류 | 10mA 이하 |  | 10 mA
+최대 유입 전류 | 100ｍA 이하 (GX-303S만 50mA 이하) |  | 50 mA
+인가 전압 | 30V DC 이하(출력-0V 간) |  | 30 V
+잔류 전압 | 2V 이하(주6)(최대 유입 전류에서) |  | 2 V
+응답 주파수(주7) | 5kHz |  | 5 kHz
+오손도 | 3 |  | 3 num
+사용 표고 | 2,000m 이하 |  | 2000 m
+보호 구조 | IP67(IEC) |  | =
+사용 주위 온도 | -25~+70℃, 보관 시: -25~+70℃(단, 결로 및 결빙이 없을 것) |  | -25..70 degC ; -25..70 degC
+사용 주위 습도 | 35~95%RH, 보관 시: 35~95%RH(단, 결로가 없을 것) |  | 35..95 pct ; 35..95 pct
+내전압 | AC500V 1분간 충전부 전체・케이스간 |  | 500 V
+절연 저항 | DC500V 절연 저항계에서 50MΩ 이상 충전부 전체・케이스간 |  | 50 Mohm
+내진동 | 내구 10~55Hz 복진폭 1.5mm XYZ 각 방향 2시간 |  | 10..55 Hz ; 1.5 mm
+내충격 | 내구 500m/s2 XYZ 각 방향 10회 |  | 500 m/s2
+검출 거리의 변동 온도 특성 | 사용 주위 온도 범위에서 +23℃일 때 검출 거리의 ±15% 이내 |  | -15..15 pct
+검출 거리의 변동 전압 특성 | 정격 전원 전압의 ±15%의 변동에서 ±2.5% 이내 |  | -2.5..2.5 pct
+케이블 | 0.09mm2 3심 ø2.4mm |  | 0.09 mm2 ; 3 num ; 2.4 mm
+질량(주6) 본체 질량 | 약 20g |  | 20 g
+질량(주6) 포장 질량 | 약 40g |  | 40 g
+@proximity;Keyence ER-GM12PC;d7bb9a5d7b;en
+No. of control outputs | 2 |  | 2 num
+Detecting distance | 4 mm 0.16" ±10% *2 |  | 3.6..4.4 mm
+Response frequency | 150 Hz *3 *4 |  | 150 Hz
+Hysteresis distance | 15% or less of detecting distance |  | 15 pct
+Standard detectable object (Iron, t = 1 mm 0.04") | 12 × 12 mm 0.47" × 0.47" |  | 12 mm ; 12 mm
+Temperature characteristics | ±10% or less of detecting distance at +25°C +77°F (-25 to +55°C -13°F to +131°F) |  | -10..10 pct
+Temperature characteristics | ±15% or less of detecting distance at +25°C +77°F (+55 to +70°C 131°F to 158°F) |  | -15..15 pct
+Control output | Open-collector, 30 VDC or less; 50 mA or less for 1 output; 50 mA or less in total for 2 outputs |  | 30 V ; 50 mA ; 50 mA
+Residual voltage | PNP output: 2.2 V or less (Output current: 10 mA or less) / 2.3 V or less (Output current: 10 to 50 mA) *6 |  | 2.2 V ; 2.3 V
+Power voltage | 16 to 30 VDC (including 10% or less ripple (P-P)), Class 2 |  | 16..30 V
+Power consumption (excluding load current) | 1000 mW or less (42 mA or less at 24 V, 63 mA or less at 16 V) |  | 1000 mW
+Enclosure rating | IP67 (IEC60529), IP67G (JIS C 0920) |  | =
+Ambient temperature | -25 to +70°C -13°F to +158°F (no freezing) *7 |  | -25..70 degC
+Relative humidity | Up to 95% RH (no condensation) |  | 95 pct
+Vibration resistance | 10 to 500 Hz; Power spectral density: 0.816 G2/Hz; X, Y, and Z directions |  | ?G²/Hz는 기준 단위 표에 없음
+Shock resistance | 1000 m/s2 3280.8 ft/s2 (100 G) |  | 1000 m/s2
+Weight | Approx. 35 g 1.24 oz |  | 35 g
+@smps;Power Plaza SFS10-24;c6eceb933a;ko
+SMPS | 10W |  | 10 W
+출력전압 | 24V |  | 24 V
+출력전류 | 420mA |  | 420 mA
+입력전압 | AC 85~264V |  | 85..264 V
+변환효율 | 80% |  | 80 pct
+@smps;Advanced Energy LPS60;a08547b416;ko
+Safety ground leakage current | < 0.5 mA @ 50/60 Hz, 264 Vac input |  | 0.5 mA
+Efficiency | 70% typical at full load |  | 70 pct
+Input range | 85 - 264 Vac, 120 - 300 Vdc |  | 85..264 V ; 120..300 V
+Inrush current | <18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac |  | 18 A ; 36 A
+Frequency | 47 - 440 Hz |  | 47..440 Hz
+Input current | 1.5 A max. (RMS) @ 115 Vac |  | 1.5 A
+Adjustment range | -5, +10% minimum |  | -5..10 pct
+Remote sense | Compensates for 0.5 V lead drop min. |  | 0.5 V
+Hold-up time | 20 ms @ 60 W load, 115 Vac nominal line |  | 20 ms
+Maximum power | 60 W for convection; 80 W with 30 CFM forced air |  | 60 W ; 80 W
+Overvoltage protection | 5 V output: 5.7 -6.7 Vdc. Other outputs 10% to 25% |  | 5.7..6.7 V ; 10..25 pct
+출력 전력(W) | 80 | W | 80 W
+길이(인치) | 5 | 인치 | 5 in
+너비(인치) | 3 | 인치 | 3 in
+높이(인치) | 1.65 | 인치 | 1.65 in
+최소 출력 전류(A) | 1.3 | A | 1.3 A
+최대 출력 전류(A) | 16 | A | 16 A
+출력 전압 범위(V) | 3.135V to 52.8V |  | 3.135..52.8 V
+최소 출력 전력(W) | 60 | W | 60 W
+최대 출력 전력(W) | 80 | W | 80 W
+Minimum Input Voltage (V) | 85 | V | 85 V
+최대 입력 전압(V) | 264 | V | 264 V
+보증(년) | 2 | 년 | 2 year
+@tempctrl;Panasonic KT4H;c282e431fa;ko
+크기(W×H×D) | 48×48mm |  | 48 mm ; 48 mm
+정격 조작 전압(택1) | 100~240V AC |  | 100..240 V
+정격 조작 전압(택1) | 24V AC/DC |  | 24 V
+정격 주파수 | 50/60Hz |  | 50 Hz ; 60 Hz
+정격 소비 전력 | 약 8VA |  | 8 VA
+입력 범위 열전대 K | -200~1370℃(-320~2500°F) |  | -200..1370 degC
+입력 범위 열전대 K | -200.0~400.0℃(-320.0~750.0°F) |  | -200..400 degC
+입력 범위 열전대 J | -200~1000℃(-320~1800°F) |  | -200..1000 degC
+입력 범위 열전대 R | 0~1760℃(0~3200°F) |  | 0..1760 degC
+입력 범위 열전대 S | 0~1760℃(0~3200°F) |  | 0..1760 degC
+입력 범위 열전대 B | 0~1820℃(0~3300°F) |  | 0..1820 degC
+입력 범위 열전대 E | -200~800℃(-320~1500°F) |  | -200..800 degC
+입력 범위 열전대 T | -200.0~400.0℃(-320.0~750.0°F) |  | -200..400 degC
+입력 범위 열전대 N | -200~1300℃(-320~2300°F) |  | -200..1300 degC
+입력 범위 열전대 PL－II | 0~1390℃(0~2500°F) |  | 0..1390 degC
+입력 범위 열전대 C(W/Re5-26) | 0~2315℃(0~4200°F) |  | 0..2315 degC
+입력 범위 측온 저항체 Pt100 | -200~850℃(-320~1500°F) |  | -200..850 degC
+입력 범위 측온 저항체 Pt100 | -200.0~850.0℃(-320.0~1500.0°F) |  | -200..850 degC
+입력 범위 측온 저항체 JPt100 | -200~500℃(-320~900°F) |  | -200..500 degC
+입력 범위 측온 저항체 JPt100 | -200.0~500.0℃(-320.0~900.0°F) |  | -200..500 degC
+입력 종류 전류 | 4~20mA DC |  | 4..20 mA
+입력 종류 전류 | 0~20mA DC |  | 0..20 mA
+입력 종류 전압 | 0~1V DC |  | 0..1 V
+입력 종류 전압 | 0~10V DC |  | 0..10 V
+입력 종류 전압 | 1~5V DC |  | 1..5 V
+입력 종류 전압 | 0~5V DC |  | 0..5 V
+센서 입력 열전대 외부 저항 | 100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하) |  | 100 ohm
+센서 입력 측온 저항체 허용 입력 도선 저항 | 10Ω 이하 |  | 10 ohm
+센서 입력 직류 전류 입력 임피던스 | 50Ω(션트 저항 50Ω을 입력 단자 사이에 연결) |  | 50 ohm
+센서 입력 직류 전류 허용 입력 전류 | 50mA 이하(션트 저항 50Ω을 사용한 경우) |  | 50 mA
+센서 입력 직류 전압 0~1V 입력 임피던스 | 1MΩ 이상 |  | 1 Mohm
+센서 입력 직류 전압 0~1V 허용 입력 전압 | 5V 이하 |  | 5 V
+센서 입력 직류 전압 0~1V 허용 신호원 저항 | 2kΩ 이하 |  | 2 kohm
+센서 입력 직류 전압 0~5V 입력 임피던스 | 100Ω 이상 |  | 100 ohm
+센서 입력 직류 전압 0~5V 허용 입력 전압 | 15V 이하 |  | 15 V
+센서 입력 직류 전압 0~5V 허용 신호원 저항 | 100Ω 이하 |  | 100 ohm
+제어 출력 릴레이 접점 | 3A 250V AC(저항 부하) |  | 3 A ; 250 V
+제어 출력 릴레이 접점 | 1A 250V AC(유도 부하 cosφ＝0.4) |  | 1 A ; 250 V
+제어 출력 릴레이 접점 전기적 수명 | 10만회 |  | 100000 num
+제어 출력 무접점 전압 | 12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착) |  | 10.2..13.8 V ; 40 mA
+제어 출력 직류 전류 | 4~20mA DC 부하 저항 : 최대 550Ω |  | 4..20 mA ; 550 ohm
+경보 출력1(EVT1) | 릴레이 접점 1a : 제어 용량 3A 250V AC(저항 부하) |  | 3 A ; 250 V
+지시 정밀도 열전대 | 각 입력 스팬의 ±0.2％±1 디지트 이내 또는 ±2℃(4℉) 이내 중 큰 값 |  | ?둘 중 큰 값이라 하나로 정할 수 없음
+지시 정밀도 측온 저항체 | 각 입력 스팬의 ±0.1％±1 디지트 이내 또는 ±1℃(2℉) 이내 중 큰 값 |  | ?둘 중 큰 값이라 하나로 정할 수 없음
+지시 정밀도 직류 전류, 직류 전압 | 각 입력 스팬의 ±0.2％±1 디지트 이내 |  | ?비율과 디지트의 합이라 하나로 정할 수 없음
+샘플링 주기 | 250ms |  | 250 ms
+ON/OFF 동작 갭 열전대, 측온 저항체 | 0.1~100.0℃(℉) |  | ?섭씨와 화씨에 같은 숫자를 씀
+비례대 | 0~1,000℃(0~2000℉) |  | 0..1000 degC
+적분 시간 | 0~1000초 |  | 0..1000 s
+미분 시간 | 0~300초 |  | 0..300 s
+비례 주기 | 1~120초 |  | 1..120 s
+허용 조작 전압 범위 | 100~240V AC의 경우 : 85~264V AC |  | 85..264 V
+허용 조작 전압 범위 | 24V AC/DC의 경우 : 20~28V AC/DC |  | 20..28 V
+절연 저항 | 500V DC 10MΩ 이상 |  | 10 Mohm
+내전압 | 입력 단자 - 전원 단자 간 / 출력 단자 - 전원 단자 간 1.5kV AC 1분간 |  | 1.5 kV
+오동작 진동 | 10~55Hz 편진폭 0.35mm(각 방향 10분간)(120ms 소인) |  | 10..55 Hz ; 0.35 mm
+내구 진동 | 10~55Hz 편진폭 0.75mm(각 방향 1시간)(120ms 소인) |  | 10..55 Hz ; 0.75 mm
+오동작 충격 | X, Y, Z 각 방향 5회 98m/s2 |  | 98 m/s2
+내구 충격 | X, Y, Z 각 방향 5회 294m/s2 |  | 294 m/s2
+사용 주위 온도 | 0~+50℃ |  | 0..50 degC
+사용 주위 습도 | 35~85％RH(결로되지 않을 것) |  | 35..85 pct
+질량 | 약 120g |  | 120 g
+방수성 | IP66(단, 패널 표면만 : 고무 패킹 사용 시) |  | =
+표시부 문자 크기 | PV : 12mm SV : 6mm |  | 12 mm ; 6 mm
+통신 속도 | 2400, 4800, 9600, 19200bps 중 하나를 키 조작으로 선택 |  | 2400 bps ; 4800 bps ; 9600 bps ; 19200 bps
+@loadcell;Omega LCMHD;8d1766f741;ko
+풀 스케일 편차 | 0.003 in |  | 0.003 in
+입력 저항 | 350 ± 10 Ω |  | 340..360 ohm
+상호 교환 가능성 | 0.0025 |  | ?비율인지 %인지 단위가 없음
+작동 온도, 최대 | 121 °C |  | 121 degC
+최소 작동 온도 | -54 °C |  | -54 degC
+출력 저항 | 350 ± 10 Ω |  | 340..360 ohm
+공정 온도, 최대 | 71 °C |  | 71 degC
+최소 공정 온도 | 16 °C |  | 16 degC
+안전 과부하 | 150% FS |  | 150 pct
+공급 전력 참고 | 10 Vdc, 최대 15 Vdc |  | 10 V ; 15 V
+공급 전압 | 10 Vdc |  | 10 V
+열적 스팬 효과 | 0.0036% FSO/°C |  | ?온도 계수(%/°C)는 기준 단위 표에 없음
+열 영점 효과 | 0.0036% FSO/°C |  | ?온도 계수(%/°C)는 기준 단위 표에 없음
+영점/밸런스 오차 | ± 1% |  | -1..1 pct
+@loadcell;AEP TCA 5kg;11c8f0d93b;en
+Nominal Load | 5 kg |  | 5 kg
+Nominal Sensitivity | 2 mV/V |  | ?mV/V는 기준 단위 표에 없음
+Sensitivity Tolerance | ≤ ± 0.1% |  | -0.1..0.1 pct
+Temperature Effect (10 °C) a) on zero | ≤ ± 0.025 % |  | -0.025..0.025 pct
+Temperature Effect (10 °C) b) on sensitivity | ≤ ± 0.021 % |  | -0.021..0.021 pct
+Linearity | ≤ ± 0.03 % |  | -0.03..0.03 pct
+Hysteresis | ≤ ± 0.03 % |  | -0.03..0.03 pct
+Repeatability | ≤ ± 0.01 % |  | -0.01..0.01 pct
+Input Resistance | 440 ± 20 Ω |  | 420..460 ohm
+Output Resistance | 350 ± 2 Ω |  | 348..352 ohm
+Insulation Resistance | >5 GΩ |  | 5 Gohm
+Zero Balance | ≤ ± 1 % |  | -1..1 pct
+Recommended Supply Voltage | 10 V |  | 10 V
+Nominal Supply Voltage | 1-15 V |  | 1..15 V
+Maximum Supply Voltage | 18 V |  | 18 V
+a) service load | 120% |  | 120 pct
+b) max permissible load | 150% |  | 150 pct
+c) breaking load | >300 % |  | 300 pct
+d) max transverse load | 50% |  | 50 pct
+e) max permissible dynamic load | 50% |  | 50 pct
+Displacement At Nominal Load | ~ 0.3 mm |  | 0.3 mm
+Reference Temperature | +23 °C |  | 23 degC
+Temperature Nominal Range | -10 / +40 °C |  | -10..40 degC
+Service Temperature | -20 / +70 °C |  | -20..70 degC
+Storage Temperature | -20 / +80 °C |  | -20..80 degC
+Weight | ~ 0.3 kg |  | 0.3 kg
+Protection Class (En 60529) | IP20 |  | =
+Cable Length | 3 m |  | 3 m
+@inverter;HanSeo HSDP-500KW;41ffba5c7f;en
+Product Warranty (Min) | 2 years |  | 2 year
+Max. DC Voltage | 850 V |  | 850 V
+Rated DC Voltage | 600 V |  | 600 V
+Rated DC Current | 833 A |  | 833 A
+Nominal AC Power | 500 kW |  | 500 kW
+Output AC Voltage Range | 220~480 V |  | 220..480 V
+Nominal AC Voltage | 220, 400, 480 V |  | 220 V ; 400 V ; 480 V
+Rated AC Voltage | 380 V |  | 380 V
+Rated AC Current | 757.5 A |  | 757.5 A
+Frequency Range | 59.95-60.05 Hz |  | 59.95..60.05 Hz
+Frequency | 50, 60 Hz |  | 50 Hz ; 60 Hz
+Distortion (THD) | < 2 % |  | 2 pct
+No of feed-in phases | 3 |  | 3 num
+Max. Efficiency | 93 % |  | 93 pct
+Dimensions (H/W/D) | 2000x1600x1600 mm |  | 2000 mm ; 1600 mm ; 1600 mm
+Weight | 3200 kg |  | 3200 kg
+Noise Level | < 60 dB(A) |  | 60 dB
+Operating Temperature | -15 ~ +50 ℃ |  | -15..50 degC
+Protection Class | IP20 |  | =
+Humidity | 0-90 % |  | 0..90 pct
+Max. Altitude | 2500 m |  | 2500 m
+@fan;NZXT F120 RGB;7888e718fc;ko
+크기 (길이 x 너비 x 높이) | 120 x 120 x 25 mm |  | 120 mm ; 120 mm ; 25 mm
+무게 | 190 g |  | 190 g
+속도 | 2,400 ± 240 RPM |  | 2160..2640 rpm
+풍량 | 70.67 CFM |  | 70.67 cfm
+정압 | 3.7 mmH₂O |  | 3.7 mmH2O
+소음 수준 | 33.05 dBA |  | 33.05 dB
+팬 소비 전력 | 12 V DC, 0.24 A, 2.88 W |  | 12 V ; 0.24 A ; 2.88 W
+라이팅 소비 전력 | 5 V DC, 0.3 A, 1.5 W |  | 5 V ; 0.3 A ; 1.5 W
+수명 | 60,000시간 |  | 60000 h
+블레이드 수 | 9 |  | 9 num
+LED 수량 | 8 LEDs |  | 8 num
+케이블 길이 | 2 x 600 mm |  | 2 num ; 600 mm
+보증 | 5년 |  | 5 year
+@fan;Same Sky CFM-A225B-125-398;1efff483d7;en
+Air Flow (CFM) | 87.18 | CFM | 87.18 cfm
+Air Flow (m³/min) | 2.469 | m³/min | 2.469 m3/min
+Rated Speed (RPM) | 2500 | RPM | 2500 rpm
+Static Pressure (inH2O) | 0.13 | inH2O | 0.13 inH2O
+Noise (dBA) | 42.7 | dBA | 42.7 dB
+Voltage Rating (Vdc) | 12 | Vdc | 12 V
+Max Input Current (mA) | 410 | mA | 410 mA
+Dimensions LxWxH (mm) | 120 x 120 x 25 | mm | 120 mm ; 120 mm ; 25 mm
+Operating Temp Range (°C) | -10 ~ 70 | °C | -10..70 degC

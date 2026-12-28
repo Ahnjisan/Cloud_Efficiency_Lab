@@ -1,0 +1,171 @@
+cell,rank,url,decision,reason
+bearing/table,3,https://www.oss.nsk.com/6205-dgbb-sr.html,사용,
+bearing/table,4,https://uk.rs-online.com/web/p/ball-bearings/0699225,건너뜀,자동 접근이 막혀 이용 조건을 읽지 못함. 보수적으로 뺌
+bearing/table,10,https://www.nsk.com/engineering/6205ddu-apn.html,건너뜀,같은 출처가 이 칸에 이미 있음
+bearing/table,18,https://medias-at.schaeffler.com/en/product/rotary/rolling-and-plain-bearings/ball-bearings/deep-groove-ball-bearings/6205/p/354175,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+bearing/catalog,1,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf,사용,
+bearing/catalog,2,https://docs.rs-online.com/6050/A700000014719571.pdf,건너뜀,자동 접근이 막혀 이용 조건을 읽지 못함. 보수적으로 뺌
+bearing/catalog,10,https://cdn.shopify.com/s/files/1/0623/8535/6997/files/NRB_Industrial_Deep_Groove_Ball_Bearing_Catalogue.pdf,건너뜀,이용 조건이 자동 수집을 막음
+stepper/table,1,https://shop.pimoroni.com/en-ch/products/nema-stepper-motor,건너뜀,이용 조건이 자동 수집을 막음
+stepper/table,2,https://www.mcmaster.com/products/servomotors/motor-frame-size~nema-17/,건너뜀,스크립트 없이는 내용이 없음
+stepper/table,4,https://www.reprap.org/wiki/NEMA_17_Stepper_motor,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+stepper/table,19,https://www.pololu.com/product/2267,사용,
+stepper/catalog,1,https://www.farnell.com/datasheets/3933972.pdf,건너뜀,이용 조건이 자동 수집을 막음
+stepper/catalog,2,https://static6.arrow.com/aropdfconversion/d4e5f0c8dde29e7520dc3b614a74a6e0e465284/permanent-magnet-stepper-motor-catalog-20170327.pdf,건너뜀,접속 거절(403)
+stepper/catalog,7,https://www.orientalmotor.com/products/pdfs/C_VEXTA/StPk29.pdf,사용,
+stepper/catalog,15,https://www.joy-it.net/files/files/Produkte/NEMA23-03/NEMA23-03_Datasheet_2025-11-24.pdf,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+pressure/table,3,https://www.omega.com/en-us/p/PX01-IHEAD,건너뜀,받은 내용에 제품 사양이 없음(목록 화면)
+pressure/table,4,https://www.mks.com/p/430E,사용,
+pressure/table,14,https://www.tequipment.net/Ashcroft/T2/Pressure-Transducers-/-Transmitters/?b=y,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+pressure/catalog,1,https://library.e.abb.com/public/37eefeca25bd80a2c1257b0c00550dad/DS_266XRT-EN-02_2010.pdf,건너뜀,이용 조건이 자동 수집을 막음
+pressure/catalog,4,https://cache.industry.siemens.com/dl/files/047/109765047/att_1159017/v1/sitransp_p200_p210_p220_fi01_en.pdf,건너뜀,받지 못함: HTTPError 404
+pressure/catalog,7,https://media.baumer.com/mamfile_2053971.pdf,건너뜀,robots.txt가 막음
+pressure/catalog,16,https://reotemp.com/wp-content/uploads/2024/03/TDS-transmitter-switch-PTC-0324.pdf,건너뜀,받지 못함: HTTPError 404
+pump/table,1,https://www.globalspec.com/learnmore/flow_transfer_control/pumps/centrifugal_pumps,건너뜀,접속 거절(403)
+pump/table,3,https://www.zoro.com/dayton-cast-iron-3-hp-centrifugal-pump-208-230460v-2zxn9/i/G0545237/,건너뜀,robots.txt가 막음
+pump/catalog,1,https://www.pedrollo.com/wp-content/uploads/schede-tecniche/EN/F4_EN-datasheet_60Hz.pdf,사용,
+pump/catalog,3,https://uk.dabpumps.com/sites/default/files/catalogs/06_60171419_CENTRIFUGAL%20PUMPS_ENG.pdf,건너뜀,이용 조건이 자동 수집을 막음
+pump/catalog,5,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,사용,
+hose/table,1,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,사용,
+hose/catalog,2,https://promo.parker.com/parkerimages/promosite/Pioneer/UNITED%20STATES/download/hose/Pioneer-Hose-Fittings_HTB_HydraulicHose.pdf,건너뜀,robots.txt가 막음
+hose/catalog,5,https://assets.danfoss.com/documents/373792/AF451853493784en-010103.pdf,건너뜀,받지 못함: HTTPError 404
+hose/catalog,6,https://cdn.shopify.com/s/files/1/0439/2416/0676/files/302-X.pdf,건너뜀,이용 조건이 자동 수집을 막음
+gearhead/table,6,https://www.globalspec.com/specsearch/searchform/motion_controls/power_transmission_mechanical/gearboxes_gearheads,건너뜀,접속 거절(403)
+gearhead/table,b17,https://www.kollmorgen.com/en-us/products/gearheads/planetary/ultratrue/ultratrue/,건너뜀,받지 못함: HTTPError 404
+gearhead/catalog,2,https://s3.amazonaws.com/applied-motion-pdf/17PN040.pdf,건너뜀,robots.txt가 막음
+gearhead/catalog,8,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,사용,
+gearhead/catalog,13,https://s1-live.emerson.com/documents/automation/data-sheet-planetary-gearbox-aventics-en-10430120.pdf,건너뜀,받지 못함: robots.txt URLError
+actuator/table,3,https://mcmaster.com/products/miniature-electric-actuators,건너뜀,스크립트 없이는 내용이 없음
+actuator/table,16,https://www.pololu.com/product/3625,사용,
+actuator/catalog,1,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf,사용,
+actuator/catalog,11,https://s3.amazonaws.com/www.motionusa.com/nook/2026/GX_AC_Actuators.pdf,건너뜀,robots.txt가 막음
+solenoid/table,12,https://www.mcmaster.com/products/8077K247/,건너뜀,스크립트 없이는 내용이 없음
+solenoid/catalog,1,https://assets.danfoss.com/documents/583552/AI557536947518en-000101.pdf,사용,
+solenoid/catalog,4,https://d1-live.emerson.com/documents/automation/catalog-series-327-direct-operated-solenoid-valve-1-4-1-2-asco-en-6866590.pdf,건너뜀,받지 못함: robots.txt URLError
+solenoid/catalog,10,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf,사용,
+proximity/table,1,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,사용,
+proximity/table,8,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-8,건너뜀,같은 출처가 이 칸에 이미 있음
+proximity/catalog,1,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf,사용,
+proximity/catalog,2,https://cdn.komachine.com/media/product-catalog/4e1c4568-38a0-47ce-ba88-be5897539e52.pdf,건너뜀,robots.txt가 막음
+proximity/catalog,4,https://eleparts.co.kr/data/goods_attach/202211/good-pdf-2496-1.pdf,건너뜀,주소가 없어짐(404/400)
+smps/table,4,https://www.devicemart.co.kr/goods/view?no=1311516,사용,
+smps/table,6,https://muwonkorea.com/sale/detail/M010660002363,건너뜀,받지 못함: HTTPError 404
+smps/table,8,https://kr.rs-online.com/web/p/ac-dc-adapters/1392354,건너뜀,자동 접근이 막혀 이용 조건을 읽지 못함. 보수적으로 뺌
+smps/catalog,1,https://ple.vn/images/virtuemart/datasheet-2/suntronix-msf60-s-datasheet.pdf,건너뜀,PDF가 그림이라 글자를 읽을 수 없음
+smps/catalog,3,https://eleparts.co.kr/data/goods_attach/202207/good-pdf-4105998-3.pdf,건너뜀,주소가 없어짐(404/400)
+tempctrl/table,2,https://designcenter.danfoss.com/ko-kr/products/climate-solutions-for-heating/electric-heating/danfoss-electric-heating/thermostats/ectemp-440/p/088L0464,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+tempctrl/table,4,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,사용,
+tempctrl/catalog,3,https://kr.omega.com/temperature/pdf/DP25-TH.pdf,건너뜀,받지 못함: HTTPError 410
+tempctrl/catalog,7,https://library.e.abb.com/public/c125698f006840e9c1256b6d002ce04b/42-61-77-EN-00-02_02.pdf,건너뜀,이용 조건이 자동 수집을 막음
+loadcell/table,2,https://automation.honeywell.com/kr/ko/products/sensing-solutions/test-and-measurement/load-cells/model-123,건너뜀,이용 조건이 자동 수집을 막음
+loadcell/catalog,3,https://cdn.komachine.com/media/product-catalog/cascor_31946_cgxfrt.pdf,건너뜀,robots.txt가 막음
+loadcell/catalog,5,https://kr.omega.com/pressure/pdf/LC307.pdf,건너뜀,받지 못함: HTTPError 410
+inverter/table,b10,https://recom-power.com/ko/rec-c-inverters.html,건너뜀,주소가 없어짐(404/400)
+inverter/catalog,2,https://files.danfoss.com/test/Drives/MG02B739.pdf,건너뜀,받지 못함: HTTPError 404
+inverter/catalog,1,https://www.invt.com/uploads/file1/20251114/INVT%20Industrial%20Automation%20Product%20Catalog%20(EN)-V3.1.pdf,건너뜀,이용 조건이 자동 수집을 막음
+inverter/catalog,9,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,사용,
+cylinder/table,1,https://discreteautomation.emerson.com/ko/product/aventics-sku-r480692030,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+cylinder/table,10,https://www.festo.com/cat/en-kr_kr/products__99761,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+cylinder/catalog,4,https://kr.misumi-ec.com/pdf/fa/2013/p2465.pdf,건너뜀,robots.txt가 막음
+cylinder/catalog,9,https://ftp.festo.com/public/pneumatic/SOFTWARE_SERVICE/DataSheet/KO_KR/193661.pdf,건너뜀,robots.txt를 확인할 수 없음
+fan/table,1,https://kr.rs-online.com/web/p/products/426376,건너뜀,자동 접근이 막혀 이용 조건을 읽지 못함. 보수적으로 뺌
+fan/table,3,https://muwonkorea.com/sale/detail/M010543010855,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+fan/table,5,https://www.arrow.com/ko-kr/products/od1238-24mss/orion-fans,건너뜀,접속 거절(403)
+fan/catalog,1,https://www.farnell.com/datasheets/4797947.pdf,건너뜀,이용 조건이 자동 수집을 막음
+fan/catalog,2,https://www.farnell.com/datasheets/1663964.pdf,건너뜀,이용 조건이 자동 수집을 막음
+fan/catalog,8,https://filecenter.deltaww.com/Products/download/03/0301/catalogue/Industry-Energy.pdf,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+ballvalve/table,8,https://ftp.festo.com/public/PNEUMATIC/SOFTWARE_SERVICE/DataSheet/KO_KR/4802246.pdf,건너뜀,robots.txt를 확인할 수 없음
+ballvalve/catalog,1,https://s1-live.emerson.com/documents/automation/data-sheets-k-ball-r110-f190-ball-valves-for-industrial-process-applications-k-ball-ko-ko-kr-5390408.pdf,건너뜀,받지 못함: robots.txt URLError
+ballvalve/catalog,2,https://www.swagelok.com/downloads/webcatalogs/ko/ms-02-331.pdf,사용,
+ballvalve/catalog,3,https://cdn.komachine.com/media/product-catalog/tms-k_33983_whsdbb.pdf,건너뜀,robots.txt가 막음
+pump/table,b1,https://www.mcmaster.com/products/diaphragm-dispensing-pumps/,건너뜀,스크립트 없이는 내용이 없음
+gearhead/table,b2,https://www.automate.org/products/harmonic-drive-llc/servo-mount-planetary-gearhead,사용,
+gearhead/table,b3,https://www.designworldonline.com/servo-planetary-gearhead/,건너뜀,robots.txt가 막음
+gearhead/table,b5,https://new.abb.com/motors-generators/nema-low-voltage-ac-motors/ac-servo-motors/precision-servo-gearboxes,건너뜀,이용 조건이 자동 수집을 막음
+gearhead/table,b10,https://www.kollmorgen.com/en-us/products/gearheads/planetary/duratrue/duratrue/,건너뜀,받지 못함: HTTPError 404
+gearhead/table,b16,https://www.diequa.com/?p=2407,사용,
+gearhead/table,b18,https://www.orbray.com/en/product/dccorelessmotor/gearhead_spg07.html,건너뜀,앞 순위에서 2개를 이미 고름
+solenoid/table,b9,https://discreteautomation.emerson.com/product/asco-sku-ef8210g007ac11050d,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+solenoid/table,b16,https://www.stcvalve.com/Solenoid-Valve-Specifications-2P050-Series.htm,사용,
+hose/table,b1,https://powersource.danfoss.com/products/hoses-and-fittings/industrial-hose-and-fittings/air-and-multipurpose-hose/p/H010506RD,건너뜀,같은 출처가 이 칸에 이미 있음
+cylinder/table,b1,https://discreteautomation.emerson.com/ko/product/aventics-sku-1320808000,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+cylinder/table,b5,https://www.sciket.com/product/group/349519,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+ballvalve/table,b1,https://www.11st.co.kr/products/9410750431,건너뜀,robots.txt가 막음
+ballvalve/table,b8,https://designcenter.danfoss.com/ko-kr/products/climate-solutions-for-heating/hydronic-balancing-and-control/other-products/butterfly-valves/vfh2/p/003Z6380,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+loadcell/table,b2,https://automation.honeywell.com/kr/ko/products/sensing-solutions/test-and-measurement/load-cells/model-d,건너뜀,이용 조건이 자동 수집을 막음
+loadcell/table,b7,https://www.mt.com/kr/ko/home/products/Industrial_Weighing_Solutions/high-precision-weigh-sensors.html,건너뜀,받지 못함: HTTPError 406
+inverter/table,b1,https://www.avl.com/ko/testing-solutions/all-testing-products-and-software/electric-dynos-and-drives/avl-spectra-universal-inverter,건너뜀,이용 조건이 자동 수집을 막음
+inverter/table,b8,https://www.fimer.com/ko/dansang-inbeoteo/poweruno,건너뜀,이용 조건이 자동 수집을 막음
+smps/table,b1,https://www.fsp-group.com/kr/TopSearch.html,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+smps/table,b9,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,사용,
+smps/catalog,b2,https://datasheet.weidmueller.com/pdf/ko/1478210000,사용,
+smps/catalog,5,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,사용,
+smps/catalog,14,https://assets.testequity.com/te1/Documents/pdf/autonics/Autonics_SPB-A-Series_DIN-Rail-Switching-Mode-Power-Supplies_Instruction-Manual_0226.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+tempctrl/catalog,8,https://www.fa.omron.co.jp/data_pdf/cat/nx-htc_nx-tc_ej1_e5dc-b_h237-e1_2_2_csm1124888.pdf?id=3242,건너뜀,여러 모델이 한 표에 섞여 항목과 값의 짝을 확정하기 어려움
+tempctrl/catalog,b1,https://m.lklab.com/board/item_data/HTC210시리즈.pdf,건너뜀,받지 못함: HTTPError 404
+tempctrl/catalog,b9,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf,사용,
+loadcell/catalog,b1,https://www.mt.com/dam/product_organizations/industry/wmlc/slp33xd-downloads/datasheet/SLP33xD-IOL_스마트_로드셀-데이터시트-KR-DS-B-OSI-20260720-00182805.pdf,건너뜀,받지 못함: HTTPError 404
+loadcell/catalog,b5,https://cdn.automationdirect.com/static/catalog/images/product-pdf/fmd-force-measurement-devices-overview.pdf,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+cylinder/catalog,b3,https://ftp.festo.com/public/PNEUMATIC/SOFTWARE_SERVICE/DataSheet/KO_KR/559267.pdf,건너뜀,robots.txt를 확인할 수 없음
+hose/catalog,b1,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf,사용,
+hose/catalog,b3,https://www.gates.com/content/dam/gates/home/knowledge-center/resource-library/datasheets/datasheet-gp20s-general-purpose-20-bar.pdf,건너뜀,받지 못함: HTTPError 404
+hose/catalog,b5,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf,사용,
+gearhead/catalog,2p,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf,사용,
+gearhead/catalog,12,https://sdp-si.com/D815/D815-Metric-Section11-Gearheads-Speed-Reducers.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+gearhead/catalog,14,https://anaheimautomation.com/media/anaheim/files/manuals/gearbox/L011328_-_GBPHR-090x-SS_Series_Spec_Sheet.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+ballvalve/catalog,b1,https://emerson.com/documents/automation/%EC%B9%B4%ED%83%88%EB%A1%9C%EA%B7%B8-148-149-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%AA%A8%ED%84%B0-%EA%B5%AC%EB%8F%99%EC%8B%9D-%EB%B0%B8%EB%B8%8C-asco-ko-kr-9496868.pdf,건너뜀,PDF가 그림이라 글자를 읽을 수 없음
+ballvalve/catalog,9,https://www.festo.com/media/catalog/304199_documentation.pdf,사용,
+ballvalve/table,6,https://www.robertshaw.com/wp-content/uploads/2025/09/KOREAN-RBV-Series-Ball-Valve-Sell-Sheet.pdf,건너뜀,PDF라서 카탈로그인데 그 칸은 이미 2개를 골랐음
+pressure/table,b1,https://www.te.com/usa-en/product-CAT-PTT0070.html,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+pressure/table,8,https://www.omega.com/en-us/p/PX02-I,건너뜀,받은 내용에 제품 사양이 없음(목록 화면)
+pressure/catalog,12,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,사용,
+pressure/catalog,17,https://reotemp.com/wp-content/uploads/2024/09/TSTDS-Sanitary-pressure-transmitter-PTC-0824.pdf,사용,
+pump/catalog,12,https://www.fergusonindustrial.com/wp-content/uploads/2020/05/AlfaLaval_App_CentrifPump_DataSheet.pdf,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+fan/table,9,https://muwonkorea.com/sale/detail/M010538000166,건너뜀,받지 못함: HTTPError 404
+fan/table,2,https://forum.digikey.com/t/topic/47551,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+solenoid/catalog,14,https://assets.alliedelec.com/v1554372849/Datasheets/44e4ea2e714c738771616e2429b283f0.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+solenoid/catalog,15,https://parker.com/Literature/Precision%20Fluidics/Miniature%20Solenoid%20Valves/PPF_Solenoid_Catalog.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+pump/table,b6,https://graco.com/content/dam/graco/ipd/literature/flyers/300570/300570EN.pdf,건너뜀,PDF라서 카탈로그인데 그 칸은 이미 2개를 골랐음
+pump/catalog,1t,https://www.xylem.com/siteassets/brand/goulds-water-technology/resources/technical-brochure/1710-series-50-hz-technical-brochure.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+pump/catalog,b10,https://www.psgdover.com/docs/default-source/all-flo-docs/brochures/all-flo-product-catalog.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+actuator/table,b1,https://pololu.com/product/2318/specs,건너뜀,같은 출처가 이 칸에 이미 있음
+actuator/table,b15,https://eu.robotshop.com/products/12vdc-2-stroke-400lb-premium-force-linear-actuator,건너뜀,robots.txt가 막음
+actuator/catalog,b1,https://www.pololu.com/file/0J1238/LD-Linear-Actuator-Data-Sheet.pdf,사용,
+actuator/catalog,b7,https://www.thomsonlinear.com/downloads/actuators/Electrak_LL_Actuator_bren.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+actuator/table,b12,https://int.rsdelivers.com/product/rs-pro/rs-pro-electrical-linear-actuator-200-mm-3000n-24v/s/1774502,건너뜀,자동 접근이 막혀 이용 조건을 읽지 못함. 보수적으로 뺌
+solenoid/catalog,b1,https://www.parker.com/content/dam/parker/fcg/fluid-control-division/resources/brochures-and-datasheets/cut-sheets/Sell-Sheet-2-Way-Solenoid-Valves.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+solenoid/catalog,b19,https://www.burkert.com/en/Media/plm/DTS/DS/ds7015-standard-eu-en.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+solenoid/catalog,b11,https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8210G95_Catalog.pdf,건너뜀,앞 순위에서 2개를 이미 고름
+bearing/table,b5,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR,사용,
+bearing/table,b11,https://bearingfinder.ntnamericas.com/item/deep-groove-ball-bearings/single-row-radial-ball-bearings/6306zn?plpver=10,건너뜀,앞 순위에서 2개를 이미 고름
+loadcell/catalog,b1x,https://www.mt.com/dam/product_organizations/industry/wmlc/slp33xd-downloads/datasheet/SLP33xD-IOL_스마트_로드셀-데이터시트-KR-DS-B-OSI-20260720-00182805.pdf,건너뜀,받지 못함: HTTPError 404
+fan/table,b3,https://forum.digikey.com/t/nmb-dc-axial-fan/16102,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+fan/catalog,b1,https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/6221/22016.0/Catalog/22219_Approved%20Catalogs_Catalog%20No.%20001%20rev.%200%20March%202016_2016_03_24.pdf,건너뜀,robots.txt를 확인할 수 없음
+proximity/table,b1,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/number/GX-312ML-A-P,건너뜀,같은 출처가 이 칸에 이미 있음
+proximity/table,b6,https://www.ia.omron.com/product/item/1663,건너뜀,받지 못함: HTTPError 404
+proximity/table,b9,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,사용,
+proximity/table,b15,https://www.bannerengineering.com/kr/ko/products/sensors/photoelectric-sensors/m12-series-visible-red-led.html,건너뜀,이용 조건이 자동 수집을 막음
+proximity/catalog,b2,https://www.fa.omron.co.jp/data_pdf/cat/e2e_d120-e1_6_6_csm1059591.pdf,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+tempctrl/table,b5,https://www.ia.omron.com/product/item/34317,건너뜀,받지 못함: HTTPError 404
+tempctrl/table,b4,https://my.misumi-ec.com/vona2/detail/221005412962/,건너뜀,robots.txt가 막음
+inverter/table,b3,https://www.enfsolar.com/pv/inverter-datasheet/12784,사용,
+inverter/catalog,b2,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,사용,
+solenoid/table,b15,https://www.stcvalve.com/Solenoid-Valve-Specifications-2S-2W-Series.htm,건너뜀,같은 출처가 이 칸에 이미 있음
+pump/table,x1-5,https://ksb.com/en-ao/lc/products/pump/caliotherm-s/C14B,건너뜀,받지 못함: HTTPError 404
+pump/table,x1-12,https://product-selection.grundfos.com/us/products/up-ups-series-200-north-america,건너뜀,접속 거절(403)
+pump/catalog,x2-1,https://www.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/sta-rite/catalogs/s4500ws-s-cat-2004.pdf,건너뜀,이용 조건이 자동 수집을 막음
+cylinder/catalog,x1-17,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf,사용,
+cylinder/catalog,x1-7,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf,사용,
+cylinder/catalog,x1-8,https://emerson.com/documents/automation/catalog-series-a-aluminum-nfpa-interchangeable-cylinder-line-aventics-en-7597978.pdf,건너뜀,받은 내용이 비어 있거나 제품 사양이 없음
+ballvalve/table,x1-16,https://assuredautomation.com/ball-valves,건너뜀,받지 못함: HTTPError 404
+loadcell/table,x1-8,https://www.futek.com/store/load-cells/QLA/smart-compression-load-probe-cartridge-auto-recognition-QLA388/QSH01807,건너뜀,숫자가 있는 사양 항목이 5개 미만이거나 항목/값 표가 아님
+loadcell/table,x2-1,https://kr.omega.com/pptst/LCMHD.html,사용,
+loadcell/table,x2-15,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,사용,
+loadcell/catalog,x2-7,https://ricelake.com/media/rcaotanl/2025_rl26018a.pdf,건너뜀,주소가 없어짐(404/400)
+loadcell/catalog,x2-9,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,사용,
+fan/table,x1-14,https://www.de.cui.com/product/thermal-management/dc-fans/axial-fans/CFM-8025-23-20,건너뜀,CUI와 Same Sky는 같은 회사라 같은 출처
+fan/table,x2-1,https://nzxt.com/ko-intl/products/f120-rgb?market=intl,사용,
+fan/table,x2-6,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398,사용,
+fan/table,x2-13,https://www.corsair.com/ww/ko/p/case-fans/co-9050008-ww/air-series-sp120-high-performance-edition-high-static-pressure-120mm-fan-twin-pack-co-9050008-ww,건너뜀,이용 조건이 자동 수집을 막음
+stepper/table,x1-19,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,사용,
+solenoid/catalog,x1-10,https://www.smcworld.com/upfiles/etc/international/imm/JSX-TF224-088EN-A.pdf,건너뜀,앞 순위에서 2개를 이미 고름
