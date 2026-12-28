@@ -1,0 +1,121 @@
+﻿번호,값 번호,항목,원문,사용자 종류,사용자 읽은 값,수정 전 정답,비교
+1,C215,Efficiency Typ.,75% Typ,값,75%,75 pct,같음
+2,T202,Weight,Approx. 35 g 1.24 oz,값,35 g,35 g,같음
+3,T211,Inrush current,<18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac,값,18 A; 36 A,18 A ; 36 A,같음
+4,C377,입력 전압 THD,<5%(정격 부하 시),값,5%,5 pct,같음
+5,C278,MTBF 듀티 사이클,100 %,값,100%,100 pct,같음
+6,T206,입력전압,AC 85~264V,범위,85~264 V AC,85..264 V,같음
+7,T043,Inductance,3.2 mH per coil,값,3.2 mH,3.2 mH,같음
+8,T198,Ambient temperature,'-25 to +70°C -13°F to +158°F (no freezing) *7,범위,-25~70 °C,-25..70 degC,같음
+9,C081,Fluid temperature Tmax. [°C],≤ +400,값,400 °C,400 degC,같음
+10,C036,Nom. output signal (short-circuit protected),4 – 20 mA,범위,4~20 mA,4..20 mA,같음
+11,T362,풍량,70.67 CFM,값,70.67 CFM,70.67 cfm,같음
+12,T295,통신 속도,"2400, 4800, 9600, 19200bps 중 하나를 키 조작으로 선택",값,2400 bps; 4800 bps; 9600 bps; 19200 bps,2400 bps ; 4800 bps ; 9600 bps ; 19200 bps,같음
+13,T267,제어 출력 릴레이 접점,3A 250V AC(저항 부하),값,3 A; 250 V AC,3 A ; 250 V,같음
+14,C430,Rod Ends,Four Standard Choices – Specials to Order,값,4,4 num,같음
+15,C251,권장 백업 퓨즈,"6 A, Char. B, 회로 차단기, 3 - 5 A Char. C, 회로 차단기",범위,6 A; 3~5 A,6 A ; 3..5 A,같음
+16,C050,Shock resistance Shock,500 g / 1 ms,값,500 g; 1 ms,500 gee ; 1 ms,같음
+17,T291,사용 주위 습도,35~85％RH(결로되지 않을 것),범위,35~85 %RH,35..85 pct,같음
+18,C214,INPUT Current Typ. 110V,3.4A,값,3.4 A,3.4 A,같음
+19,T108,Working temperature max (C),100,값,100 °C,100 degC,같음
+20,T013,Factor fo,13.9,값,13.9,13.9 num,같음
+21,C122,Running Noise,70 dB(A),값,70 dB(A),70 dB,같음
+22,T219,출력 전력(W),80,값,80 W,80 W,같음
+23,C102,Internal-Ø inch,0.26,값,0.26 inch,0.26 in,같음
+24,C393,12개월당 최소 가용성,99.97%,값,99.97%,99.97 pct,같음
+25,T076,Insulation Resistance,100 MΩ or more when 500 VDC megger is applied between the windings and the case under normal ambient temperature and humidity.,값,100 MΩ,100 Mohm,같음
+26,C084,Head H [m] 60 Hz,≤ 233,값,233 m,233 m,같음
+27,C187,Power Consumption With power saving Inrush,2.8 W (0.12 A),값,2.8 W; 0.12 A,2.8 W,다름
+28,C296,"컨덕터 단면적, 리지드 (입력), 최소",0.18 mm²,값,0.18 mm²,0.18 mm2,같음
+29,C006,f max,0.70,값,0.70 mm,0.70 mm,같음
+30,C411,Bore size [mm],32,값,32 mm,32 mm,같음
+31,T377,Voltage Rating (Vdc),12,값,12 Vdc,12 V,같음
+32,T064,Radial Load,0.79 in. from Shaft End = 33.7 lb,값,33.7 lb,33.7 lbf,같음
+33,T104,Tube wall thickness (inch),0.50,값,0.50 inch,0.50 in,같음
+34,C304,"컨덕터 단면적, 리지드 (출력), 최대",6 mm²,값,6 mm²,6 mm2,같음
+35,T138,Working temperature,'-13°F [-25°C] to 149°F [65°C],범위,-13~149 °F,-13..149 degF,같음
+36,T310,Nominal Load,5 kg,값,5 kg,5 kg,같음
+37,T036,Weight,285 g (10 oz),값,285 g,285 g,같음
+38,T189,Hysteresis distance,15% or less of detecting distance,보류,,15 pct,다름
+39,T301,출력 저항,350 ± 10 Ω,범위,340~360 Ω,340..360 ohm,같음
+40,T318,Input Resistance,440 ± 20 Ω,범위,420~460 Ω,420..460 ohm,같음
+41,T177,내전압,AC500V 1분간 충전부 전체・케이스간,값,500 V,500 V,같음
+42,C247,작동 온도,'-25 °C...70 °C,범위,-25~70 °C,-25..70 degC,같음
+43,C240,깊이 (인치),4.9212 inch,값,4.9212 inch,4.9212 in,같음
+44,C364,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",값,4개; 24 VDC; 3개,4 num,다름
+45,T249,입력 범위 측온 저항체 JPt100,'-200~500℃(-320~900°F),범위,-200~500 ℃,-200..500 degC,같음
+46,C317,사용주위습도,"35 ~ 85 % RH (단, 결로되지 않을것)",범위,35~85 % RH,35..85 pct,같음
+47,T078,Temperature Rise,"Temperature rise of the windings is 144ºF (80ºC) or less measured by the change resistance method. (at rated voltage, at standstill, 2 phases energized)",값,144 ºF,80 degC,다름
+48,T163,안정 검출 범위(주3),0~0.56mm,범위,0~0.56 mm,0..0.56 mm,같음
+49,T207,변환효율,80%,값,80%,80 pct,같음
+50,C080,Fluid temperature Tmin. [°C],≥ -40,값,-40 °C,-40 degC,같음
+51,T129,Weight,9 lb [4 kg],값,9 lb,9 lb,같음
+52,T134,"Speed at 12 V, no load",0.66 in/s [16.8 mm/s],값,0.66 in/s,0.66 in/s,같음
+53,T135,"Speed at 12 V, max load",0.56 in/s [14.3 mm/s],값,0.56 in/s,0.56 in/s,같음
+54,C357,입력 주파수 범위,47 ~ 63 Hz,범위,47~63 Hz,47..63 Hz,같음
+55,T233,정격 조작 전압(택1),24V AC/DC,값,24 V AC/DC,24 V,같음
+56,T032,ra(max.)(mm),1 mm,값,1 mm,1 mm,같음
+57,T270,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),범위,10.2~13.8 V DC; 40 mA,10.2..13.8 V ; 40 mA,같음
+58,T257,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",값,100 Ω; 40 Ω,100 ohm,다름
+59,C309,접점 부하(NO 접점),최대 30 V DC / 1 A,값,30 V DC; 1 A,30 V ; 1 A,같음
+60,C385,주파수 분해능,0.01 Hz,값,0.01 Hz,0.01 Hz,같음
+61,T102,Outside diameter (inch),0.73,값,0.73 inch,0.73 in,같음
+62,C111,Bending radius (min.) inch,3.9,값,3.9 inch,3.9 in,같음
+63,C133,Max. Input Speed,"6,000",값,"6,000 rpm",6000 rpm,같음
+64,C307,"조임 토크 (출력), 최대",0.6 Nm,값,0.6 Nm,0.6 Nm,같음
+65,C224,Load Regulations,50,값,50 mV,50 mV,같음
+66,T276,샘플링 주기,250ms,값,250 ms,250 ms,같음
+67,C222,OUTPUT Current,40,값,40 A,40 A,같음
+68,C375,단락 회로 전류 정격(SCCR),"31.5 kA, 100 ms",값,31.5 kA; 100 ms,31.5 kA ; 100 ms,같음
+69,T341,Rated DC Current,833 A,값,833 A,833 A,같음
+70,C219,Leakage Current Max. 220V,3.5,값,3.5 mA,3.5 mA,같음
+71,C030,Response time: Liquids with viscosity < 100 cSt,< 4 ms,값,4 ms,4 ms,같음
+72,T132,Maximum static load,"3000 lbs [1360 kgf or 13,600 N]",값,3000 lbs,3000 lbf,같음
+73,T293,방수성,"IP66(단, 패널 표면만 : 고무 패킹 사용 시)",규격 코드,,=,같음
+74,T264,센서 입력 직류 전압 0~5V 입력 임피던스,100Ω 이상,값,100 Ω,100 ohm,같음
+75,T210,Input range,"85 - 264 Vac, 120 - 300 Vdc",범위,85~264 Vac; 120~300 Vdc,85..264 V ; 120..300 V,같음
+76,C094,Min. Bend Radius mm,"100,0",값,"100,0 mm",100 mm,같음
+77,T204,출력전압,24V,값,24 V,24 V,같음
+78,C245,순중량,650 g,값,650 g,650 g,같음
+79,T234,정격 주파수,50/60Hz,값,50 Hz; 60 Hz,50 Hz ; 60 Hz,같음
+80,C086,Hose I.D. (nominal) mm,"6,4",값,"6,4 mm",6.4 mm,같음
+81,C259,입력 전압 대비 전류 소비량 DC 입력 전류,1.5 A,값,1.5 A,1.5 A,같음
+82,C255,유입 전류,최대 15 A,값,15 A,15 A,같음
+83,T095,Bend radius min (inch),3.150,값,3.150 inch,3.150 in,같음
+84,T182,검출 거리의 변동 전압 특성,정격 전원 전압의 ±15%의 변동에서 ±2.5% 이내,범위,-2.5~2.5%,-2.5..2.5 pct,같음
+85,T090,Power Requirements,24 to 32 VDC,범위,24~32 VDC,24..32 V,같음
+86,C125,Torsional Rigidity Nm/arc min 2 Stages,0.5,보류,,?비틀림 강성은 기준 단위 표에 없음,같음
+87,T306,공급 전압,10 Vdc,값,10 Vdc,10 V,같음
+88,T329,e) max permissible dynamic load,50%,값,50%,50 pct,같음
+89,C332,Zero balance,±5% of R.O.,범위,-5~5%,-5..5 pct,같음
+90,C078,Flow rate Q [m3/h] 50 Hz,≤ 3300,값,3300 m3/h,3300 m3/h,같음
+91,C118,Rated Input Speed in RPM Continuous,3000,값,3000 RPM,3000 rpm,같음
+92,T263,센서 입력 직류 전압 0~1V 허용 신호원 저항,2kΩ 이하,값,2 kΩ,2 kohm,같음
+93,C342,Net Weight,0.23kg,값,0.23 kg,0.23 kg,같음
+94,C121,Protection,IP64,규격 코드,,=,같음
+95,T130,Gear ratio,20:1 (standard),값,20:1,20 num,같음
+96,C333,Input terminal resistance,420±30Ω,범위,390~450 Ω,390..450 ohm,같음
+97,T065,Radial Load,0 mm from Shaft End = 60 N,값,60 N,60 N,같음
+98,C367,제어 I/O,아날로그 출력 1개(단방향 전압 또는 전류 1개),값,1개,1 num,같음
+99,T046,Basic Step Angle,1.8º,값,1.8º,1.8 deg,같음
+100,C151,Full load duty cycle @ 25 °C,25,값,25%,25 pct,같음
+101,T240,입력 범위 열전대 S,0~1760℃(0~3200°F),범위,0~1760℃,0..1760 degC,같음
+102,T035,Size,42.3 mm square × 38 mm,값,42.3 mm; 42.3 mm; 38 mm,42.3 mm ; 38 mm,다름
+103,T294,표시부 문자 크기,PV : 12mm SV : 6mm,값,12 mm; 6 mm,12 mm ; 6 mm,같음
+104,T061,Radial Load,0.2 in. from Shaft End = 13.5 lb,값,13.5 lb,13.5 lbf,같음
+105,T039,Current rating,1.68 A per coil,값,1.68 A,1.68 A,같음
+106,T212,Frequency,47 - 440 Hz,범위,47~440 Hz,47..440 Hz,같음
+107,C210,보호구조,IP67 (IEC 규격),규격 코드,,=,같음
+108,T071,Radial Play,0.025 mm (0.001 in.) maximum of 5 N (1.12 lb.),값,0.025 mm,0.025 mm,같음
+109,T128,Extended length,16.65″ [42.3 cm] (from mounting hole to mounting hole),값,16.65″,16.65 in,같음
+110,T050,Holding Torque,106 oz-in 0.75 N·m,값,106 oz-in,106 ozfin,같음
+111,C123,Life Rating,"20,000 hours",값,"20,000 hours",20000 h,같음
+112,T057,Rotor Inertia,1.53 oz-in² 280x10-7 kg·m²,보류,,?관성은 기준 단위 표에 없음,같음
+113,C412,Proof pressure,1.5 MPa,값,1.5 MPa,1.5 MPa,같음
+114,T287,내구 진동,10~55Hz 편진폭 0.75mm(각 방향 1시간)(120ms 소인),범위,10~55 Hz; 0.75 mm,10..55 Hz ; 0.75 mm,같음
+115,C302,"컨덕터 단면적, 플렉서블 (출력), 최대",4 mm²,값,4 mm²,4 mm2,같음
+116,C117,Efficiency % - Full Load 2 Stages,94,값,94%,94 pct,같음
+117,C234,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",값,0.5 kV AC; 100 mA; 500 V DC; 100 MΩ,0.5 kV ; 100 mA ; 100 Mohm,다름
+118,T340,Rated DC Voltage,600 V,값,600 V,600 V,같음
+119,T323,Nominal Supply Voltage,1-15 V,범위,1~15 V,1..15 V,같음
+120,C142,Noise Level,≤58,값,58 dB,58 dB,같음

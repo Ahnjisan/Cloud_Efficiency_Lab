@@ -1,121 +1,121 @@
 ﻿번호,값 번호,제품,항목,원문,표 머리글 단위,출처,종류(값/범위/규격 코드/보류),읽은 값(숫자와 단위),메모
-1,C215,Suntronix MSF200-S 3R3,Efficiency Typ.,75% Typ,,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,,,
-2,T202,Keyence ER-GM12PC,Weight,Approx. 35 g 1.24 oz,,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,,,
-3,T211,Advanced Energy LPS60,Inrush current,<18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac,,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,,,
-4,C377,Danfoss VACON 1000,입력 전압 THD,<5%(정격 부하 시),,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,,,
-5,C278,Weidmüller PRO MAX 70W 5V 14A,MTBF 듀티 사이클,100 %,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-6,T206,Power Plaza SFS10-24,입력전압,AC 85~264V,,https://www.devicemart.co.kr/goods/view?no=1311516,,,
-7,T043,Pololu 2267,Inductance,3.2 mH per coil,,https://www.pololu.com/product/2267,,,
-8,T198,Keyence ER-GM12PC,Ambient temperature,'-25 to +70°C -13°F to +158°F (no freezing) *7,,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,,,
-9,C081,KSB MegaCPK,Fluid temperature Tmax. [°C],≤ +400,°C,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,,,
-10,C036,Danfoss MBS 3000,Nom. output signal (short-circuit protected),4 – 20 mA,,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,,,
-11,T362,NZXT F120 RGB,풍량,70.67 CFM,,https://nzxt.com/ko-intl/products/f120-rgb?market=intl,,,
-12,T295,Panasonic KT4H,통신 속도,"2400, 4800, 9600, 19200bps 중 하나를 키 조작으로 선택",,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-13,T267,Panasonic KT4H,제어 출력 릴레이 접점,3A 250V AC(저항 부하),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-14,C430,Parker Atlas Series A,Rod Ends,Four Standard Choices – Specials to Order,,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf,,,
-15,C251,Weidmüller PRO MAX 70W 5V 14A,권장 백업 퓨즈,"6 A, Char. B, 회로 차단기, 3 - 5 A Char. C, 회로 차단기",,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-16,C050,Danfoss MBS 3000,Shock resistance Shock,500 g / 1 ms,,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,,,
-17,T291,Panasonic KT4H,사용 주위 습도,35~85％RH(결로되지 않을 것),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-18,C214,Suntronix MSF200-S 3R3,INPUT Current Typ. 110V,3.4A,,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,,,
-19,T108,Danfoss D5300W-20,Working temperature max (C),100,C,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,,,
-20,T013,NSK 6205,Factor fo,13.9,,https://www.oss.nsk.com/6205-dgbb-sr.html,,,
-21,C122,DieQua PD040,Running Noise,70 dB(A),,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,,,
-22,T219,Advanced Energy LPS60,출력 전력(W),80,W,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,,,
-23,C102,Semperit 1SN DN6,Internal-Ø inch,0.26,inch,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf,,,
-24,C393,Danfoss VACON 1000,12개월당 최소 가용성,99.97%,,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,,,
-25,T076,Oriental Motor PV264-02BA,Insulation Resistance,100 MΩ or more when 500 VDC megger is applied between the windings and the case under normal ambient temperature and humidity.,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-26,C084,KSB MegaCPK,Head H [m] 60 Hz,≤ 233,m,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,,,
-27,C187,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf,,,
-28,C296,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (입력), 최소",0.18 mm²,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-29,C006,Timken 6000,f max,0.70,mm,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf,,,
-30,C411,SMC CP96 32,Bore size [mm],32,mm,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf,,,
-31,T377,Same Sky CFM-A225B-125-398,Voltage Rating (Vdc),12,Vdc,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398,,,
-32,T064,Oriental Motor PV264-02BA,Radial Load,0.79 in. from Shaft End = 33.7 lb,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-33,T104,Danfoss D5300W-20,Tube wall thickness (inch),0.50,inch,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,,,
-34,C304,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (출력), 최대",6 mm²,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-35,T138,Pololu 3625,Working temperature,'-13°F [-25°C] to 149°F [65°C],,https://www.pololu.com/product/3625,,,
-36,T310,AEP TCA 5kg,Nominal Load,5 kg,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,,,
-37,T036,Pololu 2267,Weight,285 g (10 oz),,https://www.pololu.com/product/2267,,,
-38,T189,Keyence ER-GM12PC,Hysteresis distance,15% or less of detecting distance,,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,,,
-39,T301,Omega LCMHD,출력 저항,350 ± 10 Ω,,https://kr.omega.com/pptst/LCMHD.html,,,
-40,T318,AEP TCA 5kg,Input Resistance,440 ± 20 Ω,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,,,
-41,T177,Panasonic GX-303S,내전압,AC500V 1분간 충전부 전체・케이스간,,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,,,
-42,C247,Weidmüller PRO MAX 70W 5V 14A,작동 온도,'-25 °C...70 °C,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-43,C240,Weidmüller PRO MAX 70W 5V 14A,깊이 (인치),4.9212 inch,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-44,C364,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,,,
-45,T249,Panasonic KT4H,입력 범위 측온 저항체 JPt100,'-200~500℃(-320~900°F),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-46,C317,Hanyoung BR6,사용주위습도,"35 ~ 85 % RH (단, 결로되지 않을것)",,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf,,,
-47,T078,Oriental Motor PV264-02BA,Temperature Rise,"Temperature rise of the windings is 144ºF (80ºC) or less measured by the change resistance method. (at rated voltage, at standstill, 2 phases energized)",,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-48,T163,Panasonic GX-303S,안정 검출 범위(주3),0~0.56mm,,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,,,
-49,T207,Power Plaza SFS10-24,변환효율,80%,,https://www.devicemart.co.kr/goods/view?no=1311516,,,
-50,C080,KSB MegaCPK,Fluid temperature Tmin. [°C],≥ -40,°C,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,,,
-51,T129,Pololu 3625,Weight,9 lb [4 kg],,https://www.pololu.com/product/3625,,,
-52,T134,Pololu 3625,"Speed at 12 V, no load",0.66 in/s [16.8 mm/s],,https://www.pololu.com/product/3625,,,
-53,T135,Pololu 3625,"Speed at 12 V, max load",0.56 in/s [14.3 mm/s],,https://www.pololu.com/product/3625,,,
-54,C357,Rockwell PowerFlex 527,입력 주파수 범위,47 ~ 63 Hz,,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,,,
-55,T233,Panasonic KT4H,정격 조작 전압(택1),24V AC/DC,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-56,T032,Koyo 6306NR,ra(max.)(mm),1 mm,,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR,,,
-57,T270,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-58,T257,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-59,C309,Weidmüller PRO MAX 70W 5V 14A,접점 부하(NO 접점),최대 30 V DC / 1 A,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-60,C385,Danfoss VACON 1000,주파수 분해능,0.01 Hz,,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,,,
-61,T102,Danfoss D5300W-20,Outside diameter (inch),0.73,inch,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,,,
-62,C111,Semperit 1SN DN6,Bending radius (min.) inch,3.9,inch,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf,,,
-63,C133,Delta PS062-C,Max. Input Speed,"6,000",rpm,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf,,,
-64,C307,Weidmüller PRO MAX 70W 5V 14A,"조임 토크 (출력), 최대",0.6 Nm,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-65,C224,Suntronix MSF200-S 3R3,Load Regulations,50,mV,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,,,
-66,T276,Panasonic KT4H,샘플링 주기,250ms,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-67,C222,Suntronix MSF200-S 3R3,OUTPUT Current,40,A,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,,,
-68,C375,Danfoss VACON 1000,단락 회로 전류 정격(SCCR),"31.5 kA, 100 ms",,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,,,
-69,T341,HanSeo HSDP-500KW,Rated DC Current,833 A,,https://www.enfsolar.com/pv/inverter-datasheet/12784,,,
-70,C219,Suntronix MSF200-S 3R3,Leakage Current Max. 220V,3.5,mA,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,,,
-71,C030,Danfoss MBS 3000,Response time: Liquids with viscosity < 100 cSt,< 4 ms,,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,,,
-72,T132,Pololu 3625,Maximum static load,"3000 lbs [1360 kgf or 13,600 N]",,https://www.pololu.com/product/3625,,,
-73,T293,Panasonic KT4H,방수성,"IP66(단, 패널 표면만 : 고무 패킹 사용 시)",,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-74,T264,Panasonic KT4H,센서 입력 직류 전압 0~5V 입력 임피던스,100Ω 이상,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-75,T210,Advanced Energy LPS60,Input range,"85 - 264 Vac, 120 - 300 Vdc",,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,,,
-76,C094,Danfoss GH194-04,Min. Bend Radius mm,"100,0",mm,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf,,,
-77,T204,Power Plaza SFS10-24,출력전압,24V,,https://www.devicemart.co.kr/goods/view?no=1311516,,,
-78,C245,Weidmüller PRO MAX 70W 5V 14A,순중량,650 g,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-79,T234,Panasonic KT4H,정격 주파수,50/60Hz,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-80,C086,Danfoss GH194-04,Hose I.D. (nominal) mm,"6,4",mm,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf,,,
-81,C259,Weidmüller PRO MAX 70W 5V 14A,입력 전압 대비 전류 소비량 DC 입력 전류,1.5 A,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-82,C255,Weidmüller PRO MAX 70W 5V 14A,유입 전류,최대 15 A,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-83,T095,Danfoss D5300W-20,Bend radius min (inch),3.150,inch,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,,,
-84,T182,Panasonic GX-303S,검출 거리의 변동 전압 특성,정격 전원 전압의 ±15%의 변동에서 ±2.5% 이내,,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,,,
-85,T090,MKS 430E,Power Requirements,24 to 32 VDC,,https://www.mks.com/p/430E,,,
-86,C125,DieQua PD040,Torsional Rigidity Nm/arc min 2 Stages,0.5,Nm/arc min,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,,,
-87,T306,Omega LCMHD,공급 전압,10 Vdc,,https://kr.omega.com/pptst/LCMHD.html,,,
-88,T329,AEP TCA 5kg,e) max permissible dynamic load,50%,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,,,
-89,C332,A&D LCB03K003M,Zero balance,±5% of R.O.,,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,,,
-90,C078,KSB MegaCPK,Flow rate Q [m3/h] 50 Hz,≤ 3300,m3/h,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,,,
-91,C118,DieQua PD040,Rated Input Speed in RPM Continuous,3000,RPM,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,,,
-92,T263,Panasonic KT4H,센서 입력 직류 전압 0~1V 허용 신호원 저항,2kΩ 이하,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-93,C342,A&D LCB03K003M,Net Weight,0.23kg,,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,,,
-94,C121,DieQua PD040,Protection,IP64,,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,,,
-95,T130,Pololu 3625,Gear ratio,20:1 (standard),,https://www.pololu.com/product/3625,,,
-96,C333,A&D LCB03K003M,Input terminal resistance,420±30Ω,,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,,,
-97,T065,Oriental Motor PV264-02BA,Radial Load,0 mm from Shaft End = 60 N,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-98,C367,Rockwell PowerFlex 527,제어 I/O,아날로그 출력 1개(단방향 전압 또는 전류 1개),,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,,,
-99,T046,Oriental Motor PV264-02BA,Basic Step Angle,1.8º,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-100,C151,Thomson Electrak 1 S12-09A04,Full load duty cycle @ 25 °C,25,%,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf,,,
-101,T240,Panasonic KT4H,입력 범위 열전대 S,0~1760℃(0~3200°F),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-102,T035,Pololu 2267,Size,42.3 mm square × 38 mm,,https://www.pololu.com/product/2267,,,
-103,T294,Panasonic KT4H,표시부 문자 크기,PV : 12mm SV : 6mm,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-104,T061,Oriental Motor PV264-02BA,Radial Load,0.2 in. from Shaft End = 13.5 lb,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-105,T039,Pololu 2267,Current rating,1.68 A per coil,,https://www.pololu.com/product/2267,,,
-106,T212,Advanced Energy LPS60,Frequency,47 - 440 Hz,,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,,,
-107,C210,Autonics PRDT08-2,보호구조,IP67 (IEC 규격),,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf,,,
-108,T071,Oriental Motor PV264-02BA,Radial Play,0.025 mm (0.001 in.) maximum of 5 N (1.12 lb.),,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-109,T128,Pololu 3625,Extended length,16.65″ [42.3 cm] (from mounting hole to mounting hole),,https://www.pololu.com/product/3625,,,
-110,T050,Oriental Motor PV264-02BA,Holding Torque,106 oz-in 0.75 N·m,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-111,C123,DieQua PD040,Life Rating,"20,000 hours",,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,,,
-112,T057,Oriental Motor PV264-02BA,Rotor Inertia,1.53 oz-in² 280x10-7 kg·m²,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,,,
-113,C412,SMC CP96 32,Proof pressure,1.5 MPa,,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf,,,
-114,T287,Panasonic KT4H,내구 진동,10~55Hz 편진폭 0.75mm(각 방향 1시간)(120ms 소인),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,,,
-115,C302,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 플렉서블 (출력), 최대",4 mm²,,https://datasheet.weidmueller.com/pdf/ko/1478210000,,,
-116,C117,DieQua PD040,Efficiency % - Full Load 2 Stages,94,%,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,,,
-117,C234,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,,,
-118,T340,HanSeo HSDP-500KW,Rated DC Voltage,600 V,,https://www.enfsolar.com/pv/inverter-datasheet/12784,,,
-119,T323,AEP TCA 5kg,Nominal Supply Voltage,1-15 V,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,,,
-120,C142,Delta PS062-C,Noise Level,≤58,dB,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf,,,
+1,C215,Suntronix MSF200-S 3R3,Efficiency Typ.,75% Typ,,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,값,75%,
+2,T202,Keyence ER-GM12PC,Weight,Approx. 35 g 1.24 oz,,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,값,35 g,동일 중량의 oz 표기는 앞 단위(g)만 기재
+3,T211,Advanced Energy LPS60,Inrush current,<18 A peak @ 115 Vac ; < 36 A peak @ 230 Vac,,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,값,18 A; 36 A,115 Vac 및 230 Vac는 입력 조건으로 제외
+4,C377,Danfoss VACON 1000,입력 전압 THD,<5%(정격 부하 시),,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,값,5%,정격 부하 시는 측정 조건으로 제외
+5,C278,Weidmüller PRO MAX 70W 5V 14A,MTBF 듀티 사이클,100 %,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,100%,
+6,T206,Power Plaza SFS10-24,입력전압,AC 85~264V,,https://www.devicemart.co.kr/goods/view?no=1311516,범위,85~264 V AC,
+7,T043,Pololu 2267,Inductance,3.2 mH per coil,,https://www.pololu.com/product/2267,값,3.2 mH,코일당(per coil) 사양
+8,T198,Keyence ER-GM12PC,Ambient temperature,'-25 to +70°C -13°F to +158°F (no freezing) *7,,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,범위,-25~70 °C,동일 온도 범위의 °F 표기는 앞 단위(°C)만 기재
+9,C081,KSB MegaCPK,Fluid temperature Tmax. [°C],≤ +400,°C,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,값,400 °C,이하 표시는 제외
+10,C036,Danfoss MBS 3000,Nom. output signal (short-circuit protected),4 – 20 mA,,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,범위,4~20 mA,
+11,T362,NZXT F120 RGB,풍량,70.67 CFM,,https://nzxt.com/ko-intl/products/f120-rgb?market=intl,값,70.67 CFM,
+12,T295,Panasonic KT4H,통신 속도,"2400, 4800, 9600, 19200bps 중 하나를 키 조작으로 선택",,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,2400 bps; 4800 bps; 9600 bps; 19200 bps,선택 가능한 통신 속도 4개
+13,T267,Panasonic KT4H,제어 출력 릴레이 접점,3A 250V AC(저항 부하),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,3 A; 250 V AC,저항 부하는 측정 조건으로 제외
+14,C430,Parker Atlas Series A,Rod Ends,Four Standard Choices – Specials to Order,,https://www.parker.com/content/dam/Parker-com/Literature/Atlas-Cylinder/PDF/HY04-AC0910-5-A.pdf,값,4,Rod End의 표준 선택지 수
+15,C251,Weidmüller PRO MAX 70W 5V 14A,권장 백업 퓨즈,"6 A, Char. B, 회로 차단기, 3 - 5 A Char. C, 회로 차단기",,https://datasheet.weidmueller.com/pdf/ko/1478210000,범위,6 A; 3~5 A,Char. B 및 Char. C는 차단기 특성 표기로 제외
+16,C050,Danfoss MBS 3000,Shock resistance Shock,500 g / 1 ms,,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,값,500 g; 1 ms,충격 가속도와 충격 지속시간
+17,T291,Panasonic KT4H,사용 주위 습도,35~85％RH(결로되지 않을 것),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,범위,35~85 %RH,결로되지 않을 것은 조건 설명으로 제외
+18,C214,Suntronix MSF200-S 3R3,INPUT Current Typ. 110V,3.4A,,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,값,3.4 A,110 V는 측정 조건으로 항목에 포함
+19,T108,Danfoss D5300W-20,Working temperature max (C),100,C,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,값,100 °C,
+20,T013,NSK 6205,Factor fo,13.9,,https://www.oss.nsk.com/6205-dgbb-sr.html,값,13.9,무차원 계수
+21,C122,DieQua PD040,Running Noise,70 dB(A),,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,값,70 dB(A),
+22,T219,Advanced Energy LPS60,출력 전력(W),80,W,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,값,80 W,
+23,C102,Semperit 1SN DN6,Internal-Ø inch,0.26,inch,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf,값,0.26 inch,
+24,C393,Danfoss VACON 1000,12개월당 최소 가용성,99.97%,,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,값,99.97%,
+25,T076,Oriental Motor PV264-02BA,Insulation Resistance,100 MΩ or more when 500 VDC megger is applied between the windings and the case under normal ambient temperature and humidity.,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,100 MΩ,or more 및 500 VDC 메거 시험 조건은 제외
+26,C084,KSB MegaCPK,Head H [m] 60 Hz,≤ 233,m,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,값,233 m,
+27,C187,SMC LVM07R6,Power Consumption With power saving Inrush,2.8 W (0.12 A),,https://static.smc.eu/binaries/content/assets/smc_global/product-documentation/installationmaintenance-manuals/en/im_lvm_tf2z288en-b.pdf,값,2.8 W; 0.12 A,소비 전력과 돌입 전류를 순서대로 기재
+28,C296,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (입력), 최소",0.18 mm²,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,0.18 mm²,
+29,C006,Timken 6000,f max,0.70,mm,https://timken.com/wp-content/uploads/2022/05/Deep-Groove-Ball-Bearing-Catalog_10857.pdf,값,0.70 mm,
+30,C411,SMC CP96 32,Bore size [mm],32,mm,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf,값,32 mm,
+31,T377,Same Sky CFM-A225B-125-398,Voltage Rating (Vdc),12,Vdc,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-a225b-125-398,값,12 Vdc,
+32,T064,Oriental Motor PV264-02BA,Radial Load,0.79 in. from Shaft End = 33.7 lb,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,33.7 lb,0.79 in from Shaft End는 측정 위치 조건으로 제외
+33,T104,Danfoss D5300W-20,Tube wall thickness (inch),0.50,inch,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,값,0.50 inch,
+34,C304,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 리지드 (출력), 최대",6 mm²,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,6 mm²,
+35,T138,Pololu 3625,Working temperature,'-13°F [-25°C] to 149°F [65°C],,https://www.pololu.com/product/3625,범위,-13~149 °F,동일 온도 범위의 °C 표기는 뒤의 환산 단위이므로 제외
+36,T310,AEP TCA 5kg,Nominal Load,5 kg,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,값,5 kg,
+37,T036,Pololu 2267,Weight,285 g (10 oz),,https://www.pololu.com/product/2267,값,285 g,동일 중량의 oz 표기는 앞 단위(g)만 기재
+38,T189,Keyence ER-GM12PC,Hysteresis distance,15% or less of detecting distance,,https://www.keyence.com/products/sensor/proximity/er/models/er-gm12pc/,보류,,검출 거리에 대한 15% 비율이므로 실제 히스테리시스 거리를 산출하려면 검출 거리 필요
+39,T301,Omega LCMHD,출력 저항,350 ± 10 Ω,,https://kr.omega.com/pptst/LCMHD.html,범위,340~360 Ω,350 ± 10 Ω를 양 끝값으로 변환
+40,T318,AEP TCA 5kg,Input Resistance,440 ± 20 Ω,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,범위,420~460 Ω,440 ± 20 Ω를 양 끝값으로 변환
+41,T177,Panasonic GX-303S,내전압,AC500V 1분간 충전부 전체・케이스간,,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,값,500 V,1분은 내전압 시험 시간 조건으로 제외
+42,C247,Weidmüller PRO MAX 70W 5V 14A,작동 온도,'-25 °C...70 °C,,https://datasheet.weidmueller.com/pdf/ko/1478210000,범위,-25~70 °C,
+43,C240,Weidmüller PRO MAX 70W 5V 14A,깊이 (인치),4.9212 inch,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,4.9212 inch,
+44,C364,Rockwell PowerFlex 527,제어 I/O,"디지털 입력 4개(24 VDC, 프로그램식 3개)",,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,값,4개; 24 VDC; 3개,디지털 입력 수; 입력 전압; 프로그램식 입력 수 순서
+45,T249,Panasonic KT4H,입력 범위 측온 저항체 JPt100,'-200~500℃(-320~900°F),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,범위,-200~500 ℃,동일 온도 범위의 °F 표기는 뒤의 환산 단위이므로 제외
+46,C317,Hanyoung BR6,사용주위습도,"35 ~ 85 % RH (단, 결로되지 않을것)",,https://baoanjsc.com.vn/TaiLieu/digital-temperature-controller-hanyoung-BR6-series-MANUAL-9250.pdf,범위,35~85 % RH,결로되지 않을 것은 조건 설명으로 제외
+47,T078,Oriental Motor PV264-02BA,Temperature Rise,"Temperature rise of the windings is 144ºF (80ºC) or less measured by the change resistance method. (at rated voltage, at standstill, 2 phases energized)",,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,144 ºF,80 °C는 동일 온도의 환산값이므로 앞 단위(ºF)만 기재; 시험 조건은 제외
+48,T163,Panasonic GX-303S,안정 검출 범위(주3),0~0.56mm,,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,범위,0~0.56 mm,
+49,T207,Power Plaza SFS10-24,변환효율,80%,,https://www.devicemart.co.kr/goods/view?no=1311516,값,80%,
+50,C080,KSB MegaCPK,Fluid temperature Tmin. [°C],≥ -40,°C,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,값,-40 °C,
+51,T129,Pololu 3625,Weight,9 lb [4 kg],,https://www.pololu.com/product/3625,값,9 lb,동일 중량의 kg 표기는 앞 단위(lb)만 기재
+52,T134,Pololu 3625,"Speed at 12 V, no load",0.66 in/s [16.8 mm/s],,https://www.pololu.com/product/3625,값,0.66 in/s,12 V 무부하 조건은 항목에 포함되어 있어 메모하지 않음
+53,T135,Pololu 3625,"Speed at 12 V, max load",0.56 in/s [14.3 mm/s],,https://www.pololu.com/product/3625,값,0.56 in/s,12 V 최대부하 조건은 항목에 포함되어 있어 메모하지 않음
+54,C357,Rockwell PowerFlex 527,입력 주파수 범위,47 ~ 63 Hz,,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,범위,47~63 Hz,
+55,T233,Panasonic KT4H,정격 조작 전압(택1),24V AC/DC,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,24 V AC/DC,
+56,T032,Koyo 6306NR,ra(max.)(mm),1 mm,,https://koyo.jtekt.co.jp/en/products/detail/print.php?pno=6306NR,값,1 mm,
+57,T270,Panasonic KT4H,제어 출력 무접점 전압,12V DC±15% 최대 부하 전류 40mA(단락 보호 회로 장착),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,범위,10.2~13.8 V DC; 40 mA,12 V DC의 ±15%를 전압 범위로 계산; 최대 부하 전류의 최대 표시는 제외
+58,T257,Panasonic KT4H,센서 입력 열전대 외부 저항,"100Ω 이하(단, B 입력의 경우 외부 저항은 40Ω 이하)",,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,100 Ω; 40 Ω,일반 입력 및 B 입력 조건별 외부 저항 상한
+59,C309,Weidmüller PRO MAX 70W 5V 14A,접점 부하(NO 접점),최대 30 V DC / 1 A,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,30 V DC; 1 A,최대 표시는 제외
+60,C385,Danfoss VACON 1000,주파수 분해능,0.01 Hz,,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,값,0.01 Hz,
+61,T102,Danfoss D5300W-20,Outside diameter (inch),0.73,inch,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,값,0.73 inch,
+62,C111,Semperit 1SN DN6,Bending radius (min.) inch,3.9,inch,https://hoses.semperitgroup.com/fileadmin/user_upload/MediaLibrary/Hoses/Downloads/04-2026_Semperit_Hydraulic_Hoses.pdf,값,3.9 inch,
+63,C133,Delta PS062-C,Max. Input Speed,"6,000",rpm,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf,값,"6,000 rpm",
+64,C307,Weidmüller PRO MAX 70W 5V 14A,"조임 토크 (출력), 최대",0.6 Nm,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,0.6 Nm,최대 표시는 제외
+65,C224,Suntronix MSF200-S 3R3,Load Regulations,50,mV,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,값,50 mV,
+66,T276,Panasonic KT4H,샘플링 주기,250ms,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,250 ms,
+67,C222,Suntronix MSF200-S 3R3,OUTPUT Current,40,A,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,값,40 A,
+68,C375,Danfoss VACON 1000,단락 회로 전류 정격(SCCR),"31.5 kA, 100 ms",,https://assets.danfoss.com/documents/200898/AM414138628933ko-000101.pdf,값,31.5 kA; 100 ms,단락 전류 정격과 지속 시간
+69,T341,HanSeo HSDP-500KW,Rated DC Current,833 A,,https://www.enfsolar.com/pv/inverter-datasheet/12784,값,833 A,
+70,C219,Suntronix MSF200-S 3R3,Leakage Current Max. 220V,3.5,mA,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,값,3.5 mA,220 V는 측정 조건으로 항목에 포함
+71,C030,Danfoss MBS 3000,Response time: Liquids with viscosity < 100 cSt,< 4 ms,,https://assets.danfoss.com/documents/latest/246349/AI244586497020en-001201.pdf,값,4 ms,점도 100 cSt 미만 조건 및 미만 표시는 제외
+72,T132,Pololu 3625,Maximum static load,"3000 lbs [1360 kgf or 13,600 N]",,https://www.pololu.com/product/3625,값,3000 lbs,동일 하중의 kgf 및 N 표기는 앞 단위(lbs)만 기재
+73,T293,Panasonic KT4H,방수성,"IP66(단, 패널 표면만 : 고무 패킹 사용 시)",,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,규격 코드,,IP66 보호 등급 코드; 패널 표면 및 고무 패킹 조건
+74,T264,Panasonic KT4H,센서 입력 직류 전압 0~5V 입력 임피던스,100Ω 이상,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,100 Ω,100 Ω 이상에서 이상 표시는 제외
+75,T210,Advanced Energy LPS60,Input range,"85 - 264 Vac, 120 - 300 Vdc",,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,범위,85~264 Vac; 120~300 Vdc,AC 입력 범위와 DC 입력 범위를 순서대로 기재
+76,C094,Danfoss GH194-04,Min. Bend Radius mm,"100,0",mm,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf,값,"100,0 mm",원문 소수점 표기 유지
+77,T204,Power Plaza SFS10-24,출력전압,24V,,https://www.devicemart.co.kr/goods/view?no=1311516,값,24 V,
+78,C245,Weidmüller PRO MAX 70W 5V 14A,순중량,650 g,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,650 g,
+79,T234,Panasonic KT4H,정격 주파수,50/60Hz,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,50 Hz; 60 Hz,정격 주파수의 두 선택값
+80,C086,Danfoss GH194-04,Hose I.D. (nominal) mm,"6,4",mm,https://assets.danfoss.com/documents/372078/AM475155910361en-010102.pdf,값,"6,4 mm",원문 소수점 표기 유지
+81,C259,Weidmüller PRO MAX 70W 5V 14A,입력 전압 대비 전류 소비량 DC 입력 전류,1.5 A,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,1.5 A,
+82,C255,Weidmüller PRO MAX 70W 5V 14A,유입 전류,최대 15 A,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,15 A,최대 표시는 제외
+83,T095,Danfoss D5300W-20,Bend radius min (inch),3.150,inch,https://powersource.danfoss.com/products/hoses-and-fittings/hydraulic-hose-and-fittings/braided-hose-and-fittings/braided-hose/p/D5300W-20,값,3.150 inch,
+84,T182,Panasonic GX-303S,검출 거리의 변동 전압 특성,정격 전원 전압의 ±15%의 변동에서 ±2.5% 이내,,https://industry.panasonic.com/kr/ko/products/fasys/sensor/proximity/gx-300,범위,-2.5~2.5%,정격 전원 전압의 ±15% 변동은 측정 조건으로 제외
+85,T090,MKS 430E,Power Requirements,24 to 32 VDC,,https://www.mks.com/p/430E,범위,24~32 VDC,
+86,C125,DieQua PD040,Torsional Rigidity Nm/arc min 2 Stages,0.5,Nm/arc min,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,보류,,비틀림 강성 단위 Nm/arcmin는 지침에 지정된 보류 단위
+87,T306,Omega LCMHD,공급 전압,10 Vdc,,https://kr.omega.com/pptst/LCMHD.html,값,10 Vdc,
+88,T329,AEP TCA 5kg,e) max permissible dynamic load,50%,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,값,50%,최대 허용 표시는 제외
+89,C332,A&D LCB03K003M,Zero balance,±5% of R.O.,,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,범위,-5~5%,R.O. 기준의 상대 비율을 ± 범위로 표기
+90,C078,KSB MegaCPK,Flow rate Q [m3/h] 50 Hz,≤ 3300,m3/h,https://www.lenntech.com/data-sheets/KSB-MegaCPK-EN-L.PDF,값,3300 m3/h,이하 표시는 제외
+91,C118,DieQua PD040,Rated Input Speed in RPM Continuous,3000,RPM,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,값,3000 RPM,
+92,T263,Panasonic KT4H,센서 입력 직류 전압 0~1V 허용 신호원 저항,2kΩ 이하,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,2 kΩ,이하 표시는 제외
+93,C342,A&D LCB03K003M,Net Weight,0.23kg,,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,값,0.23 kg,
+94,C121,DieQua PD040,Protection,IP64,,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,규격 코드,,IP64 보호 등급 코드
+95,T130,Pololu 3625,Gear ratio,20:1 (standard),,https://www.pololu.com/product/3625,값,20:1,기어비
+96,C333,A&D LCB03K003M,Input terminal resistance,420±30Ω,,https://www.aandd.jp/products/weighing/pdf/loadcells.pdf,범위,390~450 Ω,420 ± 30 Ω를 양 끝값으로 변환
+97,T065,Oriental Motor PV264-02BA,Radial Load,0 mm from Shaft End = 60 N,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,60 N,0 mm from Shaft End는 측정 위치 조건으로 제외
+98,C367,Rockwell PowerFlex 527,제어 I/O,아날로그 출력 1개(단방향 전압 또는 전류 1개),,https://literature.rockwellautomation.com/idc/groups/literature/documents/br/520-br001_-ko-p.pdf,값,1개,아날로그 출력 1개이며 전압 또는 전류 방식
+99,T046,Oriental Motor PV264-02BA,Basic Step Angle,1.8º,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,1.8º,
+100,C151,Thomson Electrak 1 S12-09A04,Full load duty cycle @ 25 °C,25,%,https://www.thomsonlinear.com/downloads/actuators/Legacy_Linear_Actuators_CTUK.pdf,값,25%,25 °C는 측정 조건으로 항목에 포함
+101,T240,Panasonic KT4H,입력 범위 열전대 S,0~1760℃(0~3200°F),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,범위,0~1760℃,동일 온도 범위의 °F 표기는 뒤의 환산 단위이므로 제외
+102,T035,Pololu 2267,Size,42.3 mm square × 38 mm,,https://www.pololu.com/product/2267,값,42.3 mm; 42.3 mm; 38 mm,square 단면의 두 변을 각각 42.3 mm로 기재
+103,T294,Panasonic KT4H,표시부 문자 크기,PV : 12mm SV : 6mm,,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,값,12 mm; 6 mm,PV 및 SV 문자 크기 순서
+104,T061,Oriental Motor PV264-02BA,Radial Load,0.2 in. from Shaft End = 13.5 lb,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,13.5 lb,0.2 in from Shaft End는 측정 위치 조건으로 제외
+105,T039,Pololu 2267,Current rating,1.68 A per coil,,https://www.pololu.com/product/2267,값,1.68 A,코일당(per coil) 사양
+106,T212,Advanced Energy LPS60,Frequency,47 - 440 Hz,,https://advancedenergy.com/ko-kr/products/ac-dc-power-supply-units/open-frame-low-power-psus/51-–-100-watt-range/lps60,범위,47~440 Hz,
+107,C210,Autonics PRDT08-2,보호구조,IP67 (IEC 규격),,https://eltron.pl/files/cala_oferta/Autonics/PRDACM1.pdf,규격 코드,,IP67 보호 등급 코드(IEC 규격)
+108,T071,Oriental Motor PV264-02BA,Radial Play,0.025 mm (0.001 in.) maximum of 5 N (1.12 lb.),,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,0.025 mm,0.001 in은 동일 값의 환산 단위로 제외; 5 N은 측정 하중 조건
+109,T128,Pololu 3625,Extended length,16.65″ [42.3 cm] (from mounting hole to mounting hole),,https://www.pololu.com/product/3625,값,16.65″,동일 길이의 cm 표기는 앞 단위(″)만 기재
+110,T050,Oriental Motor PV264-02BA,Holding Torque,106 oz-in 0.75 N·m,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,값,106 oz-in,동일 토크의 N·m 표기는 앞 단위(oz-in)만 기재
+111,C123,DieQua PD040,Life Rating,"20,000 hours",,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,값,"20,000 hours",
+112,T057,Oriental Motor PV264-02BA,Rotor Inertia,1.53 oz-in² 280x10-7 kg·m²,,https://catalog.orientalmotor.com/item/2-phase-unipolar-stepper-motors/56-4mm-pkp-series-unipolar-stepper-motors/pv264-02ba,보류,,Rotor Inertia(관성) 항목으로 지침에 지정된 보류 단위 분야
+113,C412,SMC CP96 32,Proof pressure,1.5 MPa,,https://ca01.smcworld.com/catalog/ISO/mpv/p-e10-2-isocy-p126-156/data/p-e10-2-isocy-p126-156.pdf,값,1.5 MPa,
+114,T287,Panasonic KT4H,내구 진동,10~55Hz 편진폭 0.75mm(각 방향 1시간)(120ms 소인),,https://industry.panasonic.com/kr/ko/products/fasys/component/temperature_controller/kt4h,범위,10~55 Hz; 0.75 mm,각 방향 1시간 및 120 ms 소인은 진동 시험 조건으로 제외
+115,C302,Weidmüller PRO MAX 70W 5V 14A,"컨덕터 단면적, 플렉서블 (출력), 최대",4 mm²,,https://datasheet.weidmueller.com/pdf/ko/1478210000,값,4 mm²,
+116,C117,DieQua PD040,Efficiency % - Full Load 2 Stages,94,%,https://www.diequa.com/wp-content/uploads/2017/09/planetroll_catalog.pdf,값,94%,
+117,C234,Suntronix MSF200-S 3R3,Electrical Isolation (3) Output - F.G,"AC 0.5KV 1min, cut-off:100mA / DC 500V 100㏁",,https://www.ple.vn/images/virtuemart/datasheet-2/suntronix-msf200-s-datasheet.pdf,값,0.5 kV AC; 100 mA; 500 V DC; 100 MΩ,AC 내전압/차단전류와 DC 시험전압/절연저항 순서; 1 min은 시험 시간 조건으로 제외
+118,T340,HanSeo HSDP-500KW,Rated DC Voltage,600 V,,https://www.enfsolar.com/pv/inverter-datasheet/12784,값,600 V,
+119,T323,AEP TCA 5kg,Nominal Supply Voltage,1-15 V,,https://emin.vn/ko/aep-transducerstcactca5k5-aep-transducers-tca-rodeusel-ip20-5kg-218668/pr.html,범위,1~15 V,
+120,C142,Delta PS062-C,Noise Level,≤58,dB,https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/Magnetic-Rotary-Encoder/DELTA_IA-IMS_Planetary%20Gearbox_PS-PA_C_EN_20210203.pdf,값,58 dB,이하 표시는 제외
